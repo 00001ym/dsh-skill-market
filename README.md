@@ -126,4 +126,4 @@ github:00001ym/dsh-skill-market
 
 ## 许可证
 
-[MIT](LICENSE) © 00001ym
+[MIT](LICENSE) ©
