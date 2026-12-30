@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "skill市场",
+    "description": "在 DSH 中浏览、搜索、安装多来源 Skill，支持中文展示与打包；为可打包条目提供 0–5 级权限影响和权限范围说明，静态参考不代表安全判定。",
+    "detail": "docs/DETAIL.md"
+  }
+}

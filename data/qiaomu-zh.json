@@ -1,0 +1,2009 @@
+{
+ "schemaVersion": 1,
+ "generatedAt": "2026-12-27T17:43:25.636Z",
+ "model": "deepseek-chat",
+ "source": "skills.qiaomu.ai public catalog (display supplements only; existing Chinese copy is never overridden)",
+ "note": "机器翻译，仅供参考，原文为准。 Machine-translated; the original is authoritative.",
+ "skills": {
+  "install:react:vercel-labs-agent-skills-vercel-react-best-practices": {
+   "name": "vercel-react-best-practices",
+   "titleZh": "Vercel React 最佳实践",
+   "description": "69 prioritized React performance rules covering waterfalls, bundle size, re-renders, and advanced patterns",
+   "descriptionZh": "69 条按优先级排序的 React 性能规则，涵盖瀑布流、包体积、重渲染和高级模式"
+  },
+  "install:react:vercel-labs-agent-skills-vercel-composition-patterns": {
+   "name": "vercel-composition-patterns",
+   "titleZh": "Vercel 组合模式",
+   "description": "Compound components, render props, and context patterns for scalable component APIs",
+   "descriptionZh": "用于可扩展组件 API 的复合组件、render props 和 context 模式"
+  },
+  "install:react:shadcn-ui-shadcn": {
+   "name": "shadcn",
+   "titleZh": "shadcn",
+   "description": "shadcn/ui component usage, customization, and Tailwind integration",
+   "descriptionZh": "shadcn/ui 组件使用、自定义与 Tailwind 集成"
+  },
+  "install:react:anthropics-skills-webapp-testing": {
+   "name": "webapp-testing",
+   "titleZh": "Web 应用测试",
+   "description": "Testing React apps: unit, integration, and end-to-end patterns",
+   "descriptionZh": "React 应用测试：单元测试、集成测试和端到端测试模式"
+  },
+  "install:react:wshobson-agents-tailwind-design-system": {
+   "name": "tailwind-design-system",
+   "titleZh": "Tailwind 设计系统",
+   "description": "Design system implementation with Tailwind: tokens, variants, and component patterns",
+   "descriptionZh": "使用 Tailwind 实现设计系统：tokens、variants 和组件模式"
+  },
+  "install:react:wshobson-agents-typescript-advanced-types": {
+   "name": "typescript-advanced-types",
+   "titleZh": "TypeScript 高级类型",
+   "description": "Discriminated unions, conditional types, template literals, and utility type patterns",
+   "descriptionZh": "可辨识联合、条件类型、模板字面量类型和工具类型模式"
+  },
+  "install:nextjs:vercel-labs-agent-skills-deploy-to-vercel": {
+   "name": "deploy-to-vercel",
+   "titleZh": "部署到 Vercel",
+   "description": "Deploy Next.js apps to Vercel with correct config and environment setup",
+   "descriptionZh": "使用正确的配置和环境设置将 Next.js 应用部署到 Vercel"
+  },
+  "install:nextjs:vercel-turborepo-turborepo": {
+   "name": "turborepo",
+   "titleZh": "Turborepo",
+   "description": "Turborepo task pipelines, caching, remote cache, and CI configuration",
+   "descriptionZh": "Turborepo 任务流水线、缓存、远程缓存和 CI 配置"
+  },
+  "install:nextjs:vercel-ai-ai-sdk": {
+   "name": "ai-sdk",
+   "titleZh": "AI SDK",
+   "description": "Vercel AI SDK: generateText, streamText, tool calling, and useChat",
+   "descriptionZh": "Vercel AI SDK：generateText、streamText、工具调用和 useChat"
+  },
+  "install:nextjs:vercel-labs-next-skills-next-best-practices": {
+   "name": "next-best-practices",
+   "titleZh": "Next.js 最佳实践",
+   "description": "File conventions, RSC boundaries, data patterns, async APIs, and metadata",
+   "descriptionZh": "文件约定、RSC 边界、数据模式、异步 API 和元数据"
+  },
+  "install:nextjs:vercel-labs-next-skills-next-cache-components": {
+   "name": "next-cache-components",
+   "titleZh": "Next.js 缓存组件",
+   "description": "PPR, use cache directive, cacheLife, cacheTag, and revalidateTag",
+   "descriptionZh": "PPR、use cache 指令、cacheLife、cacheTag 和 revalidateTag"
+  },
+  "install:design:anthropics-skills-frontend-design": {
+   "name": "frontend-design",
+   "titleZh": "前端设计",
+   "description": "Comprehensive frontend design patterns and visual polish guidance",
+   "descriptionZh": "全面的前端设计模式和视觉打磨指南"
+  },
+  "install:design:vercel-labs-agent-skills-web-design-guidelines": {
+   "name": "web-design-guidelines",
+   "titleZh": "网页设计指南",
+   "description": "Vercel's Web Interface Guidelines covering spacing, typography, interaction, and accessibility",
+   "descriptionZh": "Vercel 的 Web 界面指南，涵盖间距、排版、交互和可访问性"
+  },
+  "install:design:sleekdotdesign-agent-skills-sleek-design-mobile-apps": {
+   "name": "sleek-design-mobile-apps",
+   "titleZh": "移动应用精致设计",
+   "description": "Mobile-first design principles for iOS and Android app interfaces",
+   "descriptionZh": "面向 iOS 和 Android 应用界面的移动优先设计原则"
+  },
+  "install:design:nextlevelbuilder-ui-ux-pro-max-skill-ui-ux-pro-max": {
+   "name": "ui-ux-pro-max",
+   "titleZh": "UI/UX 进阶专家",
+   "description": "Advanced UI/UX patterns for complex interfaces and interaction design",
+   "descriptionZh": "复杂界面与交互设计的高级 UI/UX 模式"
+  },
+  "install:design:leonxlnx-taste-skill-design-taste-frontend": {
+   "name": "design-taste-frontend",
+   "titleZh": "前端设计品味",
+   "description": "Opinionated frontend design taste with explicit reasoning about visual decisions",
+   "descriptionZh": "有主见的前端设计品味，并对视觉决策给出明确理由"
+  },
+  "install:design:leonxlnx-taste-skill-high-end-visual-design": {
+   "name": "high-end-visual-design",
+   "titleZh": "高端视觉设计",
+   "description": "Premium aesthetic sensibility for luxury and editorial interfaces",
+   "descriptionZh": "面向奢华与编辑类界面的高端美学感知"
+  },
+  "install:design:arvindrk-extract-design-system-extract-design-system": {
+   "name": "extract-design-system",
+   "titleZh": "提取设计系统",
+   "description": "Extract tokens, components, and patterns from an existing codebase",
+   "descriptionZh": "从现有代码库中提取 token、组件和模式"
+  },
+  "install:design:pbakaus-impeccable-polish": {
+   "name": "polish",
+   "titleZh": "润色优化",
+   "description": "Final-pass visual refinement: tighten spacing, sharpen type, clean edges",
+   "descriptionZh": "最终视觉打磨：收紧间距、锐化字体、清理边缘"
+  },
+  "install:design:pbakaus-impeccable-critique": {
+   "name": "critique",
+   "titleZh": "评审反馈",
+   "description": "Structured design critique with specific, actionable feedback",
+   "descriptionZh": "结构化设计评审，提供具体、可执行的反馈"
+  },
+  "install:design:anthropics-skills-canvas-design": {
+   "name": "canvas-design",
+   "titleZh": "画布设计",
+   "description": "Design generation and iteration in canvas-based environments",
+   "descriptionZh": "在基于画布的环境中生成和迭代设计"
+  },
+  "install:mobile:vercel-labs-agent-skills-vercel-react-native-skills": {
+   "name": "vercel-react-native-skills",
+   "titleZh": "Vercel React Native 技巧",
+   "description": "React Native best practices: performance, navigation, native modules, and platform APIs",
+   "descriptionZh": "React Native 最佳实践：性能、导航、原生模块和平台 API"
+  },
+  "install:mobile:expo-skills-building-native-ui": {
+   "name": "building-native-ui",
+   "titleZh": "原生 UI 构建",
+   "description": "Expo native UI components: lists, modals, tabs, bottom sheets, and haptics",
+   "descriptionZh": "Expo 原生 UI 组件：列表、模态框、标签页、底部弹层和触觉反馈"
+  },
+  "install:mobile:expo-skills-native-data-fetching": {
+   "name": "native-data-fetching",
+   "titleZh": "原生数据获取",
+   "description": "Data fetching for native apps: offline caching, background refresh, and sync patterns",
+   "descriptionZh": "原生应用的数据获取：离线缓存、后台刷新和同步模式"
+  },
+  "install:mobile:expo-skills-upgrading-expo": {
+   "name": "upgrading-expo",
+   "titleZh": "升级 Expo",
+   "description": "Expo SDK upgrade guide covering breaking changes, native module compatibility, and migration steps",
+   "descriptionZh": "Expo SDK 升级指南，涵盖破坏性变更、原生模块兼容性和迁移步骤"
+  },
+  "install:mobile:expo-skills-expo-tailwind-setup": {
+   "name": "expo-tailwind-setup",
+   "titleZh": "Expo Tailwind 配置",
+   "description": "NativeWind and Tailwind setup in Expo with correct native class handling",
+   "descriptionZh": "在 Expo 中配置 NativeWind 和 Tailwind，并正确处理原生类名"
+  },
+  "install:agent-workflows:vercel-labs-skills-find-skills": {
+   "name": "find-skills",
+   "titleZh": "查找技能",
+   "description": "Discover and install skills from 公开技能索引 directly inside an agent session",
+   "descriptionZh": "直接在智能体会话中从公开技能索引发现并安装 Skill。"
+  },
+  "install:agent-workflows:vercel-labs-agent-browser-agent-browser": {
+   "name": "agent-browser",
+   "titleZh": "Agent 浏览器",
+   "description": "Full browser automation: navigate, click, fill forms, extract data, and screenshot",
+   "descriptionZh": "完整的浏览器自动化：导航、点击、填写表单、提取数据和截图"
+  },
+  "install:agent-workflows:anthropics-skills-skill-creator": {
+   "name": "skill-creator",
+   "titleZh": "技能创建器",
+   "description": "Create, test, and publish new skills from within your agent",
+   "descriptionZh": "在 agent 内创建、测试并发布新技能"
+  },
+  "install:agent-workflows:obra-superpowers-brainstorming": {
+   "name": "brainstorming",
+   "titleZh": "头脑风暴",
+   "description": "Structured ideation and problem decomposition frameworks",
+   "descriptionZh": "结构化的构思与问题分解框架"
+  },
+  "install:agent-workflows:obra-superpowers-systematic-debugging": {
+   "name": "systematic-debugging",
+   "titleZh": "系统化调试",
+   "description": "Hypothesis-driven debugging loop: observe, hypothesize, test, verify",
+   "descriptionZh": "假设驱动的调试循环：观察、假设、测试、验证"
+  },
+  "install:agent-workflows:obra-superpowers-writing-plans": {
+   "name": "writing-plans",
+   "titleZh": "编写计划",
+   "description": "Write structured implementation plans before starting complex tasks",
+   "descriptionZh": "在开始复杂任务前编写结构化的实现计划"
+  },
+  "install:agent-workflows:obra-superpowers-requesting-code-review": {
+   "name": "requesting-code-review",
+   "titleZh": "请求代码审查",
+   "description": "Prepare code for review: self-review, test coverage, and pull request description",
+   "descriptionZh": "为代码审查做准备：自我审查、测试覆盖率和 pull request 描述"
+  },
+  "install:agent-workflows:obra-superpowers-test-driven-development": {
+   "name": "test-driven-development",
+   "titleZh": "测试驱动开发",
+   "description": "TDD loop: write the failing test first, implement the minimal fix, verify, then refactor",
+   "descriptionZh": "TDD 循环：先编写失败的测试，实现最小修复，验证，然后重构"
+  },
+  "install:agent-workflows:obra-superpowers-executing-plans": {
+   "name": "executing-plans",
+   "titleZh": "执行计划",
+   "description": "Execute a plan step-by-step with checkpoints and verification at each stage",
+   "descriptionZh": "逐步执行计划，在每个阶段设置检查点并进行验证"
+  },
+  "install:agent-workflows:obra-superpowers-subagent-driven-development": {
+   "name": "subagent-driven-development",
+   "titleZh": "子代理驱动开发",
+   "description": "Orchestrate specialized subagents for different parts of a task",
+   "descriptionZh": "为任务的不同部分编排专用子 agent"
+  },
+  "install:databases:supabase-agent-skills-supabase-postgres-best-practices": {
+   "name": "supabase-postgres-best-practices",
+   "titleZh": "Supabase Postgres 最佳实践",
+   "description": "Postgres patterns for Supabase: schema design, RLS, indexing, and query performance",
+   "descriptionZh": "Supabase 的 Postgres 模式：schema 设计、RLS、索引和查询性能"
+  },
+  "install:databases:supabase-agent-skills-supabase": {
+   "name": "supabase",
+   "titleZh": "Supabase",
+   "description": "Supabase client: auth, storage, realtime, edge functions, and migrations",
+   "descriptionZh": "Supabase 客户端：认证、存储、实时、边缘函数和迁移"
+  },
+  "install:databases:firebase-agent-skills-firebase-basics": {
+   "name": "firebase-basics",
+   "titleZh": "Firebase 基础",
+   "description": "Firebase setup, Firestore queries, security rules, and project configuration",
+   "descriptionZh": "Firebase 设置、Firestore 查询、安全规则和项目配置"
+  },
+  "install:databases:firebase-agent-skills-firebase-auth-basics": {
+   "name": "firebase-auth-basics",
+   "titleZh": "Firebase 认证基础",
+   "description": "Firebase Authentication flows, providers, custom claims, and session management",
+   "descriptionZh": "Firebase Authentication 流程、提供商、自定义声明和会话管理"
+  },
+  "install:databases:get-convex-agent-skills-convex-quickstart": {
+   "name": "convex-quickstart",
+   "titleZh": "Convex 快速入门",
+   "description": "Convex schema, queries, mutations, and real-time reactivity patterns",
+   "descriptionZh": "Convex schema、查询、变更和实时响应式模式"
+  },
+  "install:databases:get-convex-agent-skills-convex-setup-auth": {
+   "name": "convex-setup-auth",
+   "titleZh": "Convex 认证配置",
+   "description": "Authentication in Convex with Clerk, Auth0, and custom JWT providers",
+   "descriptionZh": "Convex 中使用 Clerk、Auth0 和自定义 JWT 提供商进行身份验证"
+  },
+  "install:databases:neondatabase-agent-skills-neon-postgres": {
+   "name": "neon-postgres",
+   "titleZh": "Neon Postgres",
+   "description": "Neon-specific patterns: branching workflow, serverless driver, and connection pooling",
+   "descriptionZh": "Neon 特定模式：分支工作流、无服务器驱动程序和连接池"
+  },
+  "install:databases:firebase-agent-skills-firebase-firestore-enterprise-native-mode": {
+   "name": "firebase-firestore-enterprise-native-mode",
+   "titleZh": "Firebase Firestore 企业原生模式",
+   "description": "Firestore at scale: sharding, composite indexes, and enterprise data modeling",
+   "descriptionZh": "大规模 Firestore：分片、复合索引和企业级数据建模"
+  },
+  "install:databases:planetscale-database-skills-postgres": {
+   "name": "planetscale-postgres",
+   "titleZh": "PlanetScale Postgres",
+   "description": "PlanetScale Postgres: schema design, branching, and the Vitess-backed scaling model",
+   "descriptionZh": "PlanetScale Postgres：schema 设计、分支和基于 Vitess 的扩展模型"
+  },
+  "install:databases:planetscale-database-skills-mysql": {
+   "name": "planetscale-mysql",
+   "titleZh": "PlanetScale MySQL",
+   "description": "PlanetScale MySQL: branch-based schema migrations, sharded scaling, and connection patterns",
+   "descriptionZh": "PlanetScale MySQL：基于分支的 schema 迁移、分片扩展和连接模式"
+  },
+  "install:testing:obra-superpowers-verification-before-completion": {
+   "name": "verification-before-completion",
+   "titleZh": "完成前验证",
+   "description": "Force a verification pass before any task is marked done",
+   "descriptionZh": "在将任何任务标记为完成之前强制执行验证环节"
+  },
+  "install:testing:microsoft-playwright-cli-playwright-cli": {
+   "name": "playwright-cli",
+   "titleZh": "Playwright CLI",
+   "description": "Control a live browser via the Playwright CLI to record, inspect, and replay interactions",
+   "descriptionZh": "通过 Playwright CLI 控制实时浏览器以录制、检查和重放交互"
+  },
+  "install:testing:currents-dev-playwright-best-practices-skill-playwright-best-practices": {
+   "name": "playwright-best-practices",
+   "titleZh": "Playwright 最佳实践",
+   "description": "Playwright patterns: selectors, fixtures, parallelism, and CI integration",
+   "descriptionZh": "Playwright 模式：选择器、fixtures、并行和 CI 集成"
+  },
+  "install:marketing:coreyhaines31-marketingskills-seo-audit": {
+   "name": "seo-audit",
+   "titleZh": "SEO 审计",
+   "description": "Technical and on-page SEO audit with prioritized action plan",
+   "descriptionZh": "技术与页面内 SEO 审计，附带按优先级排序的行动计划"
+  },
+  "install:marketing:coreyhaines31-marketingskills-copywriting": {
+   "name": "copywriting",
+   "titleZh": "文案写作",
+   "description": "Persuasive copy across formats: headlines, landing pages, email, and ads",
+   "descriptionZh": "跨格式的说服性文案：标题、落地页、邮件和广告"
+  },
+  "install:marketing:coreyhaines31-marketingskills-marketing-psychology": {
+   "name": "marketing-psychology",
+   "titleZh": "营销心理学",
+   "description": "Behavioral principles applied to messaging, design decisions, and conversion flows",
+   "descriptionZh": "将行为学原理应用于信息传递、设计决策和转化流程"
+  },
+  "install:marketing:coreyhaines31-marketingskills-content-strategy": {
+   "name": "content-strategy",
+   "titleZh": "内容策略",
+   "description": "Topic planning, content calendars, and editorial frameworks",
+   "descriptionZh": "主题规划、内容日历和编辑框架"
+  },
+  "install:marketing:coreyhaines31-marketingskills-programmatic-seo": {
+   "name": "programmatic-seo",
+   "titleZh": "程序化SEO",
+   "description": "Large-scale SEO content programs built for consistent quality at volume",
+   "descriptionZh": "为规模化持续质量而构建的大规模 SEO 内容项目"
+  },
+  "install:marketing:coreyhaines31-marketingskills-ai-seo": {
+   "name": "ai-seo",
+   "titleZh": "AI SEO",
+   "description": "Optimize content for AI Overviews, Perplexity, and answer engine visibility",
+   "descriptionZh": "针对 AI Overviews、Perplexity 和答案引擎可见性优化内容"
+  },
+  "install:marketing:coreyhaines31-marketingskills-ad-creative": {
+   "name": "ad-creative",
+   "titleZh": "广告创意",
+   "description": "Visual and copy briefs for performance creative",
+   "descriptionZh": "效果广告创意的视觉与文案简报"
+  },
+  "install:marketing:coreyhaines31-marketingskills-cold-email": {
+   "name": "cold-email",
+   "titleZh": "冷邮件",
+   "description": "Outbound email with personalization frameworks and deliverability guidance",
+   "descriptionZh": "带有个性化框架和送达率指导的外发邮件"
+  },
+  "install:marketing:coreyhaines31-marketingskills-churn-prevention": {
+   "name": "churn-prevention",
+   "titleZh": "流失预防",
+   "description": "Retention messaging, cancellation flows, and win-back sequences",
+   "descriptionZh": "留存消息、取消流程和挽回序列"
+  },
+  "install:marketing:coreyhaines31-marketingskills-social-content": {
+   "name": "social-content",
+   "titleZh": "社交内容",
+   "description": "Platform-native content for LinkedIn, X, and Instagram",
+   "descriptionZh": "面向 LinkedIn、X 和 Instagram 的平台原生内容"
+  },
+  "community:tools:openclaw-openclaw-skills-apple-notes-skill-md": {
+   "name": "apple-notes",
+   "titleZh": "Apple 备忘录",
+   "description": "Create, view, edit, delete, search, move, or export Apple Notes via the memo CLI on macOS.",
+   "descriptionZh": "在 macOS 上通过 memo CLI 创建、查看、编辑、删除、搜索、移动或导出 Apple Notes。"
+  },
+  "community:tools:openclaw-openclaw-skills-apple-reminders-skill-md": {
+   "name": "apple-reminders",
+   "titleZh": "Apple 提醒事项",
+   "description": "List, add, edit, complete, or delete Apple Reminders and reminder lists via remindctl.",
+   "descriptionZh": "通过 remindctl 列出、添加、编辑、完成或删除 Apple Reminders 和提醒列表。"
+  },
+  "community:tools:openclaw-openclaw-skills-bear-notes-skill-md": {
+   "name": "bear-notes",
+   "titleZh": "Bear 笔记",
+   "description": "Create, search, and manage Bear notes via grizzly CLI.",
+   "descriptionZh": "通过 grizzly CLI 创建、搜索和管理 Bear 笔记。"
+  },
+  "community:tools:openclaw-openclaw-skills-blogwatcher-skill-md": {
+   "name": "blogwatcher",
+   "titleZh": "博客监控",
+   "description": "Monitor blogs and RSS/Atom feeds for updates using the blogwatcher CLI.",
+   "descriptionZh": "使用 blogwatcher CLI 监控博客和 RSS/Atom 订阅源的更新。"
+  },
+  "community:tools:openclaw-openclaw-skills-blucli-skill-md": {
+   "name": "blucli",
+   "titleZh": "blucli",
+   "description": "BluOS CLI (blu) for discovery, playback, grouping, and volume.",
+   "descriptionZh": "BluOS CLI（blu），用于设备发现、播放、分组和音量控制。"
+  },
+  "community:tools:openclaw-openclaw-skills-eightctl-skill-md": {
+   "name": "eightctl",
+   "titleZh": "eightctl",
+   "description": "Control Eight Sleep pods (status, temperature, alarms, schedules).",
+   "descriptionZh": "控制 Eight Sleep 智能床垫（状态、温度、闹钟、日程）。"
+  },
+  "community:tools:openclaw-openclaw-skills-healthcheck-skill-md": {
+   "name": "healthcheck",
+   "titleZh": "健康检查",
+   "description": "Audit/harden OpenClaw hosts: SSH, firewall, updates, exposure, backups, disk encryption, gateway security.",
+   "descriptionZh": "审计/加固 OpenClaw 主机：SSH、防火墙、更新、暴露面、备份、磁盘加密、网关安全。"
+  },
+  "community:tools:openclaw-openclaw-skills-imsg-skill-md": {
+   "name": "imsg",
+   "titleZh": "iMessage 消息",
+   "description": "iMessage/SMS CLI for listing chats, history, and sending messages via Messages.app.",
+   "descriptionZh": "iMessage/SMS CLI，用于列出聊天、查看历史记录并通过 Messages.app 发送消息。"
+  },
+  "community:tools:openclaw-openclaw-skills-mcporter-skill-md": {
+   "name": "mcporter",
+   "titleZh": "mcporter",
+   "description": "List, configure, authenticate, call, and inspect MCP servers/tools with mcporter over HTTP or stdio.",
+   "descriptionZh": "使用 mcporter 通过 HTTP 或 stdio 列出、配置、认证、调用和检查 MCP 服务器/工具。"
+  },
+  "community:tools:openclaw-openclaw-skills-model-usage-skill-md": {
+   "name": "model-usage",
+   "titleZh": "模型用量",
+   "description": "Summarize CodexBar local cost logs by model for Codex or Claude, including current or full breakdowns.",
+   "descriptionZh": "按模型汇总 CodexBar 本地成本日志（Codex 或 Claude），包括当前或完整明细。"
+  },
+  "community:business:openclaw-openclaw-skills-ordercli-skill-md": {
+   "name": "ordercli",
+   "titleZh": "ordercli",
+   "description": "Foodora-only CLI for checking past orders and active order status (Deliveroo WIP).",
+   "descriptionZh": "仅支持 Foodora 的 CLI，用于查询历史订单和活跃订单状态（Deliveroo 开发中）。"
+  },
+  "community:business:openclaw-openclaw-skills-taskflow-inbox-triage-skill-md": {
+   "name": "taskflow-inbox-triage",
+   "titleZh": "任务流收件箱分诊",
+   "description": "Example TaskFlow pattern for inbox triage, intent routing, waiting on replies, and later summaries.",
+   "descriptionZh": "TaskFlow 示例模式，用于收件箱分拣、意图路由、等待回复以及后续汇总。"
+  },
+  "community:business:openclaw-openclaw-agents-skills-graincrawl-skill-md": {
+   "name": "graincrawl",
+   "titleZh": "graincrawl",
+   "description": "Granola archive: search, sync freshness, notes, transcripts, panels, SQL counts, and Graincrawl repo work.",
+   "descriptionZh": "Granola 归档：搜索、同步新鲜度、笔记、转录、面板、SQL 计数以及 Graincrawl 仓库工作。"
+  },
+  "community:business:obra-superpowers-skills-finishing-a-development-branch-skill-md": {
+   "name": "finishing-a-development-branch",
+   "titleZh": "完成开发分支",
+   "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work - guides completion of development work by presenting structured options for merge, PR, or cleanup",
+   "descriptionZh": "当实现已完成、所有测试通过，且需要决定如何集成工作时使用——通过提供合并、PR 或清理的结构化选项来指导开发工作的收尾。"
+  },
+  "community:business:affaan-m-ecc-skills-accessibility-skill-md": {
+   "name": "accessibility",
+   "titleZh": "无障碍",
+   "description": "Design, implement, and audit inclusive digital products using WCAG 2.2 Level AA standards. Use this skill to generate semantic ARIA for Web and accessibility traits for Web and Native platforms (iOS/Android).",
+   "descriptionZh": "使用 WCAG 2.2 AA 级标准设计、实现和审计包容性数字产品。使用此技能为 Web 生成语义化 ARIA，并为 Web 和原生平台（iOS/Android）生成无障碍特性。"
+  },
+  "community:business:affaan-m-ecc-skills-agent-payment-x402-skill-md": {
+   "name": "agent-payment-x402",
+   "titleZh": "Agent 支付 x402",
+   "description": "Add x402 payment execution to AI agents with per-task budgets, spending controls, and non-custodial wallets. Supports Base through agentwallet-sdk and X Layer through OKX Payments / OKX Agent Payments Protocol.",
+   "descriptionZh": "为 AI 代理添加 x402 支付执行能力，支持按任务预算、支出控制和非托管钱包。通过 agentwallet-sdk 支持 Base，通过 OKX Payments / OKX Agent Payments Protocol 支持 X Layer。"
+  },
+  "community:business:affaan-m-ecc-skills-agent-self-evaluation-skill-md": {
+   "name": "agent-self-evaluation",
+   "titleZh": "Agent 自我评估",
+   "description": "Use after completing any non-trivial task. The agent self-rates its output on 5 axes — accuracy, completeness, clarity, actionability, conciseness — with concrete evidence per criterion. Produces a structured 1-5 scorecard with specific improvement suggestions.",
+   "descriptionZh": "在完成任何非平凡任务后使用。Agent 会从 5 个维度对自身输出进行自评——准确性、完整性、清晰度、可操作性、简洁性——并为每项标准提供具体证据。生成结构化的 1-5 分评分卡，并附具体改进建议。"
+  },
+  "community:business:affaan-m-ecc-skills-benchmark-methodology-skill-md": {
+   "name": "benchmark-methodology",
+   "titleZh": "基准测试方法论",
+   "description": "Use after competitive-platform-analysis has produced a tiered competitor set. Scores each competitor across nine weighted dimensions (positioning, voice, visual craft, offer packaging, evidence, enterprise-readiness, thought leadership, pricing, client's strategic tension) with explicit 1–5 rubrics and a tension-plot. Precedes competitive-report-structure.",
+   "descriptionZh": "在 competitive-platform-analysis 生成分层竞争对手集合后使用。按九个加权维度（定位、语调、视觉工艺、产品包装、证据、企业就绪度、思想领导力、定价、客户的战略张力）为每个竞争对手评分，采用明确的 1–5 分评分标准和张力图。在 competitive-report-structure 之前使用。"
+  },
+  "community:business:affaan-m-ecc-skills-benchmark-optimization-loop-skill-md": {
+   "name": "benchmark-optimization-loop",
+   "titleZh": "基准优化循环",
+   "description": "Use when the user asks to make something faster, try many variants, run recursive optimization, benchmark latency/throughput/cost, or choose the best implementation by repeated measured tests.",
+   "descriptionZh": "当用户要求让某事物更快、尝试多种变体、运行递归优化、对延迟/吞吐量/成本进行基准测试，或通过反复测量测试选择最佳实现时使用。"
+  },
+  "community:business:affaan-m-ecc-agents-skills-brand-discovery-skill-md": {
+   "name": "brand-discovery",
+   "titleZh": "品牌探索",
+   "description": "Use when a brand needs to discover or articulate its identity through structured multi-session interviews. Covers purpose, positioning, audience, personality, voice, narrative, and founder-brand tension across 8 modules using laddering, 5 Whys, and projective techniques. Produces a resumable session with disk-persisted state and a master brandbook (90_SYNTHESIS.md).",
+   "descriptionZh": "当品牌需要通过结构化的多轮访谈发现或阐明其身份时使用。涵盖宗旨、定位、受众、个性、语调、叙事和创始人品牌张力，共 8 个模块，使用阶梯法、5 Whys 和投射技术。生成可恢复的会话，状态持久化到磁盘，并生成主品牌手册（90_SYNTHESIS.md）。"
+  },
+  "community:development:openclaw-openclaw-agents-skills-openclaw-docker-e2e-authoring-skill-md": {
+   "name": "openclaw-docker-e2e-authoring",
+   "titleZh": "OpenClaw Docker 端到端测试编写",
+   "description": "Author OpenClaw Docker E2E and live provider Docker lanes.",
+   "descriptionZh": "编写 OpenClaw Docker E2E 和实时提供商 Docker 通道。"
+  },
+  "community:development:react-react-claude-skills-flow-skill-md": {
+   "name": "flow",
+   "titleZh": "流程",
+   "description": "Use when you need to run Flow type checking, or when seeing Flow type errors in React code.",
+   "descriptionZh": "当你需要运行 Flow 类型检查，或在 React 代码中看到 Flow 类型错误时使用。"
+  },
+  "community:development:obra-superpowers-skills-dispatching-parallel-agents-skill-md": {
+   "name": "dispatching-parallel-agents",
+   "titleZh": "并行代理调度",
+   "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies",
+   "descriptionZh": "当面临 2 个及以上可独立处理、无共享状态或顺序依赖的任务时使用"
+  },
+  "community:development:affaan-m-ecc-skills-agentic-engineering-skill-md": {
+   "name": "agentic-engineering",
+   "titleZh": "Agent 工程",
+   "description": "Operate as an agentic engineer using eval-first execution, decomposition, and cost-aware model routing.",
+   "descriptionZh": "以 agentic 工程师身份运作，采用评估优先的执行方式、任务分解和成本感知的模型路由。"
+  },
+  "community:development:affaan-m-ecc-skills-android-clean-architecture-skill-md": {
+   "name": "android-clean-architecture",
+   "titleZh": "Android 整洁架构",
+   "description": "Clean Architecture patterns for Android and Kotlin Multiplatform projects — module structure, dependency rules, UseCases, Repositories, and data layer patterns.",
+   "descriptionZh": "适用于 Android 和 Kotlin Multiplatform 项目的 Clean Architecture 模式——模块结构、依赖规则、UseCases、Repositories 和数据层模式。"
+  },
+  "community:development:affaan-m-ecc-skills-angular-developer-skill-md": {
+   "name": "angular-developer",
+   "titleZh": "Angular 开发",
+   "description": "Generates Angular code and provides architectural guidance. Trigger when creating projects, components, or services, or for best practices on reactivity (signals, linkedSignal, resource), forms, dependency injection, routing, SSR, accessibility (ARIA), animations, styling (component styles, Tailwind CSS), testing, or CLI tooling.",
+   "descriptionZh": "生成 Angular 代码并提供架构指导。在创建项目、组件或服务时触发，或用于响应式（signals、linkedSignal、resource）、表单、依赖注入、路由、SSR、无障碍（ARIA）、动画、样式（组件样式、Tailwind CSS）、测试或 CLI 工具的最佳实践。"
+  },
+  "community:development:affaan-m-ecc-skills-api-design-skill-md": {
+   "name": "api-design",
+   "titleZh": "API 设计",
+   "description": "REST API design patterns including resource naming, status codes, pagination, filtering, error responses, versioning, and rate limiting for production APIs.",
+   "descriptionZh": "REST API 设计模式，包括资源命名、状态码、分页、过滤、错误响应、版本控制和限流，适用于生产环境 API。"
+  },
+  "community:development:affaan-m-ecc-skills-architecture-decision-records-skill-md": {
+   "name": "architecture-decision-records",
+   "titleZh": "架构决策记录",
+   "description": "Capture architectural decisions made during Claude Code sessions as structured ADRs. Auto-detects decision moments, records context, alternatives considered, and rationale. Maintains an ADR log so future developers understand why the codebase is shaped the way it is.",
+   "descriptionZh": "将 Claude Code 会话期间做出的架构决策捕获为结构化 ADR。自动检测决策时刻，记录上下文、考虑过的替代方案和理由。维护 ADR 日志，以便未来开发者理解代码库为何如此设计。"
+  },
+  "community:development:affaan-m-ecc-agents-skills-backend-patterns-skill-md": {
+   "name": "backend-patterns",
+   "titleZh": "后端模式",
+   "description": "Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, and Next.js API routes.",
+   "descriptionZh": "面向 Node.js、Express 和 Next.js API 路由的后端架构模式、API 设计、数据库优化和服务器端最佳实践。"
+  },
+  "community:development:affaan-m-ecc-agents-skills-bun-runtime-skill-md": {
+   "name": "bun-runtime",
+   "titleZh": "Bun 运行时",
+   "description": "Bun as runtime, package manager, bundler, and test runner. When to choose Bun vs Node, migration notes, and Vercel support.",
+   "descriptionZh": "Bun 作为运行时、包管理器、打包器和测试运行器。何时选择 Bun 而非 Node、迁移说明以及 Vercel 支持。"
+  },
+  "community:testing-security:openclaw-openclaw-skills-1password-skill-md": {
+   "name": "1password",
+   "titleZh": "1Password 密码管理",
+   "description": "Set up and use 1Password CLI for sign-in, desktop integration, and reading or injecting secrets.",
+   "descriptionZh": "设置并使用 1Password CLI 进行登录、桌面集成以及读取或注入密钥。"
+  },
+  "community:testing-security:openclaw-openclaw-skills-spike-skill-md": {
+   "name": "spike",
+   "titleZh": "Spike 探索",
+   "description": "Run throwaway prototypes to validate feasibility, compare approaches, and report a verdict.",
+   "descriptionZh": "运行一次性原型以验证可行性、比较方案并给出结论。"
+  },
+  "community:testing-security:openclaw-openclaw-agents-skills-autoreview-skill-md": {
+   "name": "autoreview",
+   "titleZh": "自动代码审查",
+   "description": "Auto Review closeout. Codex review is the default when no engine is set and is the recommended reviewer.",
+   "descriptionZh": "Auto Review 收尾。未设置引擎时默认使用 Codex review，且它是推荐的审查器。"
+  },
+  "community:testing-security:openclaw-openclaw-agents-skills-control-ui-e2e-skill-md": {
+   "name": "control-ui-e2e",
+   "titleZh": "控制台 UI 端到端测试",
+   "description": "Use when testing, fixing, or extending the OpenClaw Control UI GUI with Vitest + Playwright end-to-end checks, mocked Gateway WebSocket flows, mocked dashboard runs, screenshots/videos, or agent-verifiable browser proof.",
+   "descriptionZh": "在测试、修复或扩展 OpenClaw Control UI GUI 时使用，包括 Vitest + Playwright 端到端检查、模拟 Gateway WebSocket 流程、模拟仪表盘运行、截图/视频，或可由 agent 验证的浏览器证明。"
+  },
+  "community:testing-security:openclaw-openclaw-agents-skills-crabbox-skill-md": {
+   "name": "crabbox",
+   "titleZh": "Crabbox 沙箱",
+   "description": "Use the Crabbox wrapper for OpenClaw remote validation across Linux, macOS, Windows, and WSL2, including delegated Blacksmith Testbox proof. Report the actual provider and id.",
+   "descriptionZh": "使用 Crabbox 包装器在 Linux、macOS、Windows 和 WSL2 上进行 OpenClaw 远程验证，包括委托的 Blacksmith Testbox 证明。报告实际使用的 provider 和 id。"
+  },
+  "community:testing-security:openclaw-openclaw-agents-skills-discord-user-post-skill-md": {
+   "name": "discord-user-post",
+   "titleZh": "Discord 用户发帖",
+   "description": "Post an approved message as the logged-in Discord user through the Discord desktop app. Use for release announcements or other direct user-authored Discord posts; not for OpenClaw channel sends, bots, webhooks, relays, agent sessions, or archive search.",
+   "descriptionZh": "通过 Discord 桌面应用以已登录的 Discord 用户身份发布已批准的消息。用于发布公告或其他由用户直接撰写的 Discord 帖子；不用于 OpenClaw 频道发送、机器人、webhook、中继、agent 会话或归档搜索。"
+  },
+  "community:testing-security:openclaw-openclaw-agents-skills-openclaw-pr-maintainer-skill-md": {
+   "name": "openclaw-pr-maintainer",
+   "titleZh": "OpenClaw PR 维护",
+   "description": "Use immediately for any pasted OpenClaw GitHub issue or PR URL/number, and for OpenClaw issue/PR review, triage, duplicate search, opener identity/who wrote it, author account age/activity, comments, labels, close, land, or maintainer evidence checks.",
+   "descriptionZh": "立即用于任何粘贴的 OpenClaw GitHub issue 或 PR URL/编号，以及 OpenClaw issue/PR 审查、分诊、重复搜索、发起者身份/作者是谁、作者账号年龄/活跃度、评论、标签、关闭、合并或维护者证据检查。"
+  },
+  "community:testing-security:openclaw-openclaw-agents-skills-openclaw-small-bugfix-sweep-skill-md": {
+   "name": "openclaw-small-bugfix-sweep",
+   "titleZh": "OpenClaw 小缺陷批量修复",
+   "description": "Fix only small, high-certainty OpenClaw bugs from a pasted issue/PR list after deep code review.",
+   "descriptionZh": "在深度代码审查后，仅修复粘贴的 issue/PR 列表中少量高确定性的 OpenClaw bug。"
+  },
+  "community:testing-security:openclaw-openclaw-agents-skills-parallels-discord-roundtrip-skill-md": {
+   "name": "parallels-discord-roundtrip",
+   "titleZh": "Parallels Discord 往返测试",
+   "description": "Run macOS Parallels smoke with Discord send, host verification, host reply, and guest readback proof.",
+   "descriptionZh": "运行 macOS Parallels 冒烟测试，包含 Discord 发送、主机验证、主机回复和客户机回读证明。"
+  },
+  "community:testing-security:openclaw-openclaw-agents-skills-release-openclaw-mac-skill-md": {
+   "name": "release-openclaw-mac",
+   "titleZh": "OpenClaw Mac 版发布",
+   "description": "Run or recover OpenClaw macOS release signing, notarization, appcast, and asset promotion.",
+   "descriptionZh": "运行或恢复 OpenClaw macOS 发布签名、公证、appcast 和资产推广。"
+  },
+  "community:data-ai:openclaw-openclaw-skills-gemini-skill-md": {
+   "name": "gemini",
+   "titleZh": "Gemini",
+   "description": "Gemini CLI one-shot prompts, summaries, generation, skills, hooks, MCP, or Gemma routing.",
+   "descriptionZh": "Gemini CLI 单次提示、摘要、生成、技能、钩子、MCP 或 Gemma 路由。"
+  },
+  "community:data-ai:openclaw-openclaw-skills-openai-whisper-skill-md": {
+   "name": "openai-whisper",
+   "titleZh": "OpenAI Whisper",
+   "description": "Local speech-to-text with the Whisper CLI (no API key).",
+   "descriptionZh": "使用 Whisper CLI 进行本地语音转文本（无需 API 密钥）。"
+  },
+  "community:data-ai:openclaw-openclaw-skills-sag-skill-md": {
+   "name": "sag",
+   "titleZh": "SAG 检索",
+   "description": "ElevenLabs text-to-speech with mac-style say UX.",
+   "descriptionZh": "ElevenLabs 文本转语音，具有 mac 风格的 say 用户体验。"
+  },
+  "community:data-ai:openclaw-openclaw-agents-skills-discord-clawd-skill-md": {
+   "name": "discord-clawd",
+   "titleZh": "Discord Clawd",
+   "description": "Use to talk to the Discord-backed OpenClaw agent/session; not for archive search.",
+   "descriptionZh": "用于与 Discord 支持的 OpenClaw agent/session 对话；不用于归档搜索。"
+  },
+  "community:data-ai:affaan-m-ecc-skills-agent-harness-construction-skill-md": {
+   "name": "agent-harness-construction",
+   "titleZh": "Agent 测试框架构建",
+   "description": "Design and optimize AI agent action spaces, tool definitions, and observation formatting for higher completion rates.",
+   "descriptionZh": "设计和优化 AI agent 动作空间、工具定义和观察格式，以提高完成率。"
+  },
+  "community:data-ai:affaan-m-ecc-skills-agentic-os-skill-md": {
+   "name": "agentic-os",
+   "titleZh": "Agent 操作系统",
+   "description": "Build persistent multi-agent operating systems on Claude Code. Covers kernel architecture, specialist agents, slash commands, file-based memory, scheduled automation, and state management without external databases.",
+   "descriptionZh": "在 Claude Code 上构建持久化多 agent 操作系统。涵盖内核架构、专家 agent、斜杠命令、基于文件的记忆、定时自动化和无需外部数据库的状态管理。"
+  },
+  "community:data-ai:affaan-m-ecc-skills-ai-first-engineering-skill-md": {
+   "name": "ai-first-engineering",
+   "titleZh": "AI 优先工程",
+   "description": "Engineering operating model for teams where AI agents generate a large share of implementation output.",
+   "descriptionZh": "适用于 AI agent 生成大量实现产出的团队的工程运营模型。"
+  },
+  "community:data-ai:affaan-m-ecc-skills-blender-motion-state-inspection-skill-md": {
+   "name": "blender-motion-state-inspection",
+   "titleZh": "Blender 运动状态检查",
+   "description": "Use this skill when inspecting Blender characters, rigs, poses, animation retargeting, ground contact, facing direction, or model-vs-motion alignment where screenshots alone are not enough.",
+   "descriptionZh": "当检查 Blender 角色、绑定、姿势、动画重定向、地面接触、朝向或模型与动作对齐时使用此技能，仅靠截图不够。"
+  },
+  "community:data-ai:affaan-m-ecc-skills-claude-devfleet-skill-md": {
+   "name": "claude-devfleet",
+   "titleZh": "Claude 开发舰队",
+   "description": "Orchestrate multi-agent coding tasks via Claude DevFleet — plan projects, dispatch parallel agents in isolated worktrees, monitor progress, and read structured reports.",
+   "descriptionZh": "通过 Claude DevFleet 编排多 agent 编码任务——规划项目、在隔离 worktree 中派发并行 agent、监控进度并读取结构化报告。"
+  },
+  "community:data-ai:affaan-m-ecc-agents-skills-agent-introspection-debugging-skill-md": {
+   "name": "agent-introspection-debugging",
+   "titleZh": "Agent 自省调试",
+   "description": "Structured self-debugging workflow for AI agent failures using capture, diagnosis, contained recovery, and introspection reports.",
+   "descriptionZh": "针对 AI agent 失败的结构化自调试工作流，使用捕获、诊断、受控恢复和内省报告。"
+  },
+  "community:devops:openclaw-openclaw-skills-gh-issues-skill-md": {
+   "name": "gh-issues",
+   "titleZh": "GitHub 议题管理",
+   "description": "Fetch GitHub issues, select candidates, spawn background fix agents, open PRs, and optionally process PR review comments.",
+   "descriptionZh": "获取 GitHub issue、筛选候选、启动后台修复 agent、打开 PR，并可选处理 PR 审查评论。"
+  },
+  "community:devops:openclaw-openclaw-skills-sherpa-onnx-tts-skill-md": {
+   "name": "sherpa-onnx-tts",
+   "titleZh": "Sherpa-ONNX 语音合成",
+   "description": "Local text-to-speech via sherpa-onnx (offline, no cloud)",
+   "descriptionZh": "通过 sherpa-onnx 实现本地文本转语音（离线，无云端）"
+  },
+  "community:devops:openclaw-openclaw-skills-taskflow-skill-md": {
+   "name": "taskflow",
+   "titleZh": "任务流",
+   "description": "Coordinate multi-step detached tasks as one durable TaskFlow job with owner context, state, waits, and child tasks.",
+   "descriptionZh": "将多步骤分离任务协调为一个持久化 TaskFlow 作业，包含所有者上下文、状态、等待和子任务。"
+  },
+  "community:devops:openclaw-openclaw-agents-skills-agent-transcript-skill-md": {
+   "name": "agent-transcript",
+   "titleZh": "Agent 对话记录",
+   "description": "Add a redacted agent transcript section to GitHub PR or issue bodies during OpenClaw agent-created PR/issue workflows.",
+   "descriptionZh": "在 OpenClaw agent 创建的 PR/issue 工作流中，向 GitHub PR 或 issue 正文添加脱敏的 agent 转录部分。"
+  },
+  "community:devops:openclaw-openclaw-agents-skills-gitcrawl-skill-md": {
+   "name": "gitcrawl",
+   "titleZh": "Git 仓库爬取",
+   "description": "GitHub archive: issue/PR search, sync freshness, duplicate clusters, gh-shim PR status, and Gitcrawl repo work.",
+   "descriptionZh": "GitHub 归档：issue/PR 搜索、同步新鲜度、重复集群、gh-shim PR 状态，以及 Gitcrawl 仓库工作。"
+  },
+  "community:devops:openclaw-openclaw-agents-skills-openclaw-parallels-smoke-skill-md": {
+   "name": "openclaw-parallels-smoke",
+   "titleZh": "OpenClaw Parallels 冒烟测试",
+   "description": "Run, rerun, debug, or interpret OpenClaw Parallels install, onboarding, gateway smoke, and upgrade checks.",
+   "descriptionZh": "运行、重跑、调试或解读 OpenClaw Parallels 安装、引导、网关冒烟测试和升级检查。"
+  },
+  "community:devops:openclaw-openclaw-agents-skills-openclaw-secret-scanning-maintainer-skill-md": {
+   "name": "openclaw-secret-scanning-maintainer",
+   "titleZh": "OpenClaw 密钥扫描维护",
+   "description": "Triage, redact, clean up, and resolve OpenClaw GitHub Secret Scanning alerts in issues or PRs.",
+   "descriptionZh": "分诊、脱敏、清理并解决 issue 或 PR 中的 OpenClaw GitHub Secret Scanning 告警。"
+  },
+  "community:devops:openclaw-openclaw-agents-skills-release-openclaw-nightly-skill-md": {
+   "name": "release-openclaw-nightly",
+   "titleZh": "OpenClaw 夜间版发布",
+   "description": "OpenClaw Tideclaw alpha/nightly release automation: isolated branches, local fixes, release CI, branch retention, and forward-port to main.",
+   "descriptionZh": "OpenClaw Tideclaw alpha/nightly 发布自动化：隔离分支、本地修复、发布 CI、分支保留，以及前向移植到 main。"
+  },
+  "community:devops:openclaw-openclaw-agents-skills-release-openclaw-plugin-testing-skill-md": {
+   "name": "release-openclaw-plugin-testing",
+   "titleZh": "OpenClaw 插件测试发布",
+   "description": "Plan and run pre-release OpenClaw plugin validation across bundled plugins, package artifacts, lifecycle commands, doctor/fix, config round-trip, gateway startup, SDK compatibility, Docker E2E, Package Acceptance, and Testbox proof.",
+   "descriptionZh": "规划并运行发布前 OpenClaw 插件验证，涵盖捆绑插件、包产物、生命周期命令、doctor/fix、配置往返、网关启动、SDK 兼容性、Docker E2E、Package Acceptance 和 Testbox 证明。"
+  },
+  "community:devops:openclaw-openclaw-agents-skills-tag-duplicate-prs-issues-skill-md": {
+   "name": "tag-duplicate-prs-issues",
+   "titleZh": "重复 PR 与议题标记",
+   "description": "Use gitcrawl to search duplicate OpenClaw PRs/issues, group related work in prtags, and sync duplicate state to GitHub.",
+   "descriptionZh": "使用 gitcrawl 搜索重复的 OpenClaw PR/issue，在 prtags 中分组相关工作，并将重复状态同步到 GitHub。"
+  },
+  "community:debugging:openclaw-openclaw-skills-node-connect-skill-md": {
+   "name": "node-connect",
+   "titleZh": "节点连接",
+   "description": "Diagnose OpenClaw Android, iOS, or macOS node pairing, QR/setup code, route, auth, and connection failures.",
+   "descriptionZh": "诊断 OpenClaw Android、iOS 或 macOS 节点配对、QR/设置码、路由、认证和连接失败。"
+  },
+  "community:debugging:openclaw-openclaw-skills-oracle-skill-md": {
+   "name": "oracle",
+   "titleZh": "Oracle 数据库",
+   "description": "Oracle CLI second-model review/debug/refactor/design with selected files, dry-run token checks, API or browser engine.",
+   "descriptionZh": "使用 Oracle CLI 进行第二模型审查/调试/重构/设计，支持选定文件、dry-run token 检查、API 或浏览器引擎。"
+  },
+  "community:debugging:openclaw-openclaw-skills-python-debugpy-skill-md": {
+   "name": "python-debugpy",
+   "titleZh": "Python Debugpy 调试",
+   "description": "Debug Python with pdb, breakpoint(), post-mortem inspection, and debugpy remote attach.",
+   "descriptionZh": "使用 pdb、breakpoint()、事后检查和 debugpy 远程附加调试 Python。"
+  },
+  "community:debugging:openclaw-openclaw-skills-session-logs-skill-md": {
+   "name": "session-logs",
+   "titleZh": "会话日志",
+   "description": "Search and analyze your own session logs (older/parent conversations) using jq.",
+   "descriptionZh": "使用 jq 搜索并分析你自己的会话日志（较早/父级对话）。"
+  },
+  "community:debugging:openclaw-openclaw-skills-songsee-skill-md": {
+   "name": "songsee",
+   "titleZh": "Songsee 音乐识别",
+   "description": "Generate spectrograms and feature-panel visualizations from audio with the songsee CLI.",
+   "descriptionZh": "使用 songsee CLI 从音频生成频谱图和特征面板可视化。"
+  },
+  "community:debugging:openclaw-openclaw-skills-weather-skill-md": {
+   "name": "weather",
+   "titleZh": "天气查询",
+   "description": "Current weather and forecasts with web_fetch, falling back to wttr.in curl for locations, rain, temperature, travel planning.",
+   "descriptionZh": "使用 web_fetch 获取当前天气和预报，位置、降雨、温度、出行规划时回退到 wttr.in curl。"
+  },
+  "community:debugging:openclaw-openclaw-agents-skills-channel-message-flows-skill-md": {
+   "name": "channel-message-flows",
+   "titleZh": "频道消息流",
+   "description": "Use when running QA Lab channel message flow evidence.",
+   "descriptionZh": "在运行 QA Lab 频道消息流证据时使用。"
+  },
+  "community:debugging:openclaw-openclaw-agents-skills-clawdtributor-skill-md": {
+   "name": "clawdtributor",
+   "titleZh": "Clawdtributor 分发",
+   "description": "Use for OpenClaw clawtributors PR/issue triage: Discrawl discovery, live-open rechecks, deep review, topic grouping, and compact @handle/LOC/type/blast/verification summaries.",
+   "descriptionZh": "用于 OpenClaw clawtributors 的 PR/issue 分诊：Discrawl 发现、live-open 复查、深度审查、主题分组，以及紧凑的 @handle/LOC/type/blast/verification 摘要。"
+  },
+  "community:debugging:openclaw-openclaw-agents-skills-discrawl-skill-md": {
+   "name": "discrawl",
+   "titleZh": "Discord 爬取",
+   "description": "Discord archive: search, sync freshness, DMs, summaries, TUI, repo/release work.",
+   "descriptionZh": "Discord 归档：搜索、同步新鲜度、私信、摘要、TUI、仓库/发布工作。"
+  },
+  "community:debugging:openclaw-openclaw-agents-skills-notcrawl-skill-md": {
+   "name": "notcrawl",
+   "titleZh": "Notion 爬取",
+   "description": "Notion archive: search, sync freshness, pages/databases, Markdown exports, SQL counts, and Notcrawl repo work.",
+   "descriptionZh": "Notion 归档：搜索、同步新鲜度、页面/数据库、Markdown 导出、SQL 计数，以及 Notcrawl 仓库工作。"
+  },
+  "community:sales-marketing:obra-superpowers-skills-using-superpowers-skill-md": {
+   "name": "using-superpowers",
+   "titleZh": "使用 Superpowers",
+   "description": "Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions",
+   "descriptionZh": "在开始任何对话时使用——确立如何查找和使用技能，要求在做出任何响应（包括澄清性问题）之前先调用技能"
+  },
+  "community:sales-marketing:affaan-m-ecc-skills-competitive-report-structure-skill-md": {
+   "name": "competitive-report-structure",
+   "titleZh": "竞品报告结构",
+   "description": "Use after benchmark-methodology has produced scored competitor profile cards. Assembles findings into a decision-grade report: landscape map, competitor profiles, benchmarking matrix, white-space analysis, strategic recommendations, and team alignment trigger questions. Final step in the three-skill competitive pipeline.",
+   "descriptionZh": "在 benchmark-methodology 生成带评分的竞争对手画像卡片后使用。将发现汇编成决策级报告：格局图、竞争对手画像、基准测试矩阵、空白领域分析、战略建议，以及团队对齐触发问题。三技能竞争分析流程的最后一步。"
+  },
+  "community:sales-marketing:affaan-m-ecc-skills-connections-optimizer-skill-md": {
+   "name": "connections-optimizer",
+   "titleZh": "连接优化器",
+   "description": "Reorganize the user's X and LinkedIn network with review-first pruning, add/follow recommendations, and channel-specific warm outreach drafted in the user's real voice. Use when the user wants to clean up following lists, grow toward current priorities, or rebalance a social graph around higher-signal relationships.",
+   "descriptionZh": "通过审查优先的清理、添加/关注建议，以及以用户真实口吻起草的渠道专属暖场外联，重组用户的 X 和 LinkedIn 人脉网络。当用户想要清理关注列表、围绕当前优先事项拓展人脉，或围绕更高信号的关系重新平衡社交图谱时使用。"
+  },
+  "community:sales-marketing:affaan-m-ecc-skills-customs-trade-compliance-skill-md": {
+   "name": "customs-trade-compliance",
+   "titleZh": "海关贸易合规",
+   "description": "Codified expertise for customs documentation, tariff classification, duty optimization, restricted party screening, and regulatory compliance across multiple jurisdictions. Informed by trade compliance specialists with 15+ years experience. Includes HS classification logic, Incoterms application, FTA utilization, and penalty mitigation. Use when handling customs clearance, tariff classification, trade compliance, import/export documentation, or duty optimization.",
+   "descriptionZh": "涵盖多个司法管辖区的海关单证、关税归类、关税优化、受限方筛查和监管合规的成体系专业知识。由拥有 15 年以上经验的贸易合规专家提供依据。包括 HS 归类逻辑、Incoterms 应用、FTA 利用和处罚缓解。在处理清关、关税归类、贸易合规、进出口单证或关税优化时使用。"
+  },
+  "community:sales-marketing:affaan-m-ecc-skills-dynamic-workflow-mode-skill-md": {
+   "name": "dynamic-workflow-mode",
+   "titleZh": "动态工作流模式",
+   "description": "Design task-local harnesses, eval gates, and reusable skill extraction for Claude dynamic workflow mode and other adaptive agent harnesses.",
+   "descriptionZh": "为 Claude 动态工作流模式和其他自适应 Agent harness 设计任务本地 harness、评估门禁和可复用技能提取。"
+  },
+  "community:sales-marketing:affaan-m-ecc-skills-finance-billing-ops-skill-md": {
+   "name": "finance-billing-ops",
+   "titleZh": "财务计费运维",
+   "description": "Evidence-first revenue, pricing, refunds, team-billing, and billing-model truth workflow for ECC. Use when the user wants a sales snapshot, pricing comparison, duplicate-charge diagnosis, or code-backed billing reality instead of generic payments advice.",
+   "descriptionZh": "面向 ECC 的证据优先的收入、定价、退款、团队计费和计费模型真相工作流。当用户想要销售快照、定价对比、重复扣费诊断，或基于代码的计费现实而非通用支付建议时使用。"
+  },
+  "community:sales-marketing:affaan-m-ecc-skills-frontend-design-direction-skill-md": {
+   "name": "frontend-design-direction",
+   "titleZh": "前端设计方向",
+   "description": "Set an ECC-specific frontend design direction for production UI work. Use when building or improving websites, dashboards, applications, components, landing pages, visual tools, or any web UI that needs stronger product-specific design judgment.",
+   "descriptionZh": "为生产级 UI 工作设定 ECC 专属的前端设计方向。在构建或改进网站、仪表盘、应用、组件、落地页、可视化工具，或任何需要更强产品专属设计判断的 Web UI 时使用。"
+  },
+  "community:sales-marketing:affaan-m-ecc-skills-healthcare-emr-patterns-skill-md": {
+   "name": "healthcare-emr-patterns",
+   "titleZh": "医疗 EMR 模式",
+   "description": "EMR/EHR development patterns for healthcare applications. Clinical safety, encounter workflows, prescription generation, clinical decision support integration, and accessibility-first UI for medical data entry.",
+   "descriptionZh": "面向医疗保健应用的 EMR/EHR 开发模式。临床安全、就诊工作流、处方生成、临床决策支持集成，以及面向医疗数据录入的无障碍优先 UI。"
+  },
+  "community:sales-marketing:affaan-m-ecc-skills-hookify-rules-skill-md": {
+   "name": "hookify-rules",
+   "titleZh": "Hookify 规则",
+   "description": "This skill should be used when the user asks to create a hookify rule, write a hook rule, configure hookify, add a hookify rule, or needs guidance on hookify rule syntax and patterns.",
+   "descriptionZh": "当用户要求创建 hookify 规则、编写 hook 规则、配置 hookify、添加 hookify 规则，或需要 hookify 规则语法与模式方面的指导时，应使用此技能。"
+  },
+  "community:sales-marketing:affaan-m-ecc-skills-inventory-demand-planning-skill-md": {
+   "name": "inventory-demand-planning",
+   "titleZh": "库存需求规划",
+   "description": "Codified expertise for demand forecasting, safety stock optimization, replenishment planning, and promotional lift estimation at multi-location retailers. Informed by demand planners with 15+ years experience managing hundreds of SKUs. Includes forecasting method selection, ABC/XYZ analysis, seasonal transition management, and vendor negotiation frameworks. Use when forecasting demand, setting safety stock, planning replenishment, managing promotions, or optimizing inventory levels.",
+   "descriptionZh": "面向多门店零售商的需求预测、安全库存优化、补货规划和促销提升估算的体系化专业知识。源自拥有 15 年以上经验、管理数百个 SKU 的需求计划人员。包括预测方法选择、ABC/XYZ 分析、季节性过渡管理和供应商谈判框架。适用于需求预测、设置安全库存、规划补货、管理促销或优化库存水平。"
+  },
+  "community:system-admin:openclaw-openclaw-skills-openhue-skill-md": {
+   "name": "openhue",
+   "titleZh": "OpenHue 灯光控制",
+   "description": "Control Philips Hue lights and scenes via the OpenHue CLI.",
+   "descriptionZh": "通过 OpenHue CLI 控制 Philips Hue 灯光和场景。"
+  },
+  "community:system-admin:openclaw-openclaw-skills-sonoscli-skill-md": {
+   "name": "sonoscli",
+   "titleZh": "Sonos 命令行",
+   "description": "Control Sonos speakers (discover/status/play/volume/group).",
+   "descriptionZh": "控制 Sonos 音箱（发现/状态/播放/音量/分组）。"
+  },
+  "community:system-admin:openclaw-openclaw-skills-spotify-player-skill-md": {
+   "name": "spotify-player",
+   "titleZh": "Spotify 播放器",
+   "description": "Terminal Spotify playback/search via spogo (preferred) or spotify_player.",
+   "descriptionZh": "通过 spogo（首选）或 spotify_player 在终端中进行 Spotify 播放/搜索。"
+  },
+  "community:system-admin:openclaw-openclaw-skills-tmux-skill-md": {
+   "name": "tmux",
+   "titleZh": "tmux",
+   "description": "Control tmux sessions/panes for interactive CLIs: list, capture output, send keys, paste text, monitor prompts.",
+   "descriptionZh": "控制 tmux 会话/窗格以操作交互式 CLI：列出、捕获输出、发送按键、粘贴文本、监控提示符。"
+  },
+  "community:system-admin:openclaw-openclaw-skills-xurl-skill-md": {
+   "name": "xurl",
+   "titleZh": "X URL 工具",
+   "description": "xurl CLI for authenticated X posts, replies, reads/search, DMs, media upload, followers, auth status, or raw v2 API calls.",
+   "descriptionZh": "使用 xurl CLI 进行已认证的 X 发帖、回复、读取/搜索、私信、媒体上传、关注者、认证状态或原始 v2 API 调用。"
+  },
+  "community:system-admin:openclaw-openclaw-agents-skills-clawsweeper-skill-md": {
+   "name": "clawsweeper",
+   "titleZh": "ClawSweeper",
+   "description": "Use for all ClawSweeper work: OpenClaw issue/PR sweep reports, commit-review reports, repair jobs, cloud fix PRs, @clawsweeper maintainer mention commands, trusted ClawSweeper-reviewed autofix/automerge, GitHub Actions monitoring, permissions, gates, and manual backfills.",
+   "descriptionZh": "用于所有 ClawSweeper 工作：OpenClaw issue/PR 扫描报告、提交审查报告、修复任务、云端修复 PR、@clawsweeper 维护者提及命令、受信任的 ClawSweeper 审查自动修复/自动合并、GitHub Actions 监控、权限、门禁和手动回填。"
+  },
+  "community:system-admin:openclaw-openclaw-extensions-feishu-skills-feishu-drive-skill-md": {
+   "name": "feishu-drive",
+   "titleZh": "飞书云盘",
+   "description": "Feishu cloud storage file management. Activate when user mentions cloud space, folders, drive.",
+   "descriptionZh": "飞书云存储文件管理。当用户提及云空间、文件夹、云盘时激活。"
+  },
+  "community:system-admin:openclaw-openclaw-extensions-feishu-skills-feishu-perm-skill-md": {
+   "name": "feishu-perm",
+   "titleZh": "飞书权限",
+   "description": "Feishu permission management for documents and files. Activate when user mentions sharing, permissions, collaborators.",
+   "descriptionZh": "飞书文档和文件的权限管理。当用户提及共享、权限、协作者时激活。"
+  },
+  "community:system-admin:openclaw-openclaw-extensions-open-prose-skills-prose-skill-md": {
+   "name": "prose",
+   "titleZh": "Prose",
+   "description": "OpenProse VM skill pack. Activate on any `prose` command, .prose files, or OpenProse mentions; orchestrates multi-agent workflows.",
+   "descriptionZh": "OpenProse VM 技能包。在任何 `prose` 命令、.prose 文件或提及 OpenProse 时激活；用于编排多智能体工作流。"
+  },
+  "community:system-admin:affaan-m-ecc-skills-autonomous-agent-harness-skill-md": {
+   "name": "autonomous-agent-harness",
+   "titleZh": "自主代理框架",
+   "description": "Transform Claude Code into a fully autonomous agent system with persistent memory, scheduled operations, computer use, and task queuing. Replaces standalone agent frameworks (Hermes, AutoGPT) by leveraging Claude Code's native crons, dispatch, MCP tools, and memory. Use when the user wants continuous autonomous operation, scheduled tasks, or a self-directing agent loop.",
+   "descriptionZh": "将 Claude Code 转变为具备持久记忆、定时操作、计算机使用和任务队列的完全自主智能体系统。通过利用 Claude Code 原生的 crons、dispatch、MCP 工具和记忆，替代独立的智能体框架（Hermes、AutoGPT）。当用户需要持续自主运行、定时任务或自主导向的智能体循环时使用。"
+  },
+  "community:code-quality:react-react-claude-skills-fix-skill-md": {
+   "name": "fix",
+   "titleZh": "修复",
+   "description": "Use when you have lint errors, formatting issues, or before committing code to ensure it passes CI.",
+   "descriptionZh": "当存在 lint 错误、格式问题，或在提交代码前确保其通过 CI 时使用。"
+  },
+  "community:code-quality:react-react-claude-skills-verify-skill-md": {
+   "name": "verify",
+   "titleZh": "验证",
+   "description": "Use when you want to validate changes before committing, or when you need to check all React contribution requirements.",
+   "descriptionZh": "当你想在提交前验证更改，或需要检查所有 React 贡献要求时使用。"
+  },
+  "community:code-quality:affaan-m-ecc-skills-codehealth-mcp-skill-md": {
+   "name": "codehealth-mcp",
+   "titleZh": "代码健康 MCP",
+   "description": "Real-time structural Code Health via CodeScene MCP — review before edits, verify score deltas after changes, gate commits and PRs. Use when reviewing code quality, refactoring, checking if AI changes degraded a file, or before commit/PR.",
+   "descriptionZh": "通过 CodeScene MCP 实时获取结构化代码健康度——编辑前审查，更改后验证分数变化，把关提交和 PR。适用于审查代码质量、重构、检查 AI 更改是否导致文件质量下降，或提交/PR 之前。"
+  },
+  "community:code-quality:affaan-m-ecc-skills-configure-ecc-skill-md": {
+   "name": "configure-ecc",
+   "titleZh": "配置 ECC",
+   "description": "Interactive installer for Everything Claude Code — guides users through selecting and installing skills and rules to user-level or project-level directories, verifies paths, and optionally optimizes installed files.",
+   "descriptionZh": "Everything Claude Code 的交互式安装器——引导用户选择并安装技能和规则到用户级或项目级目录，验证路径，并可选优化已安装文件。"
+  },
+  "community:code-quality:affaan-m-ecc-skills-cpp-coding-standards-skill-md": {
+   "name": "cpp-coding-standards",
+   "titleZh": "C++ 编码规范",
+   "description": "C++ coding standards based on the C++ Core Guidelines (isocpp.github.io). Use when writing, reviewing, or refactoring C++ code to enforce modern, safe, and idiomatic practices.",
+   "descriptionZh": "基于 C++ Core Guidelines（isocpp.github.io）的 C++ 编码标准。在编写、审查或重构 C++ 代码时使用，以推行现代、安全且符合惯用法的实践。"
+  },
+  "community:code-quality:affaan-m-ecc-skills-gateguard-skill-md": {
+   "name": "gateguard",
+   "titleZh": "GateGuard",
+   "description": "Fact-forcing gate that blocks Edit/Write/Bash (including MultiEdit) and demands concrete investigation (importers, data schemas, user instruction) before allowing the action. Measurably improves output quality by +2.25 points vs ungated agents.",
+   "descriptionZh": "强制事实的门禁，会阻止 Edit/Write/Bash（包括 MultiEdit），并要求在允许操作前进行具体调查（导入方、数据模式、用户指令）。与无门禁的 agent 相比，可测量地将输出质量提升 +2.25 分。"
+  },
+  "community:code-quality:affaan-m-ecc-skills-laravel-verification-skill-md": {
+   "name": "laravel-verification",
+   "titleZh": "Laravel 验证",
+   "description": "Verification loop for Laravel projects: env checks, linting, static analysis, tests with coverage, security scans, and deployment readiness.",
+   "descriptionZh": "Laravel 项目的验证循环：环境检查、lint、静态分析、带覆盖率的测试、安全扫描和部署就绪检查。"
+  },
+  "community:code-quality:affaan-m-ecc-skills-orch-change-feature-skill-md": {
+   "name": "orch-change-feature",
+   "titleZh": "编排功能变更",
+   "description": "Orchestrate altering an existing, working feature to new desired behavior — update its tests to the new spec, change the implementation to match, review, and gated commit. Use when behavior is not broken but should be different.",
+   "descriptionZh": "编排将现有可用功能改为新的期望行为——按新规范更新其测试，修改实现以匹配，审查，并门禁提交。适用于行为未损坏但应有所不同的情况。"
+  },
+  "community:code-quality:affaan-m-ecc-skills-plankton-code-quality-skill-md": {
+   "name": "plankton-code-quality",
+   "titleZh": "Plankton 代码质量",
+   "description": "Write-time code quality enforcement using Plankton — auto-formatting, linting, and Claude-powered fixes on every file edit via hooks.",
+   "descriptionZh": "使用 Plankton 在写入时强制执行代码质量——通过钩子在每次文件编辑时自动格式化、lint 和 Claude 驱动的修复。"
+  },
+  "community:code-quality:affaan-m-ecc-skills-quarkus-verification-skill-md": {
+   "name": "quarkus-verification",
+   "titleZh": "Quarkus 验证",
+   "description": "Verification loop for Quarkus projects: build, static analysis, tests with coverage, security scans, native compilation, and diff review before release or PR.",
+   "descriptionZh": "Quarkus 项目的验证循环：构建、静态分析、带覆盖率的测试、安全扫描、原生编译，以及发布或 PR 前的差异审查。"
+  },
+  "community:llm-ai:affaan-m-ecc-skills-dmux-workflows-skill-md": {
+   "name": "dmux-workflows",
+   "titleZh": "dmux 工作流",
+   "description": "Multi-agent orchestration using dmux (tmux pane manager for AI agents). Patterns for parallel agent workflows across Claude Code, Codex, OpenCode, and other harnesses. Use when running multiple agent sessions in parallel or coordinating multi-agent development workflows.",
+   "descriptionZh": "使用 dmux（面向 AI agent 的 tmux 窗格管理器）进行多 agent 编排。涵盖跨 Claude Code、Codex、OpenCode 及其他 harness 的并行 agent 工作流模式。适用于并行运行多个 agent 会话或协调多 agent 开发工作流。"
+  },
+  "community:llm-ai:affaan-m-ecc-skills-gan-style-harness-skill-md": {
+   "name": "gan-style-harness",
+   "titleZh": "GAN 风格框架",
+   "description": "GAN-inspired Generator-Evaluator agent harness for building high-quality applications autonomously. Based on Anthropic's March 2026 harness design paper.",
+   "descriptionZh": "受 GAN 启发的 Generator-Evaluator agent harness，用于自主构建高质量应用。基于 Anthropic 2026 年 3 月的 harness 设计论文。"
+  },
+  "community:llm-ai:affaan-m-ecc-skills-iterative-retrieval-skill-md": {
+   "name": "iterative-retrieval",
+   "titleZh": "迭代检索",
+   "description": "Pattern for progressively refining context retrieval to solve the subagent context problem",
+   "descriptionZh": "逐步细化上下文检索以解决子代理上下文问题的模式"
+  },
+  "community:llm-ai:affaan-m-ecc-skills-lead-intelligence-skill-md": {
+   "name": "lead-intelligence",
+   "titleZh": "线索情报",
+   "description": "AI-native lead intelligence and outreach pipeline. Replaces Apollo, Clay, and ZoomInfo with agent-powered signal scoring, mutual ranking, warm path discovery, source-derived voice modeling, and channel-specific outreach across email, LinkedIn, and X. Use when the user wants to find, qualify, and reach high-value contacts.",
+   "descriptionZh": "AI 原生的潜在客户情报与外联流水线。用由代理驱动的信号评分、双向排名、暖路径发现、基于来源的声音建模，以及跨 email、LinkedIn 和 X 的渠道专属外联，取代 Apollo、Clay 和 ZoomInfo。适用于用户想要寻找、筛选并触达高价值联系人的场景。"
+  },
+  "community:llm-ai:affaan-m-ecc-skills-orch-pipeline-skill-md": {
+   "name": "orch-pipeline",
+   "titleZh": "编排流水线",
+   "description": "Shared orchestration engine for the orch-* skill family. Defines the gated Research-Plan-TDD-Review-Commit pipeline, the size classifier, the agent map, and the two human gates that the orch-* operation skills delegate to. Not usually invoked directly.",
+   "descriptionZh": "orch-* 技能系列共用的编排引擎。定义了带门控的 Research-Plan-TDD-Review-Commit 流水线、规模分类器、代理映射，以及 orch-* 操作技能所委托的两个人工门控。通常不直接调用。"
+  },
+  "community:llm-ai:affaan-m-ecc-skills-plan-orchestrate-skill-md": {
+   "name": "plan-orchestrate",
+   "titleZh": "规划与编排",
+   "description": "Read a plan document, decompose it into steps, design a per-step agent chain from the ECC catalogue, and emit ready-to-paste /orchestrate custom prompts. Generative only — never invokes /orchestrate itself. Use when the user has a multi-step plan and wants to drive it through orchestrate without composing chains by hand.",
+   "descriptionZh": "读取计划文档，将其分解为步骤，从 ECC 目录中为每一步设计代理链，并输出可直接粘贴的 /orchestrate 自定义提示词。仅生成，从不自行调用 /orchestrate。适用于用户有多步骤计划，并希望无需手动组合链即可通过 orchestrate 驱动它的场景。"
+  },
+  "community:llm-ai:affaan-m-ecc-skills-skill-comply-skill-md": {
+   "name": "skill-comply",
+   "titleZh": "技能合规",
+   "description": "Visualize whether skills, rules, and agent definitions are actually followed — auto-generates scenarios at 3 prompt strictness levels, runs agents, classifies behavioral sequences, and reports compliance rates with full tool call timelines",
+   "descriptionZh": "可视化技能、规则和代理定义是否真正被遵循——自动生成 3 个提示词严格度级别的场景，运行代理，对行为序列进行分类，并报告合规率及完整的工具调用时间线"
+  },
+  "community:llm-ai:affaan-m-ecc-skills-team-builder-skill-md": {
+   "name": "team-builder",
+   "titleZh": "团队构建器",
+   "description": "Interactive agent picker for composing and dispatching parallel teams",
+   "descriptionZh": "用于组合和分派并行团队的交互式代理选择器"
+  },
+  "community:llm-ai:affaan-m-ecc-docs-zh-cn-skills-ai-regression-testing-skill-md": {
+   "name": "ai-regression-testing",
+   "titleZh": "AI 回归测试",
+   "description": "AI辅助开发的回归测试策略。沙盒模式API测试，无需依赖数据库，自动化的缺陷检查工作流程，以及捕捉AI盲点的模式，其中同一模型编写和审查代码。",
+   "descriptionZh": "AI 辅助开发的回归测试策略：无需数据库的沙盒式 API 测试、自动化缺陷检查流程，以及用于发现 AI 盲点的模式，其中同一模型同时编写和审查代码。"
+  },
+  "community:llm-ai:affaan-m-ecc-docs-ja-jp-skills-autonomous-loops-skill-md": {
+   "name": "autonomous-loops",
+   "titleZh": "自主循环",
+   "description": "自動Claude Codeループのパターンとアーキテクチャ — シンプルな順序パイプラインからRFC駆動マルチエージェントDAGシステムまで。",
+   "descriptionZh": "Claude Code 自主循环的模式与架构，从简单顺序流水线到 RFC 驱动的多智能体 DAG 系统。"
+  },
+  "community:git-workflows:openclaw-openclaw-skills-github-skill-md": {
+   "name": "github",
+   "titleZh": "GitHub",
+   "description": "GitHub CLI for issues, PRs, CI/check logs, comments, reviews, releases, repos, and gh api queries.",
+   "descriptionZh": "用于 issues、PR、CI/检查日志、评论、审查、发布、仓库以及 gh api 查询的 GitHub CLI。"
+  },
+  "community:git-workflows:affaan-m-ecc-skills-flox-environments-skill-md": {
+   "name": "flox-environments",
+   "titleZh": "Flox 环境",
+   "description": "Create reproducible, cross-platform (macOS/Linux) development environments with Flox, a declarative Nix-based environment manager. Use when setting up project toolchains for any language, installing system-level dependencies (compilers, databases, native libs like openssl/BLAS), pinning exact package versions for a team, running local services (PostgreSQL, Redis, Kafka), onboarding developers with one command, or solving 'works on my machine' problems — including agent/vibe-coding setups that need project-scoped tools without sudo. Also use when the user mentions .flox/, manifest.toml, flox activate, or FloxHub.",
+   "descriptionZh": "使用 Flox（基于 Nix 的声明式环境管理器）创建可复现的跨平台（macOS/Linux）开发环境。适用于为任意语言搭建项目工具链、安装系统级依赖（编译器、数据库、openssl/BLAS 等原生库）、为团队固定精确的包版本、运行本地服务（PostgreSQL、Redis、Kafka）、用一条命令完成开发者入职，或解决“在我机器上能跑”的问题——包括需要项目级工具且无需 sudo 的代理/氛围编程配置。也适用于用户提到 .flox/、manifest.toml、flox activate 或 FloxHub 的场景。"
+  },
+  "community:git-workflows:affaan-m-ecc-skills-git-workflow-skill-md": {
+   "name": "git-workflow",
+   "titleZh": "Git 工作流",
+   "description": "Git workflow patterns including branching strategies, commit conventions, merge vs rebase, conflict resolution, and collaborative development best practices for teams of all sizes.",
+   "descriptionZh": "Git 工作流模式，包括分支策略、提交约定、合并与变基、冲突解决，以及适用于各种规模团队的协作开发最佳实践。"
+  },
+  "community:git-workflows:affaan-m-ecc-skills-github-ops-skill-md": {
+   "name": "github-ops",
+   "titleZh": "GitHub 运维",
+   "description": "GitHub repository operations, automation, and management. Issue triage, PR management, CI/CD operations, release management, and security monitoring using the gh CLI. Use when the user wants to manage GitHub issues, PRs, CI status, releases, contributors, stale items, or any GitHub operational task beyond simple git commands.",
+   "descriptionZh": "GitHub 仓库操作、自动化与管理。使用 gh CLI 进行 issue 分类、PR 管理、CI/CD 操作、发布管理和安全监控。适用于用户想要管理 GitHub issues、PR、CI 状态、发布、贡献者、陈旧条目，或任何超出简单 git 命令的 GitHub 操作任务的场景。"
+  },
+  "community:git-workflows:affaan-m-ecc-skills-opensource-pipeline-skill-md": {
+   "name": "opensource-pipeline",
+   "titleZh": "开源流水线",
+   "description": "Open-source pipeline: fork, sanitize, and package private projects for safe public release. Chains 3 agents (forker, sanitizer, packager). Triggers: '/opensource', 'open source this', 'make this public', 'prepare for open source'.",
+   "descriptionZh": "开源流水线：fork、清理并打包私有项目，以便安全公开发布。串联 3 个代理（forker、sanitizer、packager）。触发词：'/opensource'、'open source this'、'make this public'、'prepare for open source'。"
+  },
+  "community:git-workflows:affaan-m-ecc-skills-swift-concurrency-6-2-skill-md": {
+   "name": "swift-concurrency-6-2",
+   "titleZh": "Swift 并发 6.2",
+   "description": "Swift 6.2 Approachable Concurrency — single-threaded by default, @concurrent for explicit background offloading, isolated conformances for main actor types.",
+   "descriptionZh": "Swift 6.2 易用并发——默认单线程，使用 @concurrent 显式卸载到后台，为主 actor 类型提供隔离一致性。"
+  },
+  "community:git-workflows:affaan-m-ecc-skills-unified-notifications-ops-skill-md": {
+   "name": "unified-notifications-ops",
+   "titleZh": "统一通知运维",
+   "description": "Operate notifications as one ECC-native workflow across GitHub, Linear, desktop alerts, hooks, and connected communication surfaces. Use when the real problem is alert routing, deduplication, escalation, or inbox collapse.",
+   "descriptionZh": "将通知作为一套 ECC 原生工作流，跨 GitHub、Linear、桌面提醒、hooks 及已连接的通信界面进行运营。适用于真正的问题是告警路由、去重、升级或收件箱过载时。"
+  },
+  "community:git-workflows:affaan-m-ecc-docs-zh-cn-skills-ck-skill-md": {
+   "name": "ck",
+   "titleZh": "CK",
+   "description": "Claude Code 的每个项目持久化记忆。在会话启动时自动加载项目上下文，通过 git 活动追踪会话，并写入原生记忆。命令运行确定性的 Node.js 脚本——行为在不同模型版本间保持一致。",
+   "descriptionZh": "为每个项目持久保存 Claude Code 记忆：会话启动时自动加载项目上下文，借助 git 活动追踪会话，并写入原生记忆；命令运行确定性的 Node.js 脚本，使行为在不同模型版本间保持一致。"
+  },
+  "community:git-workflows:affaan-m-ecc-docs-ja-jp-skills-golang-patterns-skill-md": {
+   "name": "golang-patterns",
+   "titleZh": "Go 设计模式",
+   "description": "堅牢で効率的かつ保守可能なGoアプリケーションを構築するための慣用的なGoパターン、ベストプラクティス、規約。",
+   "descriptionZh": "用于构建健壮、高效且可维护的 Go 应用的惯用模式、最佳实践与约定。"
+  },
+  "community:git-workflows:affaan-m-ecc-docs-zh-cn-skills-project-flow-ops-skill-md": {
+   "name": "project-flow-ops",
+   "titleZh": "项目流程运维",
+   "description": "通过分类问题和拉取请求、关联活跃工作、保持GitHub对外可见而Linear作为内部执行层，来协调GitHub和Linear之间的执行流程。当用户需要待办事项控制、PR分类或GitHub与Linear协调时使用。",
+   "descriptionZh": "协调 GitHub 与 Linear 之间的执行流程：分类问题与拉取请求、关联活跃工作，让 GitHub 保持对外可见，而 Linear 作为内部执行层，适用于待办事项控制、PR 分类及跨平台协作。"
+  },
+  "community:productivity-tools:openclaw-openclaw-skills-gog-skill-md": {
+   "name": "gog",
+   "titleZh": "Gog",
+   "description": "Google Workspace CLI for Gmail, Calendar, Drive, Contacts, Sheets, and Docs.",
+   "descriptionZh": "用于 Gmail、Calendar、Drive、Contacts、Sheets 和 Docs 的 Google Workspace CLI。"
+  },
+  "community:productivity-tools:openclaw-openclaw-skills-notion-skill-md": {
+   "name": "notion",
+   "titleZh": "Notion",
+   "description": "Notion CLI/API for pages, Markdown content, data sources, files, comments, search, Workers, and raw API calls.",
+   "descriptionZh": "用于页面、Markdown 内容、数据源、文件、评论、搜索、Workers 和原始 API 调用的 Notion CLI/API。"
+  },
+  "community:productivity-tools:openclaw-openclaw-skills-peekaboo-skill-md": {
+   "name": "peekaboo",
+   "titleZh": "Peekaboo",
+   "description": "Capture and automate macOS UI with the Peekaboo CLI.",
+   "descriptionZh": "使用 Peekaboo CLI 捕获并自动化 macOS UI。"
+  },
+  "community:productivity-tools:openclaw-openclaw-extensions-qqbot-skills-qqbot-channel-skill-md": {
+   "name": "qqbot-channel",
+   "titleZh": "QQ 机器人频道",
+   "description": "QQ channel management skill. Use qqbot_channel_api to list guilds and channels, inspect members, publish posts, manage announcements, and work with schedules through the QQ Open Platform HTTP API with automatic token authentication.",
+   "descriptionZh": "QQ 频道管理技能。使用 qqbot_channel_api 通过 QQ 开放平台 HTTP API 及自动 token 认证列出频道组和频道、查看成员、发布帖子、管理公告并处理日程。"
+  },
+  "community:productivity-tools:openclaw-openclaw-extensions-qqbot-skills-qqbot-remind-skill-md": {
+   "name": "qqbot-remind",
+   "titleZh": "QQ 机器人提醒",
+   "description": "QQBot scheduled reminders. Create, list, and cancel one-time or recurring reminders when a QQ conversation involves reminders, alarms, or scheduled tasks.",
+   "descriptionZh": "QQBot 定时提醒。当 QQ 对话涉及提醒、闹钟或定时任务时，创建、列出和取消一次性或周期性提醒。"
+  },
+  "community:productivity-tools:affaan-m-ecc-skills-data-scraper-agent-skill-md": {
+   "name": "data-scraper-agent",
+   "titleZh": "数据抓取代理",
+   "description": "Build a fully automated AI-powered data collection agent for any public source — job boards, prices, news, GitHub, sports, anything. Scrapes on a schedule, enriches data with a free LLM (Gemini Flash), stores results in Notion/Sheets/Supabase, and learns from user feedback. Runs 100% free on GitHub Actions. Use when the user wants to monitor, collect, or track any public data automatically.",
+   "descriptionZh": "为任意公开来源（招聘网站、价格、新闻、GitHub、体育等）构建全自动 AI 驱动的数据采集代理。按计划抓取，使用免费 LLM（Gemini Flash）丰富数据，将结果存储到 Notion/Sheets/Supabase，并从用户反馈中学习。在 GitHub Actions 上 100% 免费运行。适用于用户希望自动监控、采集或跟踪任意公开数据时。"
+  },
+  "community:productivity-tools:affaan-m-ecc-skills-django-celery-skill-md": {
+   "name": "django-celery",
+   "titleZh": "Django Celery",
+   "description": "Django + Celery async task patterns — configuration, task design, beat scheduling, retries, canvas workflows, monitoring, and testing. Use when adding background jobs, scheduled tasks, or async processing to a Django app.",
+   "descriptionZh": "Django + Celery 异步任务模式——配置、任务设计、beat 调度、重试、canvas 工作流、监控和测试。适用于向 Django 应用添加后台任务、定时任务或异步处理时。"
+  },
+  "community:productivity-tools:affaan-m-ecc-skills-google-workspace-ops-skill-md": {
+   "name": "google-workspace-ops",
+   "titleZh": "Google Workspace 运维",
+   "description": "Operate across Google Drive, Docs, Sheets, and Slides as one workflow surface for plans, trackers, decks, and shared documents. Use when the user needs to find, summarize, edit, migrate, or clean up Google Workspace assets without dropping to raw tool calls.",
+   "descriptionZh": "将 Google Drive、Docs、Sheets 和 Slides 作为统一工作流界面，用于计划、跟踪表、演示文稿和共享文档。适用于用户需要查找、总结、编辑、迁移或清理 Google Workspace 资产而无需退回到原始工具调用时。"
+  },
+  "community:productivity-tools:affaan-m-ecc-skills-x-api-skill-md": {
+   "name": "x-api",
+   "titleZh": "X API",
+   "description": "X/Twitter API integration for posting tweets, threads, reading timelines, search, and analytics. Covers OAuth auth patterns, rate limits, and platform-native content posting. Use when the user wants to interact with X programmatically.",
+   "descriptionZh": "用于发布推文、线程、读取时间线、搜索和分析的 X/Twitter API 集成。涵盖 OAuth 认证模式、速率限制和平台原生内容发布。适用于用户希望以编程方式与 X 交互时。"
+  },
+  "community:productivity-tools:affaan-m-ecc-docs-zh-cn-skills-content-engine-skill-md": {
+   "name": "content-engine",
+   "titleZh": "内容引擎",
+   "description": "为X、LinkedIn、TikTok、YouTube、新闻通讯和跨平台重新利用的多平台活动创建平台原生内容系统。适用于当用户需要社交媒体帖子、帖子串、脚本、内容日历，或一个源资产在多个平台上清晰适配时。",
+   "descriptionZh": "面向 X、LinkedIn、TikTok、YouTube、Newsletter 与跨平台再利用的多平台内容系统，适用于需要社交媒体帖子、串文、脚本、内容日历，或将一份素材清晰适配到多个平台的场景。"
+  },
+  "community:documents:openclaw-openclaw-skills-gifgrep-skill-md": {
+   "name": "gifgrep",
+   "titleZh": "GIF 搜索",
+   "description": "Search GIF providers with CLI/TUI, download results, and extract stills/sheets.",
+   "descriptionZh": "使用 CLI/TUI 搜索 GIF 提供商、下载结果并提取静帧/图集。"
+  },
+  "community:documents:openclaw-openclaw-skills-himalaya-skill-md": {
+   "name": "himalaya",
+   "titleZh": "Himalaya",
+   "description": "Himalaya CLI for IMAP/SMTP mail: list, read, search, compose, reply, forward, copy, move, delete.",
+   "descriptionZh": "用于 IMAP/SMTP 邮件的 Himalaya CLI：列出、读取、搜索、撰写、回复、转发、复制、移动、删除。"
+  },
+  "community:documents:openclaw-openclaw-skills-nano-pdf-skill-md": {
+   "name": "nano-pdf",
+   "titleZh": "nano-pdf",
+   "description": "Edit PDFs with natural-language instructions using the nano-pdf CLI.",
+   "descriptionZh": "使用 nano-pdf CLI 通过自然语言指令编辑 PDF。"
+  },
+  "community:documents:openclaw-openclaw-skills-summarize-skill-md": {
+   "name": "summarize",
+   "titleZh": "文本摘要",
+   "description": "Summarize or transcribe URLs, YouTube/videos, podcasts, articles, transcripts, PDFs, and local files.",
+   "descriptionZh": "总结或转录 URL、YouTube/视频、播客、文章、转录文本、PDF 和本地文件。"
+  },
+  "community:documents:openclaw-openclaw-extensions-diffs-skills-diffs-skill-md": {
+   "name": "diffs",
+   "titleZh": "差异对比",
+   "description": "Use the diffs tool to produce real, shareable diffs (viewer URL, file artifact, or both) instead of manual edit summaries.",
+   "descriptionZh": "使用 diffs 工具生成真实、可分享的 diff（查看器 URL、文件产物或两者兼有），而不是手动编辑摘要。"
+  },
+  "community:documents:openclaw-openclaw-extensions-feishu-skills-feishu-doc-skill-md": {
+   "name": "feishu-doc",
+   "titleZh": "飞书文档",
+   "description": "Feishu document read/write operations. Activate when user mentions Feishu docs, cloud docs, or docx links.",
+   "descriptionZh": "飞书文档读写操作。当用户提到飞书文档、云文档或 docx 链接时激活。"
+  },
+  "community:documents:affaan-m-ecc-skills-nutrient-document-processing-skill-md": {
+   "name": "nutrient-document-processing",
+   "titleZh": "Nutrient 文档处理",
+   "description": "Process, convert, OCR, extract, redact, sign, and fill documents using the Nutrient DWS API. Works with PDFs, DOCX, XLSX, PPTX, HTML, and images.",
+   "descriptionZh": "使用 Nutrient DWS API 处理、转换、OCR、提取、脱敏、签名和填写文档。支持 PDF、DOCX、XLSX、PPTX、HTML 和图像。"
+  },
+  "community:documents:affaan-m-ecc-skills-regex-vs-llm-structured-text-skill-md": {
+   "name": "regex-vs-llm-structured-text",
+   "titleZh": "正则与 LLM 结构化文本",
+   "description": "Decision framework for choosing between regex and LLM when parsing structured text — start with regex, add LLM only for low-confidence edge cases.",
+   "descriptionZh": "解析结构化文本时在正则表达式和 LLM 之间做选择的决策框架——先用正则表达式，仅对低置信度的边缘情况加入 LLM。"
+  },
+  "community:documents:affaan-m-ecc-skills-visa-doc-translate-skill-md": {
+   "name": "visa-doc-translate",
+   "titleZh": "签证文件翻译",
+   "description": "Translate visa application documents (images) to English and create a bilingual PDF with original and translation",
+   "descriptionZh": "将签证申请文件（图像）翻译成英文，并创建包含原文和译文的双语 PDF"
+  },
+  "community:documents:nousresearch-hermes-agent-skills-productivity-powerpoint-skill-md": {
+   "name": "powerpoint",
+   "titleZh": "PowerPoint 演示文稿",
+   "description": "Create, read, edit .pptx decks, slides, notes, templates.",
+   "descriptionZh": "创建、读取、编辑 .pptx 演示文稿、幻灯片、备注、模板。"
+  },
+  "community:architecture-patterns:affaan-m-ecc-skills-api-connector-builder-skill-md": {
+   "name": "api-connector-builder",
+   "titleZh": "API 连接器构建",
+   "description": "Build a new API connector or provider by matching the target repo's existing integration pattern exactly. Use when adding one more integration without inventing a second architecture.",
+   "descriptionZh": "通过完全匹配目标仓库现有的集成模式来构建新的 API 连接器或提供程序。适用于在不引入第二套架构的情况下再添加一个集成。"
+  },
+  "community:architecture-patterns:affaan-m-ecc-skills-continuous-agent-loop-skill-md": {
+   "name": "continuous-agent-loop",
+   "titleZh": "持续智能体循环",
+   "description": "Patterns for continuous autonomous agent loops with quality gates, evals, and recovery controls.",
+   "descriptionZh": "持续自主 Agent 循环的模式，包含质量门禁、评估和恢复控制。"
+  },
+  "community:architecture-patterns:affaan-m-ecc-skills-dart-flutter-patterns-skill-md": {
+   "name": "dart-flutter-patterns",
+   "titleZh": "Dart/Flutter 模式",
+   "description": "Production-ready Dart and Flutter patterns covering null safety, immutable state, async composition, widget architecture, popular state management frameworks (BLoC, Riverpod, Provider), GoRouter navigation, Dio networking, Freezed code generation, and clean architecture.",
+   "descriptionZh": "生产级 Dart 和 Flutter 模式，涵盖空安全、不可变状态、异步组合、Widget 架构、主流状态管理框架（BLoC、Riverpod、Provider）、GoRouter 导航、Dio 网络、Freezed 代码生成和整洁架构。"
+  },
+  "community:architecture-patterns:affaan-m-ecc-skills-docker-patterns-skill-md": {
+   "name": "docker-patterns",
+   "titleZh": "Docker 模式",
+   "description": "Docker and Docker Compose patterns for local development, container security, networking, volume strategies, and multi-service orchestration.",
+   "descriptionZh": "用于本地开发、容器安全、网络、卷策略和多服务编排的 Docker 和 Docker Compose 模式。"
+  },
+  "community:architecture-patterns:affaan-m-ecc-skills-enterprise-agent-ops-skill-md": {
+   "name": "enterprise-agent-ops",
+   "titleZh": "企业智能体运维",
+   "description": "Operate long-lived agent workloads with observability, security boundaries, and lifecycle management.",
+   "descriptionZh": "以可观测性、安全边界和生命周期管理来运行长生命周期的 Agent 工作负载。"
+  },
+  "community:architecture-patterns:affaan-m-ecc-skills-hexagonal-architecture-skill-md": {
+   "name": "hexagonal-architecture",
+   "titleZh": "六边形架构",
+   "description": "Design, implement, and refactor Ports & Adapters systems with clear domain boundaries, dependency inversion, and testable use-case orchestration across TypeScript, Java, Kotlin, and Go services.",
+   "descriptionZh": "在 TypeScript、Java、Kotlin 和 Go 服务中设计、实现并重构 Ports & Adapters 系统，具备清晰的领域边界、依赖倒置和可测试的用例编排。"
+  },
+  "community:architecture-patterns:affaan-m-ecc-skills-jpa-patterns-skill-md": {
+   "name": "jpa-patterns",
+   "titleZh": "JPA 模式",
+   "description": "JPA/Hibernate patterns for entity design, relationships, query optimization, transactions, auditing, indexing, pagination, and pooling in Spring Boot.",
+   "descriptionZh": "Spring Boot 中用于实体设计、关系映射、查询优化、事务、审计、索引、分页和连接池的 JPA/Hibernate 模式。"
+  },
+  "community:architecture-patterns:affaan-m-ecc-skills-kotlin-patterns-skill-md": {
+   "name": "kotlin-patterns",
+   "titleZh": "Kotlin 模式",
+   "description": "Idiomatic Kotlin patterns, best practices, and conventions for building robust, efficient, and maintainable Kotlin applications with coroutines, null safety, and DSL builders.",
+   "descriptionZh": "地道的 Kotlin 模式、最佳实践和约定，用于借助协程、空安全和 DSL 构建器构建健壮、高效且可维护的 Kotlin 应用。"
+  },
+  "community:architecture-patterns:affaan-m-ecc-skills-make-interfaces-feel-better-skill-md": {
+   "name": "make-interfaces-feel-better",
+   "titleZh": "让界面体验更佳",
+   "description": "Apply concrete design-engineering details that make interfaces feel polished. Use when reviewing or improving UI spacing, typography, borders, shadows, motion, hit areas, icons, text wrapping, and interaction states.",
+   "descriptionZh": "应用具体的设计工程细节，让界面显得精致。适用于审查或改进 UI 间距、排版、边框、阴影、动效、点击区域、图标、文本换行和交互状态。"
+  },
+  "community:architecture-patterns:affaan-m-ecc-skills-ml-adoption-playbook-skill-md": {
+   "name": "ml-adoption-playbook",
+   "titleZh": "机器学习落地手册",
+   "description": "End-to-end methodology for AI agents and software engineers to add machine learning algorithms to existing non-ML codebases. Covers problem framing, data readiness, architectural decoupling, and baseline model integration.",
+   "descriptionZh": "面向 AI Agent 和软件工程师的端到端方法论，用于向现有非 ML 代码库添加机器学习算法。涵盖问题界定、数据就绪、架构解耦和基线模型集成。"
+  },
+  "community:project-management:affaan-m-ecc-skills-cost-aware-llm-pipeline-skill-md": {
+   "name": "cost-aware-llm-pipeline",
+   "titleZh": "成本感知 LLM 流水线",
+   "description": "Cost optimization patterns for LLM API usage — model routing by task complexity, budget tracking, retry logic, and prompt caching.",
+   "descriptionZh": "LLM API 使用的成本优化模式——按任务复杂度进行模型路由、预算跟踪、重试逻辑和提示缓存。"
+  },
+  "community:project-management:affaan-m-ecc-skills-cost-tracking-skill-md": {
+   "name": "cost-tracking",
+   "titleZh": "成本追踪",
+   "description": "Track and report Claude Code token usage, spending, and budgets from the local ECC cost-tracker metrics log. Use when the user asks about costs, spending, usage, tokens, budgets, or cost breakdowns by model, session, or date.",
+   "descriptionZh": "从本地 ECC cost-tracker 指标日志中跟踪并报告 Claude Code 的 token 用量、支出和预算。当用户询问成本、支出、用量、token、预算或按模型、会话、日期划分的成本明细时使用。"
+  },
+  "community:project-management:affaan-m-ecc-skills-dashboard-builder-skill-md": {
+   "name": "dashboard-builder",
+   "titleZh": "仪表盘构建",
+   "description": "Build monitoring dashboards that answer real operator questions for Grafana, SigNoz, and similar platforms. Use when turning metrics into a working dashboard instead of a vanity board.",
+   "descriptionZh": "为 Grafana、SigNoz 及类似平台构建能回答运维人员真实问题的监控仪表盘。适用于将指标转化为可用的仪表盘，而非华而不实的展示板。"
+  },
+  "community:project-management:affaan-m-ecc-skills-jira-integration-skill-md": {
+   "name": "jira-integration",
+   "titleZh": "Jira 集成",
+   "description": "Use this skill when retrieving Jira tickets, analyzing requirements, updating ticket status, adding comments, or transitioning issues. Provides Jira API patterns via MCP or direct REST calls.",
+   "descriptionZh": "在获取 Jira 工单、分析需求、更新工单状态、添加评论或流转问题时使用此技能。提供通过 MCP 或直接 REST 调用的 Jira API 模式。"
+  },
+  "community:project-management:affaan-m-ecc-skills-production-scheduling-skill-md": {
+   "name": "production-scheduling",
+   "titleZh": "生产排程",
+   "description": "Codified expertise for production scheduling, job sequencing, line balancing, changeover optimization, and bottleneck resolution in discrete and batch manufacturing. Informed by production schedulers with 15+ years experience. Includes TOC/drum-buffer-rope, SMED, OEE analysis, disruption response frameworks, and ERP/MES interaction patterns. Use when scheduling production, resolving bottlenecks, optimizing changeovers, responding to disruptions, or balancing manufacturing lines.",
+   "descriptionZh": "面向离散制造和批量制造的生产排程、作业排序、产线平衡、换型优化和瓶颈解决的体系化专业知识。源自拥有 15 年以上经验的生产排程人员。包括 TOC/鼓-缓冲-绳、SMED、OEE 分析、中断响应框架以及 ERP/MES 交互模式。适用于生产排程、解决瓶颈、优化换型、响应中断或平衡制造产线。"
+  },
+  "community:project-management:affaan-m-ecc-docs-zh-cn-skills-nextjs-turbopack-skill-md": {
+   "name": "nextjs-turbopack",
+   "titleZh": "Next.js Turbopack",
+   "description": "Next.js 16+ 和 Turbopack — 增量打包、文件系统缓存、开发速度，以及何时使用 Turbopack 与 webpack。",
+   "descriptionZh": "Next.js 16+ 与 Turbopack 概览：增量打包、文件系统缓存、开发速度，以及何时在 Turbopack 与 webpack 之间选择。"
+  },
+  "community:project-management:nousresearch-hermes-agent-skills-productivity-teams-meeting-pipeline-skill-md": {
+   "name": "teams-meeting-pipeline",
+   "titleZh": "Teams 会议流水线",
+   "description": "Operate the Teams meeting summary pipeline via Hermes CLI — summarize meetings, inspect pipeline status, replay jobs, manage Microsoft Graph subscriptions.",
+   "descriptionZh": "通过 Hermes CLI 操作 Teams 会议摘要流水线——总结会议、检查流水线状态、重放作业、管理 Microsoft Graph 订阅。"
+  },
+  "community:project-management:shubhamsaboo-awesome-llm-apps-awesome-agent-skills-meeting-notes-skill-md": {
+   "name": "meeting-notes",
+   "titleZh": "会议纪要",
+   "description": "Structured meeting summaries with action items, decisions, and key discussion points.\\ Use when: taking meeting notes, summarizing discussions, tracking action items, or when user\\ mentions meeting notes, minutes, action items, or needs structured meeting documentation.",
+   "descriptionZh": "结构化会议摘要，包含行动项、决策和关键讨论要点。\\ 适用场景：记录会议纪要、总结讨论、跟踪行动项，或用户提及会议纪要、会议记录、行动项，或需要结构化会议文档时。"
+  },
+  "community:project-management:shubhamsaboo-awesome-llm-apps-awesome-agent-skills-project-planner-skill-md": {
+   "name": "project-planner",
+   "titleZh": "项目规划",
+   "description": "Breaks down complex projects into actionable tasks with timelines, dependencies, and milestones.\\ Use when: planning projects, creating task breakdowns, defining milestones, estimating timelines,\\ managing dependencies, or when user mentions project planning, roadmap, work breakdown, or task estimation.",
+   "descriptionZh": "将复杂项目拆解为可执行任务，包含时间线、依赖关系和里程碑。\\ 适用场景：规划项目、创建任务拆解、定义里程碑、估算时间线、管理依赖关系，或用户提及项目规划、路线图、工作分解或任务估算时。"
+  },
+  "community:project-management:garrytan-gstack-learn-skill-md": {
+   "name": "learn",
+   "titleZh": "学习",
+   "description": "Manage project learnings.",
+   "descriptionZh": "管理项目经验总结。"
+  },
+  "community:testing:affaan-m-ecc-agents-skills-e2e-testing-skill-md": {
+   "name": "e2e-testing",
+   "titleZh": "端到端测试",
+   "description": "Playwright E2E testing patterns, Page Object Model, configuration, CI/CD integration, artifact management, and flaky test strategies.",
+   "descriptionZh": "Playwright E2E 测试模式、Page Object Model、配置、CI/CD 集成、产物管理和不稳定测试策略。"
+  },
+  "community:testing:affaan-m-ecc-agents-skills-tdd-workflow-skill-md": {
+   "name": "tdd-workflow",
+   "titleZh": "TDD 工作流",
+   "description": "Use this skill when writing new features, fixing bugs, or refactoring code. Enforces test-driven development with 80%+ coverage including unit, integration, and E2E tests.",
+   "descriptionZh": "在编写新功能、修复缺陷或重构代码时使用此技能。强制执行测试驱动开发，覆盖率 80%+，包括单元测试、集成测试和 E2E 测试。"
+  },
+  "community:testing:affaan-m-ecc-kiro-skills-python-testing-skill-md": {
+   "name": "python-testing",
+   "titleZh": "Python 测试",
+   "description": "Python testing best practices using pytest including fixtures, parametrization, mocking, coverage analysis, async testing, and test organization. Use when writing or improving Python tests.",
+   "descriptionZh": "使用 pytest 的 Python 测试最佳实践，包括 fixtures、参数化、mock、覆盖率分析、异步测试和测试组织。在编写或改进 Python 测试时使用。"
+  },
+  "community:testing:affaan-m-ecc-kiro-skills-swift-protocol-di-testing-skill-md": {
+   "name": "swift-protocol-di-testing",
+   "titleZh": "Swift 协议依赖注入测试",
+   "description": "Protocol-based dependency injection for testable Swift code — mock file system, network, and external APIs using focused protocols and Swift Testing.",
+   "descriptionZh": "基于协议的依赖注入，用于可测试的 Swift 代码——使用聚焦协议和 Swift Testing 模拟文件系统、网络和外部 API。"
+  },
+  "community:testing:affaan-m-ecc-docs-ja-jp-skills-cpp-testing-skill-md": {
+   "name": "cpp-testing",
+   "titleZh": "C++ 测试",
+   "description": "C++ テストの作成/更新/修正、GoogleTest/CTest の設定、失敗またはフレーキーなテストの診断、カバレッジ/サニタイザーの追加時にのみ使用します。",
+   "descriptionZh": "用于编写、更新或修复 C++ 测试，配置 GoogleTest/CTest，诊断失败或不稳定的测试，并补充覆盖率与 Sanitizer。"
+  },
+  "community:testing:affaan-m-ecc-docs-zh-cn-skills-csharp-testing-skill-md": {
+   "name": "csharp-testing",
+   "titleZh": "C# 测试",
+   "description": "使用 xUnit、FluentAssertions、模拟、集成测试和测试组织最佳实践的 C# 和 .NET 测试模式。",
+   "descriptionZh": "C# 与 .NET 测试模式，涵盖 xUnit、FluentAssertions、模拟、集成测试和测试组织最佳实践。"
+  },
+  "community:testing:affaan-m-ecc-docs-zh-cn-skills-django-tdd-skill-md": {
+   "name": "django-tdd",
+   "titleZh": "Django TDD",
+   "description": "Django 测试策略，包括 pytest-django、TDD 方法、factory_boy、模拟、覆盖率以及测试 Django REST Framework API。",
+   "descriptionZh": "Django 测试策略，涵盖 pytest-django、TDD 方法、factory_boy、模拟、覆盖率以及 Django REST Framework API 测试。"
+  },
+  "community:testing:affaan-m-ecc-docs-es-skills-golang-testing-skill-md": {
+   "name": "golang-testing",
+   "titleZh": "Go 测试",
+   "description": "Patrones de pruebas Go incluyendo pruebas basadas en tablas, subpruebas, benchmarks, fuzzing y cobertura de código. Sigue la metodología TDD con prácticas idiomáticas de Go.",
+   "descriptionZh": "Go 测试模式，包括表驱动测试、子测试、基准测试、模糊测试和代码覆盖率。遵循 TDD 方法论和 Go 惯用实践。"
+  },
+  "community:testing:affaan-m-ecc-docs-tr-skills-kotlin-testing-skill-md": {
+   "name": "kotlin-testing",
+   "titleZh": "Kotlin 测试",
+   "description": "Kotest, MockK, coroutine testi, property-based testing ve Kover coverage ile Kotlin test kalıpları. İdiomatic Kotlin uygulamalarıyla TDD metodolojisini takip eder.",
+   "descriptionZh": "使用 Kotest、MockK、协程测试、基于属性的测试和 Kover 覆盖率进行 Kotlin 测试模式。遵循 TDD 方法论和惯用 Kotlin 实践。"
+  },
+  "community:testing:affaan-m-ecc-docs-es-skills-laravel-tdd-skill-md": {
+   "name": "laravel-tdd",
+   "titleZh": "Laravel TDD",
+   "description": "Desarrollo guiado por pruebas para Laravel con PHPUnit y Pest, factories, pruebas de base de datos, fakes y objetivos de cobertura.",
+   "descriptionZh": "Laravel 测试驱动开发，使用 PHPUnit 和 Pest、factories、数据库测试、fakes 和覆盖率目标。"
+  },
+  "community:finance-investment:affaan-m-ecc-skills-carrier-relationship-management-skill-md": {
+   "name": "carrier-relationship-management",
+   "titleZh": "承运商关系管理",
+   "description": "Codified expertise for managing carrier portfolios, negotiating freight rates, tracking carrier performance, allocating freight, and maintaining strategic carrier relationships. Informed by transportation managers with 15+ years experience. Includes scorecarding frameworks, RFP processes, market intelligence, and compliance vetting. Use when managing carriers, negotiating rates, evaluating carrier performance, or building freight strategies.",
+   "descriptionZh": "管理承运商组合、协商运费、跟踪承运商绩效、分配货运以及维护战略承运商关系的编码化专业知识。源自拥有 15 年以上经验的运输经理。包括记分卡框架、RFP 流程、市场情报和合规审查。在管理承运商、协商费率、评估承运商绩效或制定货运策略时使用。"
+  },
+  "community:finance-investment:affaan-m-ecc-skills-competitive-platform-analysis-skill-md": {
+   "name": "competitive-platform-analysis",
+   "titleZh": "竞争平台分析",
+   "description": "Use when scoping a competitive landscape — identifying, categorising, and score-filtering a competitor set before any benchmarking begins. Decides who counts as a competitor, which tier they belong to, and which sources to mine. First step in the three-skill competitive pipeline; precedes benchmark-methodology.",
+   "descriptionZh": "在界定竞争格局时使用——在任何基准测试开始之前识别、分类并筛选竞争对手集合。决定谁算作竞争对手、属于哪个层级以及挖掘哪些来源。是三技能竞争分析流程的第一步；先于 benchmark-methodology。"
+  },
+  "community:finance-investment:affaan-m-ecc-skills-council-skill-md": {
+   "name": "council",
+   "titleZh": "议事会",
+   "description": "Convene a four-voice council for ambiguous decisions, tradeoffs, and go/no-go calls. Use when multiple valid paths exist and you need structured disagreement before choosing.",
+   "descriptionZh": "为模糊决策、权衡取舍和 go/no-go 判断召集四声部议会。当存在多条有效路径且需要在选择前进行结构化分歧讨论时使用。"
+  },
+  "community:finance-investment:affaan-m-ecc-skills-energy-procurement-skill-md": {
+   "name": "energy-procurement",
+   "titleZh": "能源采购",
+   "description": "Codified expertise for electricity and gas procurement, tariff optimization, demand charge management, renewable PPA evaluation, and multi-facility energy cost management. Informed by energy procurement managers with 15+ years experience at large commercial and industrial consumers. Includes market structure analysis, hedging strategies, load profiling, and sustainability reporting frameworks. Use when procuring energy, optimizing tariffs, managing demand charges, evaluating PPAs, or developing energy strategies.",
+   "descriptionZh": "针对电力与天然气采购、电价优化、需量电费管理、可再生能源 PPA 评估和多设施能源成本管理的成体系专业知识。由在大型工商业用户拥有 15 年以上经验的能源采购经理提供参考。包括市场结构分析、对冲策略、负荷画像和可持续发展报告框架。适用于采购能源、优化电价、管理需量电费、评估 PPA 或制定能源战略。"
+  },
+  "community:finance-investment:affaan-m-ecc-skills-ito-market-intelligence-skill-md": {
+   "name": "ito-market-intelligence",
+   "titleZh": "ITO 市场情报",
+   "description": "Research prediction-market events, venues, underliers, liquidity, and news context for Itô basket workflows. Use for read-only market intelligence, API-gated Itô exploration, and source-grounded prediction-market briefings without investment advice or live trading.",
+   "descriptionZh": "为 Itô 篮子工作流研究预测市场事件、场所、标的、流动性和新闻背景。用于只读市场情报、受 API 限制的 Itô 探索，以及基于来源的预测市场简报，不提供投资建议或实盘交易。"
+  },
+  "community:finance-investment:affaan-m-ecc-skills-ito-trade-planner-skill-md": {
+   "name": "ito-trade-planner",
+   "titleZh": "ITO 贸易规划",
+   "description": "Build a non-advisory prediction-market trade planning worksheet for Itô or venue workflows. Use to inspect venues, underliers, constraints, order prerequisites, and manual execution steps without placing trades or recommending positions.",
+   "descriptionZh": "为 Itô 或场所工作流构建非建议性的预测市场交易规划工作表。用于检查场所、标的、约束、订单前置条件和手动执行步骤，不进行交易或推荐仓位。"
+  },
+  "community:finance-investment:affaan-m-ecc-skills-llm-trading-agent-security-skill-md": {
+   "name": "llm-trading-agent-security",
+   "titleZh": "LLM 交易智能体安全",
+   "description": "Security patterns for autonomous trading agents with wallet or transaction authority. Covers prompt injection, spend limits, pre-send simulation, circuit breakers, MEV protection, and key handling.",
+   "descriptionZh": "具有钱包或交易权限的自主交易代理的安全模式。涵盖提示注入、支出限额、发送前模拟、熔断机制、MEV 防护和密钥处理。"
+  },
+  "community:finance-investment:affaan-m-ecc-skills-market-research-skill-md": {
+   "name": "market-research",
+   "titleZh": "市场调研",
+   "description": "Conduct market research, competitive analysis, investor due diligence, and industry intelligence with source attribution and decision-oriented summaries. Use when the user wants market sizing, competitor comparisons, fund research, technology scans, or research that informs business decisions.",
+   "descriptionZh": "开展市场研究、竞争分析、投资者尽职调查和行业情报，附带来源归属和面向决策的摘要。当用户需要市场规模测算、竞争对手比较、基金研究、技术扫描或为业务决策提供依据的研究时使用。"
+  },
+  "community:finance-investment:affaan-m-ecc-skills-prediction-market-risk-review-skill-md": {
+   "name": "prediction-market-risk-review",
+   "titleZh": "预测市场风险审查",
+   "description": "Review prediction-market, basket, oracle, and trading-agent workflows for compliance, safety, data-quality, privacy, and execution risk. Use before any workflow handles venue auth, user portfolio data, API keys, or trade planning.",
+   "descriptionZh": "审查预测市场、篮子、预言机和交易代理工作流的合规性、安全性、数据质量、隐私和执行风险。在任何工作流处理场所认证、用户投资组合数据、API 密钥或交易规划之前使用。"
+  },
+  "community:finance-investment:nousresearch-hermes-agent-optional-skills-finance-3-statement-model-skill-md": {
+   "name": "3-statement-model",
+   "titleZh": "三表财务模型",
+   "description": "Build fully-integrated 3-statement models (IS, BS, CF) in Excel with working capital schedules, D&A roll-forwards, debt schedule, and the plugs that make cash and retained earnings tie. Pairs with excel-author.",
+   "descriptionZh": "在 Excel 中构建完全集成的三表模型（IS、BS、CF），包含营运资本计划表、D&A 滚动结转、债务计划表，以及使现金和留存收益勾稽一致的平衡项。与 excel-author 配合使用。"
+  },
+  "qiaomu:qiaomu-goal-meta-skill:root": {
+   "name": "qiaomu-goal-meta-skill",
+   "titleZh": "乔木目标元技能",
+   "description": "Turn vague or complex Codex tasks into strong /goal commands with outcome, verification, constraints, boundaries, iteration policy, completion evidence, and pause/block conditions.",
+   "descriptionZh": "将模糊或复杂的 Codex 任务转化为强有力的 /goal 命令，包含结果、验证、约束、边界、迭代策略、完成证据以及暂停/阻塞条件。"
+  },
+  "qiaomu:qiaomu-meta-skill:root": {
+   "name": "qiaomu-meta-skill",
+   "titleZh": "乔木元技能",
+   "description": "Research, create, improve, migrate, evaluate, package, install-check, govern, and safely publish qiaomu-flavored agent skills from workflows, prompts, transcripts, docs, SOPs, runbooks, scripts, or notes.",
+   "descriptionZh": "从工作流、提示词、对话记录、文档、SOP、运行手册、脚本或笔记中研究、创建、改进、迁移、评估、打包、安装检查、治理并安全发布 qiaomu 风格的 agent skills。"
+  },
+  "qiaomu:qiaomu-heavyskill:root": {
+   "name": "qiaomu-heavyskill",
+   "titleZh": "乔木重型技能",
+   "description": "Deep multi-perspective reasoning via parallel isolated subagents + Codex deliberation host, with final Markdown + HTML + PDF report output.",
+   "descriptionZh": "通过并行隔离的子代理 + Codex 审议主机进行深度多视角推理，最终输出 Markdown + HTML + PDF 报告。"
+  },
+  "qiaomu:qiaomu-skill-publisher:root": {
+   "name": "skill-publisher",
+   "titleZh": "技能发布器",
+   "description": "一键发布 agent skill 到 GitHub，自动验证 SKILL.md、生成或检查更吸引人的 README、区分 skill name 与 GitHub repo name、创建或更新仓库、推送并通过 npx skills 真实安装验证。当用户说\"发布这个skill\"、\"publish skill\"、\"把skill发到GitHub\"、\"分享这个skill\"、\"/publish-skill\"时触发。支持发布当前目录或指定路径的",
+   "descriptionZh": "一键将 Agent Skill 发布到 GitHub：自动验证 SKILL.md、生成或检查更吸引人的 README、区分技能名称与仓库名称、创建或更新仓库、推送，并通过 npx skills 做真实安装验证；支持发布当前目录或指定路径，适用于“发布这个 Skill”“把 Skill 发到 GitHub”等请求。"
+  },
+  "qiaomu:qiaomu-skills:root": {
+   "name": "qiaomu-skills",
+   "titleZh": "乔木技能集",
+   "description": "Qiaomu Skills Collection - A curated suite of 19 AI-powered skills for content creation, research, design, and productivity.",
+   "descriptionZh": "Qiaomu Skills Collection - 一套精选的 19 个 AI 驱动技能，用于内容创作、研究、设计和生产力。"
+  },
+  "qiaomu:qiaomu-course-designer:root": {
+   "name": "qiaomu-course-designer",
+   "titleZh": "乔木课程设计",
+   "description": "通过持续、单问、带推荐答案的依赖感知访谈，与用户共创课程、培训、workshop、教学项目或知识产品蓝图。用于从模糊想法、半成品大纲或历史决策继续设计，追踪假设、冲突、暂停恢复和上游变更，直到完整蓝图通过整体共识门；随后才选择课程稿、教案、学员手册、练习包或 PPT 等转制格式。不用于已定稿课程的直接排版、美化、摘要、翻译或无需访谈的一次性生成",
+   "descriptionZh": "通过持续、逐个提问、带推荐答案并识别依赖的访谈，与用户共同设计课程、培训、工作坊、教学项目或知识产品蓝图；从模糊想法、半成品大纲或历史决策出发，追踪假设、冲突与变更，直到完整蓝图通过整体共识，再选择课程稿、教案、学员手册、练习包或 PPT 等格式。"
+  },
+  "qiaomu:qiaomu-novel-generator:root": {
+   "name": "qiaomu-novel-generator",
+   "titleZh": "乔木小说生成",
+   "description": "Generate original, complete, highly gripping Chinese short fiction from a story theme, character setup, synopsis, trope, classic-plot inspiration, or draft excerpt.",
+   "descriptionZh": "根据故事主题、角色设定、梗概、套路、经典情节灵感或草稿片段，生成原创、完整、极具吸引力的中文短篇小说。"
+  },
+  "qiaomu:qiaomu-seo:root": {
+   "name": "qiaomu-seo",
+   "titleZh": "乔木 SEO",
+   "description": "Audit, diagnose, research, plan, implement, experiment on, and verify website SEO across Google, Bing, and AI-search surfaces.",
+   "descriptionZh": "在 Google、Bing 和 AI 搜索界面上对网站 SEO 进行审计、诊断、调研、规划、实施、实验和验证。"
+  },
+  "qiaomu:qiaomu-blog-opensource:ecosystem-qiaomu-blog-publish-skill": {
+   "name": "qiaomu-blog-publish",
+   "titleZh": "乔木博客发布",
+   "description": "将 Markdown 文件、文本内容或 URL 发布到自己的 Qiaomu Blog，支持分类选择、状态控制、本地和远程图片自动上传",
+   "descriptionZh": "将 Markdown 文件、文本内容或 URL 发布到自己的 Qiaomu Blog，支持分类选择、状态控制以及本地和远程图片自动上传。"
+  },
+  "qiaomu:qiaomu-ai-prd:root": {
+   "name": "qiaomu-ai-prd",
+   "titleZh": "乔木 AI PRD 生成",
+   "description": "Generate AI-implementable product requirement documents (PRDs) from one-line product ideas, vague app/site/tool requests, or feature concepts.",
+   "descriptionZh": "根据一句话产品创意、模糊的应用/网站/工具需求或功能概念，生成可由 AI 实现的产品需求文档（PRD）。"
+  },
+  "qiaomu:qiaomu-x-article-publisher:root": {
+   "name": "x-article-publisher",
+   "titleZh": "X 文章发布器",
+   "description": "Publish Markdown articles to X (Twitter) Articles editor with proper formatting.",
+   "descriptionZh": "将 Markdown 文章以正确的格式发布到 X（Twitter）Articles 编辑器。"
+  },
+  "qiaomu:qiaomu-xinzhiyuan-title:root": {
+   "name": "qiaomu-xinzhiyuan-title",
+   "titleZh": "乔木新智元标题",
+   "description": "Rewrite Chinese AI or tech 文章、新闻素材、article titles, article drafts, and source material into 新智元-style headline options for Qiaomu workflows.",
+   "descriptionZh": "把中文 AI 或科技文章、新闻素材与草稿改写成新智元风格标题选项，供乔木工作流使用。"
+  },
+  "qiaomu:qiaomu-book-script:root": {
+   "name": "qiaomu-book-script",
+   "titleZh": "乔木书籍脚本",
+   "description": "Generate one complete Chinese spoken short-video script for a nonfiction book, with a branded 向阳乔木 opening, a sharp author/book hook, 3-5 memorable core ideas, step-by-step reasoning from the book's ideas, concrete life",
+   "descriptionZh": "针对非虚构图书生成一篇完整的中文口播短视频脚本，包含“向阳乔木”式开场、鲜明的作者或图书钩子、3–5 个令人记住的核心观点，以及由书中观点展开的分步推理和具体生活案例。"
+  },
+  "qiaomu:qiaomu-prompts:root": {
+   "name": "qiaomu-prompts",
+   "titleZh": "乔木提示词库",
+   "description": "乔木精选 Prompt 库。用于当用户需要调用、查找、改写或组合常用提示词时，优先从 prompts/ 目录读取对应 Markdown 原文，再按用户场景做轻量适配。覆盖写作、学习、论文解读、播客、视频、设计、Vibe Coding、小红书和 Suno 歌词等高频场景",
+   "descriptionZh": "乔木精选提示词库，需要调用、查找、改写或组合常用提示词时，优先从 prompts/ 目录读取对应 Markdown 原文，再按场景轻量适配，覆盖写作、学习、论文解读、播客、视频、设计、Vibe Coding、小红书与 Suno 歌词等。"
+  },
+  "qiaomu:qiaomu-app-review-skill:root": {
+   "name": "qiaomu-app-review",
+   "titleZh": "乔木应用评审",
+   "description": "Use when a user wants to analyze App Store reviews, mine product opportunities from user comments, compare competitor pain points, generate durable review insight reports, or create local HTML/Markdown evidence pages",
+   "descriptionZh": "当用户想要分析 App Store 评论、从用户评论中挖掘产品机会、对比竞品痛点、生成可长期使用的评论洞察报告，或创建本地 HTML/Markdown 证据页面时使用"
+  },
+  "qiaomu:qiaomu-article-team:root": {
+   "name": "qiaomu-article-team",
+   "titleZh": "乔木文章团队",
+   "description": "Create and orchestrate a multi-role AI article team to turn a link or source material into a high-quality Qiaomu-style article with review, growth optimization, and visual planning",
+   "descriptionZh": "创建并编排多角色 AI 文章团队，将链接或素材转化为高质量的 Qiaomu 风格文章，并进行审校、增长优化和视觉规划"
+  },
+  "qiaomu:qiaomu-drama-generator:root": {
+   "name": "qiaomu-drama-generator",
+   "titleZh": "乔木剧本生成器",
+   "description": "当用户需要生成、续写、改写、优化或检查中文短剧、微短剧、竖屏剧、网剧、小程序短剧、分集大纲、爆款短剧开头、付费卡点、结尾钩子、品牌短剧、银发短剧、男频/女频短剧、海外 ReelShort/DramaBox 风格短剧，或要求参考既有剧本文档的标记写法输出“一、剧本 / 二、正文剧本 / 第 N 集 / N-M 场景 / 人物： / 动作 / 对白 / OS / VO / 字幕 / 系统面板”，并可交付 .txt 或 PDF 剧本文档时使用",
+   "descriptionZh": "用于生成、续写、改写、优化或检查中文短剧、微短剧、竖屏剧、网剧和小程序短剧，包括分集大纲、爆款开头、付费卡点、结尾钩子、品牌短剧，以及男频、女频、银发与海外平台风格，可交付带标准场景标记的剧本文档。"
+  },
+  "qiaomu:qiaomu-content-interpreter:root": {
+   "name": "qiaomu-content-interpreter",
+   "titleZh": "乔木内容解读",
+   "description": "Transform content with Qiaomu's conversational style using TWO-PASS refinement.",
+   "descriptionZh": "使用两遍精修（TWO-PASS refinement）将内容转化为 Qiaomu 的对话式风格。"
+  },
+  "qiaomu:qiaomu-writer:root": {
+   "name": "qiaomu-writer",
+   "titleZh": "乔木写作助手",
+   "description": "Content creation skill with web search, Qiaomu writing style, and AI-generated images.",
+   "descriptionZh": "结合网络搜索、Qiaomu 写作风格和 AI 生成图像的内容创作技能。"
+  },
+  "qiaomu:qiaomu-opencli-skills:qiaomu-opencli-autofix": {
+   "name": "qiaomu-opencli-autofix",
+   "titleZh": "乔木 OpenCLI 自动修复",
+   "description": "Automatically fix broken OpenCLI adapters when commands fail.",
+   "descriptionZh": "当命令失败时自动修复损坏的 OpenCLI 适配器。"
+  },
+  "qiaomu:qiaomu-opencli-skills:qiaomu-opencli-browser": {
+   "name": "qiaomu-opencli-browser",
+   "titleZh": "乔木 OpenCLI 浏览器",
+   "description": "Make websites accessible for AI agents.",
+   "descriptionZh": "让网站可供 AI 智能体访问。"
+  },
+  "qiaomu:qiaomu-opencli-skills:qiaomu-opencli-explorer": {
+   "name": "qiaomu-opencli-explorer",
+   "titleZh": "乔木 OpenCLI 探索器",
+   "description": "Use when creating a new OpenCLI adapter from scratch, adding support for a new website or platform, exploring a site's API endpoints via browser DevTools, or when a user asks to automatically generate a CLI for a",
+   "descriptionZh": "当从零创建新的 OpenCLI 适配器、为新网站或平台添加支持、通过浏览器 DevTools 探索网站的 API 端点，或用户要求自动生成 CLI 时使用"
+  },
+  "qiaomu:qiaomu-opencli-skills:qiaomu-opencli-oneshot": {
+   "name": "qiaomu-opencli-oneshot",
+   "titleZh": "乔木 OpenCLI 一键执行",
+   "description": "Use when quickly generating a single OpenCLI command from a specific URL and goal description.",
+   "descriptionZh": "当需要根据特定 URL 和目标描述快速生成单条 OpenCLI 命令时使用。"
+  },
+  "qiaomu:qiaomu-opencli-skills:qiaomu-opencli-usage": {
+   "name": "qiaomu-opencli-usage",
+   "titleZh": "乔木 OpenCLI 用法",
+   "description": "Use when running OpenCLI commands to interact with websites (Bilibili, Twitter, Reddit, Xiaohongshu, etc.), desktop apps (Cursor, Notion), or public APIs (HackerNews, arXiv).",
+   "descriptionZh": "在运行 OpenCLI 命令与网站（Bilibili、Twitter、Reddit、小红书等）、桌面应用（Cursor、Notion）或公共 API（HackerNews、arXiv）交互时使用。"
+  },
+  "qiaomu:qiaomu-opencli-skills:qiaomu-smart-search": {
+   "name": "qiaomu-smart-search",
+   "titleZh": "乔木智能搜索",
+   "description": "基于 opencli 命令的智能搜索路由器。当用户想要搜索、查询、查找或研究信息时，尤其是涉及指定网站、社交媒体、技术资料、新闻、购物、旅游、求职、金融或中文内容时，务必使用此 skill",
+   "descriptionZh": "基于 opencli 命令的智能搜索路由，适用于需要搜索、查询或研究指定网站、社交媒体、技术资料、新闻、购物、旅游、求职与金融信息，尤其是中文内容时。"
+  },
+  "qiaomu:qiaomu-feishu-lark-agent:root": {
+   "name": "feishu-lark-agent",
+   "titleZh": "飞书 Lark 智能体",
+   "description": "飞书/Lark 全能操作 Agent（消息/文档/多维表格/日历/任务/用户）",
+   "descriptionZh": "飞书/Lark 全能操作助手，覆盖消息、文档、多维表格、日历、任务与用户。"
+  },
+  "qiaomu:qiaomu-model-cli:root": {
+   "name": "qiaomu-model-cli",
+   "titleZh": "乔木模型 CLI",
+   "description": "Call local Grok CLI, Kimi Code CLI, and Claude Code CLI with the strongest current default models and native tools.",
+   "descriptionZh": "使用当前最强的默认模型和原生工具调用本地 Grok CLI、Kimi Code CLI 和 Claude Code CLI。"
+  },
+  "qiaomu:codex-assistant:root": {
+   "name": "codex-assistant",
+   "titleZh": "Codex 助手",
+   "description": "通过自然语言调用 OpenAI Codex CLI 执行代码任务：重构、Bug 修复、测试生成、代码解释、迁移、审查、文档生成",
+   "descriptionZh": "通过自然语言调用 OpenAI Codex CLI 执行代码任务，包括重构、Bug 修复、测试生成、代码解释、迁移、审查与文档生成。"
+  },
+  "qiaomu:qiaomu-ai-access:root": {
+   "name": "qiaomu-ai-access",
+   "titleZh": "乔木 AI 接入",
+   "description": "Use this qiaomu skill workflow when the user wants to check whether their local or browser environment looks like a China user before accessing AI models, using yArna/isChinaUser first, then asking for explicit consent",
+   "descriptionZh": "当用户希望在访问 AI 模型前检查其本地或浏览器环境是否像中国用户时，使用此 qiaomu 技能工作流：先使用 yArna/isChinaUser，然后请求明确同意"
+  },
+  "qiaomu:qiaomu-website-develop:root": {
+   "name": "qiaomu-website-develop",
+   "titleZh": "乔木网站开发",
+   "description": "固定乔木网站开发、发布和域名绑定流程。用户要求开发网站、部署到 Vercel、关联 GitHub、绑定自定义域名、用某个域名发布、配置 Cloudflare DNS、用 Wrangler 发布 Cloudflare Pages 或 Workers 时触发。适合把本地 Web 项目发布成可访问站点，并通过 Vercel CLI、GitHub CLI、Wrangler 和 Cloudflare API 完成可重复部署。不要用于单纯解释",
+   "descriptionZh": "固定的乔木网站开发、发布与域名绑定流程，涵盖网站开发、部署到 Vercel、关联 GitHub、绑定自定义域名、配置 Cloudflare DNS，以及用 Wrangler 发布 Cloudflare Pages 或 Workers，适合把本地 Web 项目发布成可访问站点。"
+  },
+  "qiaomu:qiaomu-english-learn:agents-skills-adversarial-review": {
+   "name": "adversarial-review",
+   "titleZh": "对抗式评审",
+   "description": "-",
+   "descriptionZh": "对智能体技能开展对抗式审查，帮助发现盲点、漏洞、歧义与潜在失效情形，并给出可执行的改进建议。"
+  },
+  "qiaomu:qiaomu-english-learn:agents-skills-create-pr": {
+   "name": "create-pr",
+   "titleZh": "创建 PR",
+   "description": "Create a pull request, optionally for the issue provided as argument",
+   "descriptionZh": "创建拉取请求，可选地针对作为参数提供的 issue"
+  },
+  "qiaomu:qiaomu-english-learn:agents-skills-extension-real-browser-testing": {
+   "name": "extension-real-browser-testing",
+   "titleZh": "扩展真实浏览器测试",
+   "description": "Test browser extensions in real browsers using built artifacts, Edge + Playwright automation, runtime-message triggering, DOM debugging, and truthful screenshot capture",
+   "descriptionZh": "使用构建产物在真实浏览器中测试浏览器扩展，包括 Edge + Playwright 自动化、运行时消息触发、DOM 调试和真实截图捕获"
+  },
+  "qiaomu:qiaomu-english-learn:agents-skills-jotai": {
+   "name": "jotai",
+   "titleZh": "Jotai",
+   "description": "Jotai adapter for json-render's StateStore interface.",
+   "descriptionZh": "json-render 的 StateStore 接口的 Jotai 适配器。"
+  },
+  "qiaomu:qiaomu-english-learn:agents-skills-migration-scripts": {
+   "name": "migration-scripts",
+   "titleZh": "迁移脚本",
+   "description": "Use when writing or reviewing database/config migration scripts or migration registries.",
+   "descriptionZh": "在编写或审查数据库/配置迁移脚本或迁移注册表时使用。"
+  },
+  "qiaomu:qiaomu-english-learn:agents-skills-prepare-pr": {
+   "name": "prepare-pr",
+   "titleZh": "准备 PR",
+   "description": "Prepare all work before creating a pull request, optionally for the issue provided as argument",
+   "descriptionZh": "在创建拉取请求前完成所有准备工作，可选地针对作为参数提供的 issue"
+  },
+  "qiaomu:qiaomu-english-learn:agents-skills-react": {
+   "name": "react",
+   "titleZh": "React",
+   "description": "React renderer for json-render that turns JSON specs into React components.",
+   "descriptionZh": "json-render 的 React 渲染器，可将 JSON 规范转换为 React 组件。"
+  },
+  "qiaomu:qiaomu-english-learn:agents-skills-webext-core": {
+   "name": "webext-core",
+   "titleZh": "WebExt 核心",
+   "description": "Utilities for browser extensions - proxy services for cross-context RPC, type-safe messaging, URL match patterns, fake browser for testing, job scheduling, and shadow DOM isolation",
+   "descriptionZh": "浏览器扩展实用工具——用于跨上下文 RPC 的代理服务、类型安全消息传递、URL 匹配模式、用于测试的假浏览器、任务调度和 Shadow DOM 隔离"
+  },
+  "qiaomu:qiaomu-english-learn:agents-skills-wxt": {
+   "name": "wxt",
+   "titleZh": "WXT",
+   "description": "Build browser extensions with WXT - a next-gen framework with file-based entrypoints, Vite builds, auto-imports, typed storage with migrations, content script UIs, and multi-browser MV2/MV3 support",
+   "descriptionZh": "使用 WXT 构建浏览器扩展——这是一个下一代框架，支持基于文件的入口点、Vite 构建、自动导入、带迁移的类型化存储、内容脚本 UI 以及多浏览器 MV2/MV3 支持"
+  },
+  "qiaomu:codex-claude-danger-launcher:root": {
+   "name": "codex-claude-danger-launcher",
+   "titleZh": "Codex Claude 危险启动器",
+   "description": "Install or manage shell shortcuts so typing codex or claude automatically launches the dangerous/no-permission modes.",
+   "descriptionZh": "安装或管理 shell 快捷方式，使输入 codex 或 claude 时自动启动危险/无权限模式。"
+  },
+  "qiaomu:qiaomu-github-publisher:root": {
+   "name": "qiaomu-github-publisher",
+   "titleZh": "乔木 GitHub 发布器",
+   "description": "Use when publishing or polishing a GitHub repository for a Qiaomu-owned project: rewrite public READMEs as Chinese-first bilingual product pages, set bilingual GitHub About descriptions, choose topics, add screenshots,",
+   "descriptionZh": "在发布或完善 Qiaomu 自有项目的 GitHub 仓库时使用：将公开 README 改写为中文优先的双语产品页面，设置双语 GitHub About 描述，选择 topics，添加截图，"
+  },
+  "qiaomu:qiaomu-opencli:root": {
+   "name": "qiaomu-opencli",
+   "titleZh": "乔木 OpenCLI",
+   "description": "Use when running OpenCLI commands to interact with websites (Bilibili, Twitter, Reddit, Xiaohongshu, etc.), desktop apps (Cursor, Notion, Claude), or public APIs (HackerNews, arXiv, npm, pubmed).",
+   "descriptionZh": "在使用 OpenCLI 命令与网站（Bilibili、Twitter、Reddit、小红书等）、桌面应用（Cursor、Notion、Claude）或公共 API（HackerNews、arXiv、npm、pubmed）交互时使用。"
+  },
+  "qiaomu:qiaomu-cut-skill:vendor-marswaveai-skills-asr": {
+   "name": "asr",
+   "titleZh": "语音识别",
+   "description": "Transcribe audio files to text using local speech recognition.",
+   "descriptionZh": "使用本地语音识别将音频文件转写为文本。"
+  },
+  "qiaomu:qiaomu-cut-skill:vendor-marswaveai-skills-content-parser": {
+   "name": "content-parser",
+   "titleZh": "内容解析器",
+   "description": "Extract and parse content from URLs.",
+   "descriptionZh": "从 URL 中提取并解析内容。"
+  },
+  "qiaomu:qiaomu-cut-skill:vendor-marswaveai-skills-creator": {
+   "name": "creator",
+   "titleZh": "创作者",
+   "description": "Creator workflow — generate platform-ready content packages.",
+   "descriptionZh": "创作者工作流——生成可直接发布到各平台的内容包。"
+  },
+  "qiaomu:qiaomu-cut-skill:vendor-marswaveai-skills-explainer": {
+   "name": "explainer",
+   "titleZh": "讲解器",
+   "description": "Create explainer videos with narration and AI-generated visuals.",
+   "descriptionZh": "创建带旁白和 AI 生成视觉内容的讲解视频。"
+  },
+  "qiaomu:qiaomu-cut-skill:vendor-marswaveai-skills-listenhub": {
+   "name": "listenhub",
+   "titleZh": "ListenHub",
+   "description": "ListenHub CLI skills router.",
+   "descriptionZh": "ListenHub CLI 技能路由器。"
+  },
+  "qiaomu:qiaomu-cut-skill:vendor-marswaveai-skills-listenhub-cli": {
+   "name": "listenhub-cli",
+   "titleZh": "ListenHub CLI",
+   "description": "ListenHub CLI skills router.",
+   "descriptionZh": "ListenHub CLI 技能路由器。"
+  },
+  "qiaomu:qiaomu-cut-skill:vendor-marswaveai-skills-listenhub-voice": {
+   "name": "listenhub-voice",
+   "titleZh": "ListenHub 语音",
+   "description": "End-to-end audio generation with ListenHub-Voice-1.0 (text / image → audio).",
+   "descriptionZh": "使用 ListenHub-Voice-1.0 进行端到端音频生成（文本/图像 → 音频）。"
+  },
+  "qiaomu:qiaomu-cut-skill:vendor-marswaveai-skills-music": {
+   "name": "music",
+   "titleZh": "音乐",
+   "description": "Generate, remix, extend, edit, and analyze AI music (Mureka).",
+   "descriptionZh": "生成、混音、扩展、编辑和分析 AI 音乐（Mureka）。"
+  },
+  "qiaomu:qiaomu-cut-skill:vendor-marswaveai-skills-podcast": {
+   "name": "podcast",
+   "titleZh": "播客",
+   "description": "Create podcasts from topics, URLs, or text.",
+   "descriptionZh": "根据主题、URL 或文本创建播客。"
+  },
+  "qiaomu:qiaomu-cut-skill:root": {
+   "name": "qiaomu-cut",
+   "titleZh": "乔木剪辑",
+   "description": "把一句话需求转成可复现、可验收视频工程的乔木智能剪辑导演。Use when the user asks to create, plan, edit, remix, explain, narrate, subtitle, animate, composite, or render a video; build English-learning movie mixes, person profiles, explainers,",
+   "descriptionZh": "把一句话需求转成可复现、可验收的视频工程，生成、规划、剪辑、混剪、讲解、旁白、字幕、动画、合成与渲染方案，可用于英语学习电影混剪、人物纪录片、知识讲解等视频。"
+  },
+  "qiaomu:qiaomu-cut-skill:vendor-marswaveai-skills-tts": {
+   "name": "tts",
+   "titleZh": "文本转语音",
+   "description": "Text-to-speech and voice narration.",
+   "descriptionZh": "文本转语音与语音旁白。"
+  },
+  "qiaomu:qiaomu-cut-skill:vendor-marswaveai-skills-video-gen": {
+   "name": "video-gen",
+   "titleZh": "视频生成",
+   "description": "Generate AI videos from text prompts or reference materials.",
+   "descriptionZh": "根据文本提示或参考素材生成 AI 视频。"
+  },
+  "qiaomu:lennys-podcast-newsletter:root": {
+   "name": "lennys-podcast-newsletter",
+   "titleZh": "Lenny 播客通讯",
+   "description": "Lenny Rachitsky 播客与 Newsletter 知识库。搜索、阅读、学习 Lenny 的 638 篇内容（289 播客转录 + 349 篇 Newsletter）。",
+   "descriptionZh": "Lenny Rachitsky 播客与 Newsletter 知识库，可搜索、阅读和学习 Lenny 的 638 篇内容，包括 289 篇播客转录与 349 篇 Newsletter。"
+  },
+  "qiaomu:music-genre-finder:skill-source-music-genre-finder": {
+   "name": "music-genre-finder",
+   "titleZh": "音乐流派查找",
+   "description": "Intelligent music genre search assistant with 5947 genres from RateYourMusic.",
+   "descriptionZh": "智能音乐流派搜索助手，包含来自 RateYourMusic 的 5947 个流派。"
+  },
+  "qiaomu:yt-search-download:root": {
+   "name": "yt-search-download",
+   "titleZh": "YouTube 搜索下载",
+   "description": "YouTube 视频搜索、下载视频、下载字幕工具。结合 YouTube Data API v3 进行高级搜索，yt-dlp 下载视频/音频/字幕。",
+   "descriptionZh": "YouTube 视频搜索与下载工具，支持下载视频、字幕，并结合 YouTube Data API v3 进行高级搜索、用 yt-dlp 下载视频、音频或字幕。"
+  },
+  "qiaomu:qiaomu-wx-video:root": {
+   "name": "qiaomu-wx-video",
+   "titleZh": "乔木微信视频",
+   "description": "Qiaomu skill and workflow for downloading a WeChat Channels / 视频号 video or generated live replay when the user provides a weixin.qq.com/sph share link.",
+   "descriptionZh": "用于在用户提供 weixin.qq.com/sph 分享链接时，下载微信视频号视频或生成的直播回放。"
+  },
+  "qiaomu:qiaomu-suno-master:root": {
+   "name": "qiaomu-suno-master",
+   "titleZh": "Suno 音乐大师",
+   "description": "Turn a song idea, story, article, theme, or lyrics request into polished Suno-ready lyrics, style tags, and generated music through the local Rust suno CLI.",
+   "descriptionZh": "将歌曲创意、故事、文章、主题或歌词需求转化为精炼的 Suno 可用歌词、风格标签，并通过本地 Rust suno CLI 生成音乐。"
+  },
+  "qiaomu:qiaomu-music-player-ncm:root": {
+   "name": "qiaomu-music-player-ncm",
+   "titleZh": "网易云音乐播放器",
+   "description": "网易云音乐全能助手 + 5947风格数据库。安装配置、播放控制、搜索、队列管理、 场景音乐推荐、每日推荐、心动模式、私人漫游FM、雷达歌单、红心管理、听歌排行、 歌词查询、偏好分析、智能推荐、定时推送调度、风格查询与探索",
+   "descriptionZh": "网易云音乐全能助手与 5947 种风格数据库，支持安装配置、播放控制、搜索、队列管理、场景推荐、每日推荐、心动模式、私人漫游、雷达歌单、红心管理、听歌排行、歌词查询、偏好分析与定时推送。"
+  },
+  "qiaomu:qiaomu-music-player-spotify:root": {
+   "name": "qiaomu-music-player-spotify",
+   "titleZh": "Spotify 音乐播放器",
+   "description": "Spotify 音乐播放控制 + 5947 风格数据库。搜索、播放、暂停、队列管理、场景音乐推荐、风格查询与探索",
+   "descriptionZh": "Spotify 音乐播放控制与 5947 种风格数据库，支持搜索、播放、暂停、队列管理、场景音乐推荐、风格查询与探索。"
+  },
+  "qiaomu:qiaomu-youtube-download:root": {
+   "name": "qiaomu-youtube-download",
+   "titleZh": "YouTube 视频下载",
+   "description": "Download, save, inspect, search, transcribe, or extract audio/subtitles from YouTube videos, Shorts, and public live-video URLs.",
+   "descriptionZh": "下载、保存、检查、搜索、转写或提取 YouTube 视频、Shorts 和公开直播视频 URL 中的音频/字幕。"
+  },
+  "qiaomu:suno-music-creator:root": {
+   "name": "suno-music-creator",
+   "titleZh": "Suno 音乐创作",
+   "description": "AI 歌词创作大师 + Suno API 自动生成音乐。触发词包括\"创作一首歌\"、\"写一首歌\"、\"帮我作曲\"、\"生成音乐\"、\"/suno\"、\"/music\"。另外支持\"换token\"、\"更新token\"、\"刷新token\"、\"自动刷新token\"来快速更新 JWT Token。默认使用 V5 模型 (chirp-crow)",
+   "descriptionZh": "AI 歌词创作与 Suno API 自动生曲工具，可由“写一首歌”“生成音乐”等请求触发，也支持更新、刷新 JWT Token，默认使用 V5 模型。"
+  },
+  "qiaomu:qiaomu-tiny-gif:root": {
+   "name": "qiaomu-tiny-gif",
+   "titleZh": "GIF 动图制作",
+   "description": "Compress any GIF to meet 微信公众号正文 GIF 规范 by default (≤6MB in practice — official limit 10MB but uploads near 9MB often fail; ≤300 frames / 640px width / 12-20fps): merge long-staying/static frames, drop redundant",
+   "descriptionZh": "压缩 GIF 以满足微信公众号正文规范，默认目标不超过 6MB（官方上限 10MB，但接近 9MB 常上传失败），同时参考不超过 300 帧、640px 宽、12–20fps，通过合并长停留或静态帧、删减冗余帧来减小体积。"
+  },
+  "qiaomu:qiaomu-mtv-creator:root": {
+   "name": "qiaomu-mtv-creator",
+   "titleZh": "MTV 视频创作",
+   "description": "AI MTV/MV 制作工具。将 Suno 生成的歌曲自动转换为传统 MTV 或 HyperFrames/GSAP kinetic MV。触发词包括\"制作MTV\"、\"生成MV\"、\"歌曲转视频\"、\"/mtv\"。支持 Suno SRT/LRC、qiaomu-suno-master 下载、storyboard、Codex 生图计划、HyperFrames 动态歌词、GSAP 动效和 FFmpeg 合成",
+   "descriptionZh": "AI MTV/MV 制作工具，可将 Suno 生成的歌曲自动转成传统 MTV 或 HyperFrames/GSAP 动态 MV，支持 SRT/LRC 歌词、下载、分镜、Codex 生图计划、动态歌词、动效与 FFmpeg 合成。"
+  },
+  "qiaomu:qiaomu-music-publisher:root": {
+   "name": "qiaomu-music-publisher",
+   "titleZh": "音乐发布助手",
+   "description": "Publish Suno songs to a Qiaomu Music Player Web instance.",
+   "descriptionZh": "将 Suno 歌曲发布到 Qiaomu Music Player Web 实例。"
+  },
+  "qiaomu:qiaomu-campus-resume:root": {
+   "name": "qiaomu-campus-resume",
+   "titleZh": "校园简历制作",
+   "description": "为大学生、应届生和实习求职者从 0 创建、定制或美化可投递简历：支持借鉴 Grill Me 的一问一答访谈，从零收集经历并生成 PDF；读取岗位 JD 与旧简历，建立要求—证据映射并针对性改写；在不改变事实的前提下优化已有简历内容结构或只美化排版；按用户明确要求一次生成六种不同风格的 ATS 友好 PDF 简历。适用于“采访我做简历”“没有简历从零问答”“根据 JD 定制简历”“优化/重排/美化已有简历”“一次生成多种风格简历”等请求",
+   "descriptionZh": "面向大学生、应届生和实习求职者，从零创建、定制或美化可投递简历：通过问答访谈收集经历并生成 PDF，读取岗位 JD 与旧简历建立要求—证据映射后定向改写，在不改变事实的前提下优化结构或排版，并可按要求一次生成六种不同风格的 ATS 友好 PDF 简历。"
+  },
+  "qiaomu:multi-lens-thinking:root": {
+   "name": "multi-lens-thinking",
+   "titleZh": "多视角思考",
+   "description": "Use when facing complex problems, making decisions, seeking creative solutions, or when single-perspective thinking feels limiting.",
+   "descriptionZh": "适用于面对复杂问题、做决策、寻求创意解决方案，或单一视角思考受限时。"
+  },
+  "qiaomu:qiaomu-wechat-multi:root": {
+   "name": "wechat-multi",
+   "titleZh": "微信多账号管理",
+   "description": "macOS 微信多开工具（小绿书）。通过复制 WeChat.app、修改 Bundle ID、重新签名来实现多实例运行。当用户说\"打开两个微信\"、\"微信双开\"、\"微信多开\"、\"再开一个微信\"、\"微信更新后重建\"、\"修复微信多开\"、\"关闭所有微信\"、\"小绿书\"等时使用。macOS 专属，脚本位于 scripts/wechat-multi.sh",
+   "descriptionZh": "macOS 微信多开工具（小绿书），通过复制 WeChat.app、修改 Bundle ID 并重新签名实现多实例运行，适用于微信双开、微信更新后重建、修复多开或关闭全部微信。"
+  },
+  "qiaomu:qiaomu-ai-radar:root": {
+   "name": "qiaomu-ai-radar",
+   "titleZh": "AI 资讯雷达",
+   "description": "每日选题助手。抓取 AI/技术/创作信息源，翻译本周素材索引，同步飞书，打开 Obsidian，并按乔木偏好推荐值得写的话题。Use when user asks \"乔木雷达\", \"检查今天的更新\", \"抓取最新文章\", \"今天值得写什么\", or \"推荐选题\"",
+   "descriptionZh": "每日选题助手，抓取 AI、技术与创作信息源，翻译本周素材索引，同步飞书、打开 Obsidian，并按乔木偏好推荐值得写的话题。"
+  },
+  "qiaomu:qiaomu-mac-cleaner:root": {
+   "name": "qiaomu-mac-cleaner",
+   "titleZh": "Mac 清理工具",
+   "description": "Mac 磁盘清理工具。诊断磁盘占用，安全清理缓存，释放空间。",
+   "descriptionZh": "Mac 磁盘清理工具，诊断磁盘占用、安全清理缓存并释放空间。"
+  },
+  "qiaomu:qiaomu-anything-to-notebooklm:root": {
+   "name": "qiaomu-anything-to-notebooklm",
+   "titleZh": "任意内容转 NotebookLM",
+   "description": "多源内容智能处理器：支持微信公众号、网页、YouTube、播客（小宇宙/喜马拉雅）、PDF、Markdown等，自动上传到NotebookLM并生成播客/PPT/思维导图等多种格式。支持深度分析模式和飞书文档自动创建",
+   "descriptionZh": "多源内容智能处理器，支持微信公众号、网页、YouTube、播客、PDF 与 Markdown 等内容，自动上传到 NotebookLM，生成播客、PPT、思维导图等多种格式，并支持深度分析模式与飞书文档自动创建。"
+  },
+  "qiaomu:qiaomu-markdown-proxy:root": {
+   "name": "qiaomu-markdown-proxy",
+   "titleZh": "Markdown 代理",
+   "description": "Read, fetch, extract, parse, or convert a URL or link into clean Markdown.",
+   "descriptionZh": "读取、获取、提取、解析 URL 或链接，并将其转换为干净的 Markdown。"
+  },
+  "qiaomu:qiaomu-epub-book-generator:root": {
+   "name": "qiaomu-epub-book-generator",
+   "titleZh": "EPUB 电子书生成",
+   "description": "Generate EPUB ebooks from Markdown files with SVG→PNG conversion, remote/local image embedding, compressed illustrations, and WeChat Reading compatibility.",
+   "descriptionZh": "从 Markdown 文件生成 EPUB 电子书，支持 SVG→PNG 转换、远程/本地图片嵌入、插图压缩以及微信读书兼容性。"
+  },
+  "qiaomu:defuddle-skill:skills-defuddle": {
+   "name": "defuddle",
+   "titleZh": "Defuddle",
+   "description": "Extract clean article content from web pages or local HTML files.",
+   "descriptionZh": "从网页或本地 HTML 文件中提取干净的文章内容。"
+  },
+  "qiaomu:qiaomu-libgen-downloader:root": {
+   "name": "qiaomu-libgen-downloader",
+   "titleZh": "LibGen 图书下载",
+   "description": "从 LibGen.li 搜索和下载电子书。Use when user wants to download ebooks via LibGen, search for books on LibGen, or mentions \"从libgen下载\", \"libgen下载\", \"用libgen抓取\".",
+   "descriptionZh": "从 LibGen.li 搜索并下载电子书，适用于需要查找图书或抓取电子书的场景。"
+  },
+  "qiaomu:qiaomu-read-helper:root": {
+   "name": "qiaomu-read-helper",
+   "titleZh": "阅读助手",
+   "description": "乔木共读助手：把本地电子书或已下载图书按章节整理成飞书文档，支持用户阅读后加粗、划线、评论，再读取飞书评论与重点标记进行短点评回复，并基于用户标记写出一篇乔木风格读书笔记。触发词包括：带我读一本书、共读、读书助手、把这一章发到飞书、读取我的批注、回复飞书评论、根据加粗和评论写读书笔记、下一章",
+   "descriptionZh": "乔木共读助手，把本地电子书或已下载图书按章节整理成飞书文档，支持阅读时加粗、划线、评论，读取飞书评论与重点标记进行短评回复，并基于用户标记写出乔木风格读书笔记。"
+  },
+  "qiaomu:qiaomu-paper-interpreter:root": {
+   "name": "qiaomu-paper-interpreter",
+   "titleZh": "论文解读助手",
+   "description": "Transform academic papers into conversational Chinese articles in Qiaomu's style.",
+   "descriptionZh": "将学术论文转化为 Qiaomu 风格的对话式中文文章。"
+  },
+  "qiaomu:qiaomu-mondo-poster-design:root": {
+   "name": "qiaomu-mondo-poster-design",
+   "titleZh": "Mondo 海报设计",
+   "description": "一句话生成大师级海报、书籍封面、专辑封面和各类设计作品。无需懂PS、配色或艺术史，AI自动选择最佳风格（基于33+位传奇设计师）。支持多平台多比例：公众号封面(21:9)、小红书配图(3:4)、文章配图(16:9)、书籍封面(9:16)、专辑封面(1:1)、电影海报(9:16)。包含AI提示词优化、风格对比、图生图转换功能。触发词：\"Mondo风格\"、\"书籍封面设计\"、\"专辑封面\"、\"海报设计\"、\"读书笔记配图\"、\"公众号封面\"",
+   "descriptionZh": "一句话生成大师级海报、书籍封面、专辑封面和设计作品：无需 PS、配色或艺术史知识，AI 会从 33 位以上传奇设计师中选择合适风格，支持公众号封面、小红书配图、文章配图、书籍封面、专辑封面、电影海报等多平台比例，以及提示词优化、风格对比与图生图。"
+  },
+  "qiaomu:qiaomu-design:root": {
+   "name": "qiaomu-design",
+   "titleZh": "设计助手",
+   "description": "偏执型设计顾问 v3.7（融合版）— Jobs 式产品直觉 + Rams 式功能纯粹主义，融合多套顶级设计 Skill 实测精华 （Anthropic frontend-design 的美学胆量、Vercel web-design-guidelines 的工程规范、taste-skill 的反模板拨盘、 Emil Kowalski 的动效工艺、ui-ux-pro-max 的准则化组件行为、IBM Carbon 的组件/模式决策框架）。",
+   "descriptionZh": "偏执型设计顾问 v3.7（融合版），结合 Jobs 式产品直觉与 Rams 式功能纯粹主义，并吸收多套顶级设计 Skill 的审美、工程规范、组件行为与设计系统方法。"
+  },
+  "qiaomu:qiaomu-knowledge-site-creator:root": {
+   "name": "knowledge-site-creator",
+   "titleZh": "知识站点创建",
+   "description": "一句话生成任何领域的知识学习网站。AI自动理解主题、创作内容、生成页面、部署上线。适用于任何需要系统学习的知识领域：进化心理学、大模型术语、化学元素、历史事件等",
+   "descriptionZh": "一句话生成任意领域的知识学习网站：AI 自动理解主题、创作内容、生成页面并部署上线，适用于进化心理学、大模型术语、化学元素、历史事件等需要系统学习的领域。"
+  },
+  "qiaomu:qiaomu-cut-skill:vendor-marswaveai-skills-cola-avatar-pack": {
+   "name": "cola-avatar-pack",
+   "titleZh": "可乐头像包",
+   "description": "Generate pixel-art self-portrait, profile card (自画像卡), emoji GIFs, and meme stickers.",
+   "descriptionZh": "生成像素风自画像、个人资料卡、表情 GIF 与梗图贴纸。"
+  },
+  "qiaomu:qiaomu-cut-skill:vendor-marswaveai-skills-image-gen": {
+   "name": "image-gen",
+   "titleZh": "图像生成",
+   "description": "Generate AI images from text prompts.",
+   "descriptionZh": "根据文本提示生成 AI 图像。"
+  },
+  "qiaomu:qiaomu-cut-skill:vendor-marswaveai-skills-slides": {
+   "name": "slides",
+   "titleZh": "幻灯片制作",
+   "description": "Create slide decks from topics, URLs, or text.",
+   "descriptionZh": "根据主题、URL 或文本创建幻灯片。"
+  },
+  "qiaomu:qiaomu-info-card-designer:root": {
+   "name": "qiaomu-info-card-designer",
+   "titleZh": "信息卡片设计",
+   "description": "将任意文本/URL/信息转化为杂志质感 HTML 信息卡片，并自动截图保存为图片。",
+   "descriptionZh": "把任意文本、URL 或信息转换成杂志质感的 HTML 信息卡片，并自动截图保存为图片。"
+  },
+  "qiaomu:qiaomu-bento-ppt:root": {
+   "name": "qiaomu-bento-ppt",
+   "titleZh": "Bento 风格 PPT",
+   "description": "Use the standalone qiaomu-bento-ppt skill to create or edit qiaomu-style bento presentations as self-contained .bento.html files from briefs, notes, reports, URLs, data, or existing bento decks.",
+   "descriptionZh": "使用独立的 qiaomu-bento-ppt 技能，根据简报、笔记、报告、URL、数据或现有 bento 演示文稿，创建或编辑 qiaomu 风格的 bento 演示文稿，输出为自包含的 .bento.html 文件。"
+  },
+  "qiaomu:qiaomu-icon-generator:root": {
+   "name": "qiaomu-icon-generator",
+   "titleZh": "图标生成器",
+   "description": "Generate multiple app, favicon, or website icon candidates with either the local QM Icon Studio CLI or Codex built-in image generation with reference icons, then present a contact sheet so the user can choose.",
+   "descriptionZh": "使用本地 QM Icon Studio CLI 或 Codex 内置图像生成（配合参考图标）生成多个应用、favicon 或网站图标候选，然后展示一张缩略图总览供用户选择。"
+  },
+  "qiaomu:qiaomu-ppt:root": {
+   "name": "qiaomu-ppt",
+   "titleZh": "PPT 制作",
+   "description": "乔木 PPT 技能（qiaomu-ppt skill workflow）。用于中文优先、资料有据的 PPT/PPTX/PowerPoint/slides/slide deck/课件/演示文稿策划、路线判断、内容/文案/标题优化、可编辑 PPTX 生成、演讲备注/教师备注和交付验证；URL/PDF/论文/微信/宽泛主题转 PPT、自动推荐设计风格/模板、HTML deck、NotebookLM 原生 deck 和 Keynote",
+   "descriptionZh": "乔木 PPT 技能，面向中文优先、资料有据的 PPT/PPTX/PowerPoint 幻灯片、课件与演示文稿策划，涵盖路线判断、内容与标题优化、可编辑 PPTX 生成、演讲与教师备注和交付验证。"
+  },
+  "qiaomu:qiaomu-word-card:root": {
+   "name": "qiaomu-word-card",
+   "titleZh": "单词卡片制作",
+   "description": "生成复古纸张质感的词语卡片 / 短句卡片 / 词典风海报。",
+   "descriptionZh": "生成复古纸张质感的词语卡片、短句卡片和词典风海报。"
+  },
+  "qiaomu:qiaomu-image-generator:root": {
+   "name": "qiaomu-image-generator",
+   "titleZh": "图像生成器",
+   "description": "Use when user requests image generation for articles, papers, covers, or social media.",
+   "descriptionZh": "当用户请求为文章、论文、封面或社交媒体生成图像时使用。"
+  },
+  "qiaomu:qiaomu-cover-designer:root": {
+   "name": "qiaomu-cover-designer",
+   "titleZh": "封面设计",
+   "description": "生成 5:2 横向多风格高级概念封面图/海报候选图。用户说“生成封面： ”“生成封面： ”“做封面图”“公众号封面”“X 封面”“concept cover”“cover image”时使用。",
+   "descriptionZh": "生成 5:2 横向、多风格的高级概念封面图或海报候选图，适用于“做封面图”“公众号封面”“X 封面”等需求。"
+  },
+  "qiaomu:qiaomu-tldraw-skill:root": {
+   "name": "qiaomu-tldraw-skill",
+   "titleZh": "tldraw 绘图",
+   "description": "Official-first Qiaomu tldraw creation skill and workflow for building, editing, recreating, scripting, linting, testing, migrating, and packaging tldraw canvases or tldraw SDK apps with the official CLI and official",
+   "descriptionZh": "官方优先的 Qiaomu tldraw 创建技能与工作流，使用官方 CLI 和官方工具构建、编辑、重建、脚本化、检查、测试、迁移和打包 tldraw 画布或 tldraw SDK 应用"
+  },
+  "qiaomu:qiaomu-chart-report:root": {
+   "name": "qiaomu-chart-report",
+   "titleZh": "图表报告生成",
+   "description": "将文本、Markdown、CSV/JSON/表格数据、研究材料或统计结果制作成自包含 HTML 可视化网页、数据故事和统计报告，并渲染为经过检查的桌面端与移动端 PNG 截图。适用于“生成 HTML 报告”“把数据做成网页”“统计报告可视化”“网页化分析”“做一个清晰表达的单页网页”“有趣/高级图表”“桑基图、旭日图、蜂群图、山脊图、弦图、排名变化图”“HTML dashboard/report”“生成网页和截图”等请求。内置离线",
+   "descriptionZh": "把文本、Markdown、CSV/JSON、表格数据、研究材料或统计结果制作成自包含的 HTML 可视化网页、数据故事和统计报告，并渲染为经过检查的桌面端与移动端 PNG 截图，适用于 HTML 报告、数据可视化、多种统计图表与仪表盘。"
+  },
+  "qiaomu:qiaomu-html-cover:root": {
+   "name": "qiaomu-html-cover",
+   "titleZh": "HTML 封面制作",
+   "description": "Create title-first, fixed-size HTML covers and social carousel cards, then capture them as verified PNG screenshots.",
+   "descriptionZh": "创建标题优先、固定尺寸的 HTML 封面和社交媒体轮播卡片，然后将其截取为经过验证的 PNG 截图。"
+  }
+ },
+ "categories": {},
+ "collections": {}
+}

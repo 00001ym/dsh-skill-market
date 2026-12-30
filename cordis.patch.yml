@@ -1,0 +1,5 @@
+# dsh-skill-market bundle patch layer.
+# Declares the plugin's own loader entry, inserted into the profile tree.
+- insert:
+    - id: skill-market
+      name: 'dsh-skill-market'

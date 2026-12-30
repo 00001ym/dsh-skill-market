@@ -1,0 +1,3286 @@
+{
+  "schemaVersion": 1,
+  "meta": {
+    "title": "Anthropic Skills",
+    "fetchedAt": "2026-12-29T11:05:19.317Z",
+    "generatedAt": "2026-12-29T11:05:19.317Z",
+    "totalSkills": 19,
+    "totalCategories": 5,
+    "totalCollections": 5,
+    "upstream": {
+      "repo": "anthropics/skills",
+      "branch": "main",
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "commitDate": "2026-12-22T19:49:57Z",
+      "version": "1.0.0",
+      "archiveSha256": "E060443418B3BC570C08006C82D36843149CBB46EA6A0CED7AA8A6E41CB549A8",
+      "archiveBytes": 4744453,
+      "archiveUrl": "https://codeload.github.com/anthropics/skills/zip/refs/heads/main",
+      "archiveFetchedAt": "2026-12-29T11:05:19.317Z",
+      "license": "Per-skill licenses; 18 Apache-2.0, doc-coauthoring unspecified; no root LICENSE",
+      "excludedSkills": [
+        "doc-coauthoring"
+      ]
+    }
+  },
+  "upstream": {
+    "repo": "anthropics/skills",
+    "branch": "main",
+    "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+    "commitDate": "2026-12-22T19:49:57Z",
+    "version": "1.0.0",
+    "archiveSha256": "E060443418B3BC570C08006C82D36843149CBB46EA6A0CED7AA8A6E41CB549A8",
+    "archiveBytes": 4744453,
+    "archiveUrl": "https://codeload.github.com/anthropics/skills/zip/refs/heads/main",
+    "archiveFetchedAt": "2026-12-29T11:05:19.317Z",
+    "license": "Per-skill licenses; 18 Apache-2.0, doc-coauthoring unspecified; no root LICENSE",
+    "excludedSkills": [
+      "doc-coauthoring"
+    ]
+  },
+  "categories": [
+    {
+      "slug": "documents",
+      "name": "Documents & Office",
+      "nameZh": "文档与办公",
+      "description": "Word, Excel, PowerPoint and PDF workflows.",
+      "descriptionZh": "Word、Excel、PowerPoint 与 PDF 的读取、生成和编辑。",
+      "skillCount": 4
+    },
+    {
+      "slug": "design",
+      "name": "Design & Frontend",
+      "nameZh": "设计与前端",
+      "description": "Visual design, frontend interfaces, themes and generative art.",
+      "descriptionZh": "视觉设计、前端界面、主题配色与生成艺术。",
+      "skillCount": 7
+    },
+    {
+      "slug": "writing",
+      "name": "Writing & Communication",
+      "nameZh": "写作与沟通",
+      "description": "Internal communications and collaborative document writing.",
+      "descriptionZh": "内部沟通与文档协作写作。",
+      "skillCount": 2
+    },
+    {
+      "slug": "engineering",
+      "name": "Engineering & Automation",
+      "nameZh": "开发与自动化",
+      "description": "API reference, MCP servers, skill authoring and web testing.",
+      "descriptionZh": "API 参考、MCP 服务器、Skill 制作与 Web 测试。",
+      "skillCount": 4
+    },
+    {
+      "slug": "guidance",
+      "name": "Learning & Reasoning",
+      "nameZh": "学习与思辨",
+      "description": "Learning paths and optional follow-up review prompts.",
+      "descriptionZh": "学习路径与可选的思辨回看提示。",
+      "skillCount": 2
+    }
+  ],
+  "skills": [
+    {
+      "id": "anthropic:academy-guide",
+      "slug": "academy-guide",
+      "installName": "academy-guide",
+      "name": "Claude Academy learning guide",
+      "title": "Claude Academy learning guide",
+      "titleZh": "Claude Academy 学习指南",
+      "description": "Use when the user is learning how to use Claude or a Claude product (not for mid-task help) and asks for courses, tutorials, onboarding, training material or a learning path. Strongly matches Claude Academy (academy.claude.com) resources; never invent Academy content.",
+      "descriptionZh": "当用户想系统学习 Claude 或 Claude 产品时，匹配 Claude Academy 的课程、教程与学习路径。",
+      "category": "guidance",
+      "categorySlug": "guidance",
+      "categoryName": "Learning & Reasoning",
+      "categoryNameZh": "学习与思辨",
+      "tags": [
+        "learning",
+        "claude",
+        "academy"
+      ],
+      "installable": true,
+      "installMode": "direct",
+      "blockedReason": "",
+      "blockedDetail": "",
+      "license": "Apache-2.0",
+      "licenseSource": "LICENSE.txt",
+      "licenseAttribution": "Anthropic · LICENSE.txt (Apache-2.0)",
+      "risk": "low",
+      "compatibility": "ready",
+      "compatibilityNote": "说明文档已完整适配；无需额外运行时依赖。回答课程信息时仍应遵守技能要求：没有可靠来源就不要编造 Academy 内容。",
+      "requirements": [],
+      "updatedAt": "2026-12-22T19:49:57Z",
+      "sourceSkillPath": "skills/academy-guide/SKILL.md",
+      "snapshotDir": "academy-guide",
+      "fileCount": 2,
+      "totalBytes": 19125,
+      "files": [
+        {
+          "rel": "LICENSE.txt",
+          "bytes": 11345,
+          "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+        },
+        {
+          "rel": "SKILL.md",
+          "bytes": 7780,
+          "sha256": "1734d848774ab0b04dd0d3a783141a2d1c56aff8e8ea5e223ed9d52fae9f8f2a"
+        }
+      ]
+    },
+    {
+      "id": "anthropic:algorithmic-art",
+      "slug": "algorithmic-art",
+      "installName": "algorithmic-art",
+      "name": "Algorithmic art with p5.js",
+      "title": "Algorithmic art with p5.js",
+      "titleZh": "算法艺术（p5.js）",
+      "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use when users request art created with code, generative art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avoid copyright violations.",
+      "descriptionZh": "用 p5.js 和可复现的随机种子创作生成艺术，并生成可交互的参数探索页面。适合流场、粒子系统等算法艺术创作。",
+      "category": "design",
+      "categorySlug": "design",
+      "categoryName": "Design & Frontend",
+      "categoryNameZh": "设计与前端",
+      "tags": [
+        "art",
+        "p5.js",
+        "generative"
+      ],
+      "installable": true,
+      "installMode": "direct",
+      "blockedReason": "",
+      "blockedDetail": "",
+      "license": "Apache-2.0",
+      "licenseSource": "LICENSE.txt",
+      "licenseAttribution": "Anthropic · LICENSE.txt (Apache-2.0)",
+      "risk": "low",
+      "compatibility": "ready",
+      "compatibilityNote": "说明与模板已适配；在浏览器中打开生成的 HTML。离线使用请先下载 p5.js 并改为本地引用。",
+      "requirements": [
+        "浏览器（模板从 CDN 加载 p5.js）"
+      ],
+      "updatedAt": "2026-12-22T19:49:57Z",
+      "sourceSkillPath": "skills/algorithmic-art/SKILL.md",
+      "snapshotDir": "algorithmic-art",
+      "fileCount": 4,
+      "totalBytes": 60776,
+      "files": [
+        {
+          "rel": "LICENSE.txt",
+          "bytes": 11345,
+          "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+        },
+        {
+          "rel": "SKILL.md",
+          "bytes": 20761,
+          "sha256": "de551c7017c6278d3ea3de19567d8a18e72bf47aa5530087f230cdf8c4f38117"
+        },
+        {
+          "rel": "templates/generator_template.js",
+          "bytes": 7826,
+          "sha256": "9ee0f1da52ef8f7bbfde1917123654880890d43f2d388642d71eab6dd78f94c4"
+        },
+        {
+          "rel": "templates/viewer.html",
+          "bytes": 20844,
+          "sha256": "86c79d7ce97d2599ebe4bd9b97fdeb7295c9d3ed61ceeb513cbe1b2bb5d1ce29"
+        }
+      ]
+    },
+    {
+      "id": "anthropic:brand-guidelines",
+      "slug": "brand-guidelines",
+      "installName": "brand-guidelines",
+      "name": "Anthropic brand guidelines",
+      "title": "Anthropic brand guidelines",
+      "titleZh": "Anthropic 品牌规范",
+      "description": "Provides Anthropic's official brand colors and typography for projects that need to reflect Anthropic's visual identity. Use when the user asks for Anthropic's brand guidelines, brand colors, typography, or wants brand styling applied to a design or artifact.",
+      "descriptionZh": "为需要体现 Anthropic 品牌气质的页面、演示或方案提供配色、字体与版式规范。",
+      "category": "design",
+      "categorySlug": "design",
+      "categoryName": "Design & Frontend",
+      "categoryNameZh": "设计与前端",
+      "tags": [
+        "brand",
+        "design",
+        "anthropic"
+      ],
+      "installable": true,
+      "installMode": "direct",
+      "blockedReason": "",
+      "blockedDetail": "",
+      "license": "Apache-2.0",
+      "licenseSource": "LICENSE.txt",
+      "licenseAttribution": "Anthropic · LICENSE.txt (Apache-2.0)",
+      "risk": "low",
+      "compatibility": "ready",
+      "compatibilityNote": "纯说明型技能，已完整适配；无需额外运行时依赖。",
+      "requirements": [],
+      "updatedAt": "2026-12-22T19:49:57Z",
+      "sourceSkillPath": "skills/brand-guidelines/SKILL.md",
+      "snapshotDir": "brand-guidelines",
+      "fileCount": 2,
+      "totalBytes": 14388,
+      "files": [
+        {
+          "rel": "LICENSE.txt",
+          "bytes": 11345,
+          "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+        },
+        {
+          "rel": "SKILL.md",
+          "bytes": 3043,
+          "sha256": "5e6ea1c2fe0cdcc7c7765b84e436b3d3ccaf4d5cc13bb8732d57310c06a45bf9"
+        }
+      ]
+    },
+    {
+      "id": "anthropic:canvas-design",
+      "slug": "canvas-design",
+      "installName": "canvas-design",
+      "name": "Canvas & poster design",
+      "title": "Canvas & poster design",
+      "titleZh": "画布与海报设计",
+      "description": "Create original visual designs such as posters, art, and canvas pieces in .png and .pdf formats using a design philosophy. Use when the user asks for a visual design, poster, graphic, or canvas-based artwork. Includes bundled open-source fonts.",
+      "descriptionZh": "制作海报、封面、画布等视觉设计，随附开源字体并生成可交付的设计与 PDF。",
+      "category": "design",
+      "categorySlug": "design",
+      "categoryName": "Design & Frontend",
+      "categoryNameZh": "设计与前端",
+      "tags": [
+        "design",
+        "poster",
+        "fonts"
+      ],
+      "installable": true,
+      "installMode": "direct",
+      "blockedReason": "",
+      "blockedDetail": "",
+      "license": "Apache-2.0",
+      "licenseSource": "LICENSE.txt",
+      "licenseAttribution": "Anthropic · LICENSE.txt (Apache-2.0)",
+      "risk": "low",
+      "compatibility": "ready",
+      "compatibilityNote": "说明与字体资源已完整本地化；无必须额外安装的依赖。生成 PDF/PNG 时若用到脚本依赖，请先检查当前运行时。",
+      "requirements": [],
+      "updatedAt": "2026-12-22T19:49:57Z",
+      "sourceSkillPath": "skills/canvas-design/SKILL.md",
+      "snapshotDir": "canvas-design",
+      "fileCount": 83,
+      "totalBytes": 5554743,
+      "files": [
+        {
+          "rel": "canvas-fonts/ArsenalSC-OFL.txt",
+          "bytes": 4373,
+          "sha256": "8ddd61b18ba2c0d0dbe4a691cf5f1a0673f473d02fa0546e67ee88c006aeff6e"
+        },
+        {
+          "rel": "canvas-fonts/ArsenalSC-Regular.ttf",
+          "bytes": 165848,
+          "sha256": "65e6f89df58f68fd905b3add34a79dd6106aa3b3044df0dad9676fff53d504b9"
+        },
+        {
+          "rel": "canvas-fonts/BigShoulders-Bold.ttf",
+          "bytes": 94528,
+          "sha256": "b43bcd198b9fdf717dd42aa61a34dba32e01aceaeae659d689afd0ca52c37ea2"
+        },
+        {
+          "rel": "canvas-fonts/BigShoulders-OFL.txt",
+          "bytes": 4397,
+          "sha256": "fbc746aabf0eb1847dfd92e2efc4596d79fa897d60b8e64062a22f585508fb3f"
+        },
+        {
+          "rel": "canvas-fonts/BigShoulders-Regular.ttf",
+          "bytes": 94396,
+          "sha256": "18a879fc71978a4447150705caf880a9da3860083c259fd29e6dc03057b6842a"
+        },
+        {
+          "rel": "canvas-fonts/Boldonse-OFL.txt",
+          "bytes": 4390,
+          "sha256": "45cc82ab4032273c0924025ffcf8f0665a68e1a5955e3f7247e5daf1deeb1326"
+        },
+        {
+          "rel": "canvas-fonts/Boldonse-Regular.ttf",
+          "bytes": 77168,
+          "sha256": "cc2e540604565c0f90a7d8d46194a2f42fc9c45512cd2e39bf03b50eb68c35a4"
+        },
+        {
+          "rel": "canvas-fonts/BricolageGrotesque-Bold.ttf",
+          "bytes": 90952,
+          "sha256": "a737b146fe0d77ffe8a86e3cd16700dd431d3b1e420d4fd80e142cd68a1cb50d"
+        },
+        {
+          "rel": "canvas-fonts/BricolageGrotesque-OFL.txt",
+          "bytes": 4403,
+          "sha256": "0e4f4eb8534bc66a76aca13dd19c1f9731b2008866b29ccff182b764649df9b4"
+        },
+        {
+          "rel": "canvas-fonts/BricolageGrotesque-Regular.ttf",
+          "bytes": 90920,
+          "sha256": "972a6d098c9867ae131d0ea99e221e63976b11a19d4b931c2c7ace525674e4f6"
+        },
+        {
+          "rel": "canvas-fonts/CrimsonPro-Bold.ttf",
+          "bytes": 107352,
+          "sha256": "48f191e38355c8db100eb3ce157c20f9302a3b9a37b44a660f77ecfce3986609"
+        },
+        {
+          "rel": "canvas-fonts/CrimsonPro-Italic.ttf",
+          "bytes": 108828,
+          "sha256": "52318db3526b644e6efa60be0b3ca5a50e40fbe8bd026c261e0aa206f0772267"
+        },
+        {
+          "rel": "canvas-fonts/CrimsonPro-OFL.txt",
+          "bytes": 4394,
+          "sha256": "35680d14547b6748b6f362a052a46d22764ce5eccf96e18b74f567bb2ee58114"
+        },
+        {
+          "rel": "canvas-fonts/CrimsonPro-Regular.ttf",
+          "bytes": 106696,
+          "sha256": "48fad08cb1917a7b2f2c6fe5135d6c07743a6663cf7631ec4481108aaf081422"
+        },
+        {
+          "rel": "canvas-fonts/DMMono-OFL.txt",
+          "bytes": 4392,
+          "sha256": "bfe7842fcb88323e2981e24710c25202677385a8c75fb6a87217b275a0247ae3"
+        },
+        {
+          "rel": "canvas-fonts/DMMono-Regular.ttf",
+          "bytes": 48852,
+          "sha256": "f98ada968dc3b6b2c08d3f5caaf266977df0bfe0929372b93df5a06cf2ace450"
+        },
+        {
+          "rel": "canvas-fonts/EricaOne-OFL.txt",
+          "bytes": 4410,
+          "sha256": "e0de629968b52255548d5fafcf30b24ff9edae0eda362380755a75816404d0fa"
+        },
+        {
+          "rel": "canvas-fonts/EricaOne-Regular.ttf",
+          "bytes": 24872,
+          "sha256": "db1d89e80e33a8a01beaaac7a85df582857d24a43f1e181461aa7ff5d701476a"
+        },
+        {
+          "rel": "canvas-fonts/GeistMono-Bold.ttf",
+          "bytes": 78304,
+          "sha256": "75c0828d5c1ee44b9ef9f4df577bf41595ec362e2ea3f1e558590c9e92c7949d"
+        },
+        {
+          "rel": "canvas-fonts/GeistMono-OFL.txt",
+          "bytes": 4388,
+          "sha256": "6a873c900f584109b13ae0aaf81d6e3cf0a68751a216b03f7b6c68d547057bb4"
+        },
+        {
+          "rel": "canvas-fonts/GeistMono-Regular.ttf",
+          "bytes": 78232,
+          "sha256": "a55c1b51cda4afeab9e471e7947b85a20f7c8831d7e6b1470c1b7fbdc0f0f15e"
+        },
+        {
+          "rel": "canvas-fonts/Gloock-OFL.txt",
+          "bytes": 4381,
+          "sha256": "c0a3f3125ac491ef3d1f09f401be4834c646562f647e44f2bcbc49f0466c656d"
+        },
+        {
+          "rel": "canvas-fonts/Gloock-Regular.ttf",
+          "bytes": 95156,
+          "sha256": "e86b4ce66dbd3f1f83eee8db99ec96e0da1128c3f53df0e9b3b7472025dfe960"
+        },
+        {
+          "rel": "canvas-fonts/IBMPlexMono-Bold.ttf",
+          "bytes": 136008,
+          "sha256": "dbd2a2fb024579438d6400a84e57579bfd2dbe67c306c8fd9fde92a61e4f2eea"
+        },
+        {
+          "rel": "canvas-fonts/IBMPlexMono-OFL.txt",
+          "bytes": 4363,
+          "sha256": "5294ce778857e1eb02e830b6ab06435537d38f43055327e73d03a2d4d57d5123"
+        },
+        {
+          "rel": "canvas-fonts/IBMPlexMono-Regular.ttf",
+          "bytes": 133796,
+          "sha256": "ab08018ccd276b79fb2c636bb95b9c543598f9d50505fe92506fcb4dae7810cd"
+        },
+        {
+          "rel": "canvas-fonts/IBMPlexSerif-Bold.ttf",
+          "bytes": 161000,
+          "sha256": "b8d294e9b5c5a0940f167c3ced0f7ef2e3f57082ca3ff096ef30e86e26c1c159"
+        },
+        {
+          "rel": "canvas-fonts/IBMPlexSerif-BoldItalic.ttf",
+          "bytes": 169840,
+          "sha256": "da64b75f4284f53e7b5c71fa190a35b8bf3494fe19f1804c81c3a53340bca570"
+        },
+        {
+          "rel": "canvas-fonts/IBMPlexSerif-Italic.ttf",
+          "bytes": 170004,
+          "sha256": "b11f1048745e715a55c9d837b3f10226ca3d78867b7db7251ddad8f98dcf0f38"
+        },
+        {
+          "rel": "canvas-fonts/IBMPlexSerif-Regular.ttf",
+          "bytes": 160380,
+          "sha256": "77cd233a2af8dc6b1022faea3bb3b01f3c75af68bcf530cb6aeb15982ff3dbb7"
+        },
+        {
+          "rel": "canvas-fonts/InstrumentSans-Bold.ttf",
+          "bytes": 68084,
+          "sha256": "444f85bf1c4b0e1ce1ca624f6be54bcd832207714ccaf4ea99ee531341683bdf"
+        },
+        {
+          "rel": "canvas-fonts/InstrumentSans-BoldItalic.ttf",
+          "bytes": 70004,
+          "sha256": "3762f6cef95d6039489ad5ba5787d4c30f17a1ad01e9ac3c816ed69692722a68"
+        },
+        {
+          "rel": "canvas-fonts/InstrumentSans-Italic.ttf",
+          "bytes": 69900,
+          "sha256": "78e85858e371b2cb4e18f617c10f0f937c0e12a0887ffee98555b24ed305b3a7"
+        },
+        {
+          "rel": "canvas-fonts/InstrumentSans-OFL.txt",
+          "bytes": 4403,
+          "sha256": "bf4dc6d13a8cccd4807133c77a1ee9619a16b92cb23322258725ab6731c2f6e5"
+        },
+        {
+          "rel": "canvas-fonts/InstrumentSans-Regular.ttf",
+          "bytes": 68028,
+          "sha256": "a22cb26e48fd79bcb01bf2fc92d36785474dce36d9c544ab0a8868c2657c4a87"
+        },
+        {
+          "rel": "canvas-fonts/InstrumentSerif-Italic.ttf",
+          "bytes": 70868,
+          "sha256": "9c86e4d5a47b50224a2463a9eca8535835257c8e85c470c2c6b454b1af6f046e"
+        },
+        {
+          "rel": "canvas-fonts/InstrumentSerif-Regular.ttf",
+          "bytes": 69312,
+          "sha256": "56ac3be03ac3ba283196b3e77850ab2ffcf56cfb6fd3212c5620109a972f8c99"
+        },
+        {
+          "rel": "canvas-fonts/Italiana-OFL.txt",
+          "bytes": 4394,
+          "sha256": "8373b11312ace78c4cec2e8f9f6aa9f2330601107dac7bcf899c6f2dbd40c5a5"
+        },
+        {
+          "rel": "canvas-fonts/Italiana-Regular.ttf",
+          "bytes": 27184,
+          "sha256": "15c4dd6ab8cf4a29ba8826f65edcbe2f6c266c557d34d081f25072dfd5605fd2"
+        },
+        {
+          "rel": "canvas-fonts/JetBrainsMono-Bold.ttf",
+          "bytes": 114828,
+          "sha256": "a2349098b9e45419e7bf0e2958d6c4937a049dded37387b08be725be4c7615f3"
+        },
+        {
+          "rel": "canvas-fonts/JetBrainsMono-OFL.txt",
+          "bytes": 4399,
+          "sha256": "a76abf002c49097d146e86740a3105a5d00450b1592e820a1109a8c5680cd697"
+        },
+        {
+          "rel": "canvas-fonts/JetBrainsMono-Regular.ttf",
+          "bytes": 114904,
+          "sha256": "b6b1ff4ddefe36d7f2a6174e1d001cab374e594519ee9049af028d577b64c5f5"
+        },
+        {
+          "rel": "canvas-fonts/Jura-Light.ttf",
+          "bytes": 154308,
+          "sha256": "c891a381df056b2c4dfe85841e911bf45da0890fa21a7b2692cbe5ea1f505e1e"
+        },
+        {
+          "rel": "canvas-fonts/Jura-Medium.ttf",
+          "bytes": 154488,
+          "sha256": "c72965cb732a92872643819fd1734128238583cc36b116313859137a51d3368a"
+        },
+        {
+          "rel": "canvas-fonts/Jura-OFL.txt",
+          "bytes": 4380,
+          "sha256": "eaf9bdb675f6d87e5feb88199ab3ea581d3bd2082f426e384fa9c394576d7260"
+        },
+        {
+          "rel": "canvas-fonts/LibreBaskerville-OFL.txt",
+          "bytes": 4449,
+          "sha256": "55959eef5b0c3b2e3c1c7631b8ff0f9447d75de20f29cfa7db5bcfb026763343"
+        },
+        {
+          "rel": "canvas-fonts/LibreBaskerville-Regular.ttf",
+          "bytes": 147584,
+          "sha256": "2101302538d9e88adb679031c04623e4578b5745e89566284fd2c508d79acae0"
+        },
+        {
+          "rel": "canvas-fonts/Lora-Bold.ttf",
+          "bytes": 133828,
+          "sha256": "7d74015e950c2fb66519c7295b8155621d22200ae2ca2a4c6b43ce3c490cac87"
+        },
+        {
+          "rel": "canvas-fonts/Lora-BoldItalic.ttf",
+          "bytes": 140332,
+          "sha256": "152f87e71f5ddb60d5c57ecd9132807c947e65c42977193c9164e7c5a6690081"
+        },
+        {
+          "rel": "canvas-fonts/Lora-Italic.ttf",
+          "bytes": 139328,
+          "sha256": "be627e595184e8afe521f08da0607eee613f1997d423bc8dadc5798995581377"
+        },
+        {
+          "rel": "canvas-fonts/Lora-OFL.txt",
+          "bytes": 4423,
+          "sha256": "62e37a82d3f1ef2a70712885fa8b3144b65fd144d8e748d6196b690a354d792c"
+        },
+        {
+          "rel": "canvas-fonts/Lora-Regular.ttf",
+          "bytes": 133888,
+          "sha256": "7ed00e7c9cdf16ab7e2fd2361fe45d4f0b61263cd60aae398b27b7ee08108827"
+        },
+        {
+          "rel": "canvas-fonts/NationalPark-Bold.ttf",
+          "bytes": 79208,
+          "sha256": "69ac4c301c4a7233c6e602d12a92c54d7967b575f4449951c45ce773f7acff53"
+        },
+        {
+          "rel": "canvas-fonts/NationalPark-OFL.txt",
+          "bytes": 4399,
+          "sha256": "81c6c71d83b5b45d7344f96df12bb4a2477a5b092a9144757ee1d0f50f855175"
+        },
+        {
+          "rel": "canvas-fonts/NationalPark-Regular.ttf",
+          "bytes": 76424,
+          "sha256": "a477338b7e18308d476650dfe31235ef86a883572665e56ffb5fb80f82009b58"
+        },
+        {
+          "rel": "canvas-fonts/NothingYouCouldDo-OFL.txt",
+          "bytes": 4363,
+          "sha256": "7c2a6970584ddad04919816163746f83b378078015899b18468b40f05e9ce128"
+        },
+        {
+          "rel": "canvas-fonts/NothingYouCouldDo-Regular.ttf",
+          "bytes": 32020,
+          "sha256": "d866f985896d3280f4fce72db7e17302c24a0c1fdb0699b6b5ed3af14f944d57"
+        },
+        {
+          "rel": "canvas-fonts/Outfit-Bold.ttf",
+          "bytes": 55392,
+          "sha256": "6654b93d21301ec61887d3cedd6c11d9df1b1dfb63f9cf45ac7995f6e2235ab1"
+        },
+        {
+          "rel": "canvas-fonts/Outfit-OFL.txt",
+          "bytes": 4389,
+          "sha256": "1945b62cd76da9a3051a1660dde72afaa64ffc2666d30e7a78356d651653ba2f"
+        },
+        {
+          "rel": "canvas-fonts/Outfit-Regular.ttf",
+          "bytes": 54912,
+          "sha256": "f24945365147c9e783e91d8649959b59be6b00c9ee4ecd2f6b33afbb2dd871fe"
+        },
+        {
+          "rel": "canvas-fonts/PixelifySans-Medium.ttf",
+          "bytes": 51072,
+          "sha256": "38397504f71c122b03d234ea6f55118e3d5bdbddffd82bedddbd7755d3b3be82"
+        },
+        {
+          "rel": "canvas-fonts/PixelifySans-OFL.txt",
+          "bytes": 4395,
+          "sha256": "7f54d1d9f1ae1ba9f2722f978145f90324fea34ca3c2304b3a29cfa96ac6037e"
+        },
+        {
+          "rel": "canvas-fonts/PoiretOne-OFL.txt",
+          "bytes": 4366,
+          "sha256": "2eaf541f7eb8b512e4c757a5212060abf5b6edfef230e9d7640bf736b315c33a"
+        },
+        {
+          "rel": "canvas-fonts/PoiretOne-Regular.ttf",
+          "bytes": 45244,
+          "sha256": "9cf265b139648b36b6c0afdfeb0bf27f7e66db9a16094bc40f644d8da05bc318"
+        },
+        {
+          "rel": "canvas-fonts/RedHatMono-Bold.ttf",
+          "bytes": 34420,
+          "sha256": "7ef48353f4be5ddb90f000f6fad48f2b62b3e8c27d9818d8d45ff46c201065e0"
+        },
+        {
+          "rel": "canvas-fonts/RedHatMono-OFL.txt",
+          "bytes": 4394,
+          "sha256": "435fbfb7e66988b2a06686a4cb966faec733f35d8fe100a1601573c27f3e0bb8"
+        },
+        {
+          "rel": "canvas-fonts/RedHatMono-Regular.ttf",
+          "bytes": 34488,
+          "sha256": "452fe826871b37539f5212b20c87cf30f82f58dd2741f1c96edd1dcbdc0db6b4"
+        },
+        {
+          "rel": "canvas-fonts/Silkscreen-OFL.txt",
+          "bytes": 4394,
+          "sha256": "6b849745119bbe85ec01fd080c9cd50234da9f52ac6e48b55d1a424a0c4d7ca9"
+        },
+        {
+          "rel": "canvas-fonts/Silkscreen-Regular.ttf",
+          "bytes": 31960,
+          "sha256": "49567408600809e25147e9225ac4f37f410e2df45a750696c45027531fb65f1b"
+        },
+        {
+          "rel": "canvas-fonts/SmoochSans-Medium.ttf",
+          "bytes": 59704,
+          "sha256": "dd76e6e77cce82f827a8654cd906e9ce58f3aaf78adda63c4a7f655b8ecb41f0"
+        },
+        {
+          "rel": "canvas-fonts/SmoochSans-OFL.txt",
+          "bytes": 4396,
+          "sha256": "74c9c4eb88e891483e1b7bc54780b452cbf4f4df66d4e71881d7569aa2130749"
+        },
+        {
+          "rel": "canvas-fonts/Tektur-Medium.ttf",
+          "bytes": 76248,
+          "sha256": "52bbe8c9b057b3d2da4eeace31a524b1ea26a1375ae34319cf6900ccc57a4c82"
+        },
+        {
+          "rel": "canvas-fonts/Tektur-OFL.txt",
+          "bytes": 4385,
+          "sha256": "3f1466cb5438f31782eeb6e895f3a655bc4d090e24263e331f555357d1cb734e"
+        },
+        {
+          "rel": "canvas-fonts/Tektur-Regular.ttf",
+          "bytes": 75604,
+          "sha256": "162e1b36c4718c5b051b36c971ad7e50d341944f35618f480422ebbe72988f98"
+        },
+        {
+          "rel": "canvas-fonts/WorkSans-Bold.ttf",
+          "bytes": 191304,
+          "sha256": "240d125fc9f8561363dc1ea3f513501253bd70942f41468f48f0b0cafb0c82e2"
+        },
+        {
+          "rel": "canvas-fonts/WorkSans-BoldItalic.ttf",
+          "bytes": 175772,
+          "sha256": "a5b2cad813df0aaa7d16621f2e93b5117c25e9bc788bc9a3ad218e9d6348ce34"
+        },
+        {
+          "rel": "canvas-fonts/WorkSans-Italic.ttf",
+          "bytes": 174280,
+          "sha256": "6b7f7002e0b0c8b261fe878658ef5551e3e59d9f6b609b04efb90dde1e2c1ada"
+        },
+        {
+          "rel": "canvas-fonts/WorkSans-OFL.txt",
+          "bytes": 4397,
+          "sha256": "ace8c22a3326318b54e67c3691857929634205533f454a70ef5a3473ddb2e2ba"
+        },
+        {
+          "rel": "canvas-fonts/WorkSans-Regular.ttf",
+          "bytes": 188916,
+          "sha256": "e67985a843df0d3cdee51a3d0f329eb1774a344ad9ff0c9ab923751f1577e2a4"
+        },
+        {
+          "rel": "canvas-fonts/YoungSerif-OFL.txt",
+          "bytes": 4398,
+          "sha256": "cdcb8039606b40a027a6d24586ec62d5fe29c701343d82a048c829cb28a3dd28"
+        },
+        {
+          "rel": "canvas-fonts/YoungSerif-Regular.ttf",
+          "bytes": 105136,
+          "sha256": "f8dc08f77abad753a00670af70756a8ace938e5c3f0b770f4f4c2071c4bd8fc6"
+        },
+        {
+          "rel": "LICENSE.txt",
+          "bytes": 11345,
+          "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+        },
+        {
+          "rel": "SKILL.md",
+          "bytes": 12679,
+          "sha256": "a741296ad483e47507315d933858e4cb9775bf08b460a5d8bdf58f5146d03f26"
+        }
+      ]
+    },
+    {
+      "id": "anthropic:claude-api",
+      "slug": "claude-api",
+      "installName": "claude-api",
+      "name": "Claude API guide",
+      "title": "Claude API guide",
+      "titleZh": "Claude API 开发指南",
+      "description": "Reference for the Claude API / Anthropic SDK: models, pricing, streaming, tool use, MCP, agents, prompt caching, token counting and migration. Trigger whenever the prompt names Claude or Anthropic, asks about LLM pricing, model choice, limits or caching, or is LLM-shaped without a named provider. Skip when another provider is explicitly being used.",
+      "descriptionZh": "Claude API / Anthropic SDK 参考：模型、价格、流式输出、工具调用、MCP、智能体、缓存与迁移。",
+      "category": "engineering",
+      "categorySlug": "engineering",
+      "categoryName": "Engineering & Automation",
+      "categoryNameZh": "开发与自动化",
+      "tags": [
+        "api",
+        "anthropic",
+        "sdk"
+      ],
+      "installable": true,
+      "installMode": "direct",
+      "blockedReason": "",
+      "blockedDetail": "",
+      "license": "Apache-2.0",
+      "licenseSource": "LICENSE.txt",
+      "licenseAttribution": "Anthropic · LICENSE.txt (Apache-2.0)",
+      "risk": "medium",
+      "compatibility": "needs-dependencies",
+      "compatibilityNote": "参考文档开箱可用；运行示例需安装 anthropic SDK，并可能需要额外脚本依赖。这里的 Claude / Anthropic 是 API 主题本身。",
+      "requirements": [
+        "Python / TypeScript 示例需要安装 anthropic SDK",
+        "部分脚本需 Node.js 18+"
+      ],
+      "updatedAt": "2026-12-22T19:49:57Z",
+      "sourceSkillPath": "skills/claude-api/SKILL.md",
+      "snapshotDir": "claude-api",
+      "fileCount": 132,
+      "totalBytes": 3163218,
+      "files": [
+        {
+          "rel": "csharp/claude-api/batches.md",
+          "bytes": 1413,
+          "sha256": "8bd8dfbfc98be1fdf1e89624564a8a8bea2a9459f5f3e6e155c343004089a91e"
+        },
+        {
+          "rel": "csharp/claude-api/content-and-headers.md",
+          "bytes": 6873,
+          "sha256": "ed2066bb33ccb63c2a4c6cd66a4319f7860568185244ae001516d08368686640"
+        },
+        {
+          "rel": "csharp/claude-api/files-api.md",
+          "bytes": 2817,
+          "sha256": "8d17c520d1d3f694896329fb4b3c5313cd132a00b687a68c331276e5189c61f3"
+        },
+        {
+          "rel": "csharp/claude-api/opentelemetry.md",
+          "bytes": 2537,
+          "sha256": "58f011deb089d2a00740c68fcb399014a1bf066c3f4b46b61b30cecd7a11ccb2"
+        },
+        {
+          "rel": "csharp/claude-api/README.md",
+          "bytes": 19906,
+          "sha256": "c64cf63d494a6cd4d4a690923c1838bb4514474a195e119735176bacd7649358"
+        },
+        {
+          "rel": "csharp/claude-api/streaming.md",
+          "bytes": 1306,
+          "sha256": "7c32139d9ddd4130cb8bf6d13b7672ab7bb8ade38f0c745fd73a6e24a0b511a9"
+        },
+        {
+          "rel": "csharp/claude-api/tool-use.md",
+          "bytes": 19920,
+          "sha256": "8dba5402afdfa250de06c04ef973a71bbc96544076d3f135a79e2c9441a86b6d"
+        },
+        {
+          "rel": "csharp/managed-agents/README.md",
+          "bytes": 9502,
+          "sha256": "eb44640e7cdb4c4d2f00c64fdf92af4ce7203c114173596ddeb6cdd43be36d72"
+        },
+        {
+          "rel": "curl/examples.md",
+          "bytes": 9842,
+          "sha256": "b7ece2f9c55a05595d7a399adb8a6431018081dbd2022974370268a3f2e14e57"
+        },
+        {
+          "rel": "curl/managed-agents.md",
+          "bytes": 11460,
+          "sha256": "efb8026a4622702e995e28ae1d93690350675589c1dbd085f99b247f2a8ed4f3"
+        },
+        {
+          "rel": "go/claude-api/batches.md",
+          "bytes": 4018,
+          "sha256": "68b2bba39a74def8ceeaf7193763aa7fd37cdbeef407521a7f1dde4b227541fb"
+        },
+        {
+          "rel": "go/claude-api/files-api.md",
+          "bytes": 1760,
+          "sha256": "63a705b247cb0a1785c45b073ead816fe154aaec445372e7ce03c6b243d4773a"
+        },
+        {
+          "rel": "go/claude-api/opentelemetry.md",
+          "bytes": 2129,
+          "sha256": "900bc47c139d4e12302ceec37cf5a8e7e7ae2c1e6d3135492023981745699fc5"
+        },
+        {
+          "rel": "go/claude-api/README.md",
+          "bytes": 11033,
+          "sha256": "cbf7730d7a1e870dca90c01d9d0e4be2ef8710fc3ffbcf875c553ebffd57389a"
+        },
+        {
+          "rel": "go/claude-api/streaming.md",
+          "bytes": 2021,
+          "sha256": "c4cb03a599652ecb6ab031b471e4964cf7c4a0c045edd74183b8001ae409bfcc"
+        },
+        {
+          "rel": "go/claude-api/tool-use.md",
+          "bytes": 20706,
+          "sha256": "ce8a82972363779b14e4b595d9cd2cbe96985b727223d981da170bc74efa4f10"
+        },
+        {
+          "rel": "go/managed-agents/README.md",
+          "bytes": 24983,
+          "sha256": "5c372f58b4760a51e61f0cad4fabf98e4433e171684903dacb0c5f7701fdc555"
+        },
+        {
+          "rel": "java/claude-api/batches.md",
+          "bytes": 3682,
+          "sha256": "4d78555147ad977f0e112cd75f2270ef6469b173080a795af9a138d2297921b3"
+        },
+        {
+          "rel": "java/claude-api/files-api.md",
+          "bytes": 1891,
+          "sha256": "2215760fef0d25e51001a77fcb78c0795d674d2b0ec56f19e36e841d79711d7d"
+        },
+        {
+          "rel": "java/claude-api/opentelemetry.md",
+          "bytes": 2932,
+          "sha256": "a2bba06b40cc40012de5a535ffccecd68cab95c531b0c77a02bdd672d719c340"
+        },
+        {
+          "rel": "java/claude-api/README.md",
+          "bytes": 14067,
+          "sha256": "fa4c7a772f067653ebf76a1d499ea1992a9c42167a1d342bf3423db87b0d1bf9"
+        },
+        {
+          "rel": "java/claude-api/streaming.md",
+          "bytes": 1595,
+          "sha256": "fdef48c23de7726f158d35b5a9fd5c87f981cc5b8f18b31ea7a6c247a8253301"
+        },
+        {
+          "rel": "java/claude-api/tool-use.md",
+          "bytes": 20068,
+          "sha256": "b13fd1c98a561ef368038ae9ff681ac0bf04eeabd2c5176e688653d46bd48e25"
+        },
+        {
+          "rel": "java/managed-agents/README.md",
+          "bytes": 22060,
+          "sha256": "421937273becf46fe8522a85a954398aae87c9ead6d9d46c13dacb6054baf613"
+        },
+        {
+          "rel": "LICENSE.txt",
+          "bytes": 11345,
+          "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+        },
+        {
+          "rel": "php/claude-api/batches.md",
+          "bytes": 1035,
+          "sha256": "1cab3a6dbf7ab7e65e1e3371583c802f01422d6acbc124d0dbfd24d54f5ea672"
+        },
+        {
+          "rel": "php/claude-api/client-options.md",
+          "bytes": 3245,
+          "sha256": "c3abb9b417fb96127be84b02ec5f8a6cf283b098dabb03b724936813b237ee7a"
+        },
+        {
+          "rel": "php/claude-api/files-api.md",
+          "bytes": 1757,
+          "sha256": "9fd6453565fb69f8830e5b886012876df8419fba4549d6c15f673aa2be87a01b"
+        },
+        {
+          "rel": "php/claude-api/opentelemetry.md",
+          "bytes": 2666,
+          "sha256": "df5e55c71114df24075495f6408294ef2d108fbf57581b0d4004153d307113e6"
+        },
+        {
+          "rel": "php/claude-api/README.md",
+          "bytes": 7637,
+          "sha256": "7c40f6682504c5a4003515954ff8a5b98d6431a3e6a2dccc5183318e102b8569"
+        },
+        {
+          "rel": "php/claude-api/streaming.md",
+          "bytes": 1908,
+          "sha256": "8b579c8cb1c5623c6ca5d494fdb61cbc741a6f0b9c7f3bb00fbfa7b584a822f0"
+        },
+        {
+          "rel": "php/claude-api/tool-use.md",
+          "bytes": 14228,
+          "sha256": "0ea951c36d57964d01f8b2f4776a7867aa081dee59fabec1c083380327ad5b14"
+        },
+        {
+          "rel": "php/managed-agents/README.md",
+          "bytes": 16783,
+          "sha256": "6a290ab4fe7b1b2946d5f73fd89659fd123008a2fd59d239b5485a48ffd57756"
+        },
+        {
+          "rel": "python/claude-api/batches.md",
+          "bytes": 5915,
+          "sha256": "924c167541d2448d174c981104f44d6543446784a0388bf5090da6593f0d95b0"
+        },
+        {
+          "rel": "python/claude-api/files-api.md",
+          "bytes": 5157,
+          "sha256": "46ccc6631d49ca5b0afefcd567e254dbd0d49946098bda35353717a62e15f5a0"
+        },
+        {
+          "rel": "python/claude-api/opentelemetry.md",
+          "bytes": 2683,
+          "sha256": "570588cb1ec702e2d7d7a389805ca4a70c2b8e692f702ba95ed07c272ef46f1b"
+        },
+        {
+          "rel": "python/claude-api/README.md",
+          "bytes": 19590,
+          "sha256": "7e57a6176fe3e1328fd742b184307d5cf0928d1ee2e447c51bde74a47201bd89"
+        },
+        {
+          "rel": "python/claude-api/sdk-upgrade.md",
+          "bytes": 29547,
+          "sha256": "158aed51a98f124ed11a475152efcde4058cc2be81ddd4db63b540ca9e8b6353"
+        },
+        {
+          "rel": "python/claude-api/streaming.md",
+          "bytes": 11567,
+          "sha256": "4aafb77a2dd31a2ab892901dc4398bf88a856bdb05ca9df3165e08d322ebafa3"
+        },
+        {
+          "rel": "python/claude-api/tool-use.md",
+          "bytes": 23380,
+          "sha256": "6aaeac33173f7b31dc7908a7990c680519bcd1c48aa74482a7996d75b14db411"
+        },
+        {
+          "rel": "python/managed-agents/README.md",
+          "bytes": 24803,
+          "sha256": "eabce5af56f0fcad891ad75529cd0d735465f68d548ef36cbf7c95a78096d68b"
+        },
+        {
+          "rel": "ruby/claude-api/batches.md",
+          "bytes": 1507,
+          "sha256": "58afbdaa45dba1b36bfc20296cbfb34073873f20b4be2258331c2150a59dfa7a"
+        },
+        {
+          "rel": "ruby/claude-api/files-api.md",
+          "bytes": 1106,
+          "sha256": "5c5aca474b01edee03effd741f3d7ab002cadb668b21d1762de3d8fc05189a90"
+        },
+        {
+          "rel": "ruby/claude-api/opentelemetry.md",
+          "bytes": 1832,
+          "sha256": "fd3e50833af491a8a815a8251e6ae081bdef8fb7d79cf43af41d748ff641b87e"
+        },
+        {
+          "rel": "ruby/claude-api/README.md",
+          "bytes": 5944,
+          "sha256": "f0fc3418b4513b426788aa24b38d2adf560b74e710eb8dd134662b60e26a03ab"
+        },
+        {
+          "rel": "ruby/claude-api/streaming.md",
+          "bytes": 1107,
+          "sha256": "466c3a28035c64aa3d80ba55a80ec89b4476fce8190e32ed5328358e7c8ce581"
+        },
+        {
+          "rel": "ruby/claude-api/tool-use.md",
+          "bytes": 5576,
+          "sha256": "d218d46dfc952aa4e8eee246ab1b99b19a003f346d8469ced1d4fb3a81507ab5"
+        },
+        {
+          "rel": "ruby/managed-agents/README.md",
+          "bytes": 13070,
+          "sha256": "3fed585133e900507115a1ebbeb8292145bcbac4602e213b62de6663a4921d4a"
+        },
+        {
+          "rel": "rust/claude-api/batches.md",
+          "bytes": 1873,
+          "sha256": "ebc8c66a37edb22db8bef7ff2ad489aaa4e774b98563aaf0afda7fe77d6f47ce"
+        },
+        {
+          "rel": "rust/claude-api/files-api.md",
+          "bytes": 1020,
+          "sha256": "3ca08affcb85ee7f1124070ab6a3e1c05f7d4fdc3bafd90004719b77db674b5b"
+        },
+        {
+          "rel": "rust/claude-api/README.md",
+          "bytes": 8323,
+          "sha256": "de6c28c410052400f9fad2d715407b8c64ac3ea31944dfbf2311ac62c61d9cbf"
+        },
+        {
+          "rel": "rust/claude-api/streaming.md",
+          "bytes": 856,
+          "sha256": "3a0fc0bb700f9fcb06252edd9dda343e4bba113ddef119308c855e147f60f2a0"
+        },
+        {
+          "rel": "rust/claude-api/tool-use.md",
+          "bytes": 6266,
+          "sha256": "68c3e1ad7e8352eaeb64315d7a8a12d94cda43ec7d065706ef8f6efd9bdcc3e4"
+        },
+        {
+          "rel": "rust/managed-agents/README.md",
+          "bytes": 8410,
+          "sha256": "e974b25cdb63eaebdae3e93f3942d798658ffa442cd7e735d1272e5631a9d776"
+        },
+        {
+          "rel": "shared/admin-api.md",
+          "bytes": 25658,
+          "sha256": "432a6415755965a0bc77cb7f84de72a77ce3493ee3ebfe0878254d9c372bfa67"
+        },
+        {
+          "rel": "shared/agent-design.md",
+          "bytes": 8736,
+          "sha256": "9960728faf6976a2ddfceed02ed72af122d3b2558af573a9a0ea207b3adec2bc"
+        },
+        {
+          "rel": "shared/anthropic-cli.md",
+          "bytes": 32721,
+          "sha256": "78cd4c793dfca6bdf2335cd7f0b33d6a705a0e484a95067bf47eb2f0d97d407c"
+        },
+        {
+          "rel": "shared/api-version-migration.md",
+          "bytes": 37248,
+          "sha256": "203c79cb0e8d40e464e234757c9033fe4ab9e6c868d70858872c78f56446f505"
+        },
+        {
+          "rel": "shared/async-tools.md",
+          "bytes": 54331,
+          "sha256": "29eac39af6ff3ddb7bdea68544a4db309d6a93a4fc7b5846617edd71daaca54f"
+        },
+        {
+          "rel": "shared/beta-header-migration.md",
+          "bytes": 8013,
+          "sha256": "9a8d3c89cd18014b700ce7369a657d662e63f9cf8ffe7cfcc18802fda649175f"
+        },
+        {
+          "rel": "shared/claude-platform-on-aws.md",
+          "bytes": 5168,
+          "sha256": "27cb383c00496f52d41ff1dae7d2e68ff2656d9801fc88439044dfeb74b38540"
+        },
+        {
+          "rel": "shared/cost-optimization.md",
+          "bytes": 61505,
+          "sha256": "4df6478e850b06525836f0541c49e1e9f8dedadb75241518bf8678c17fef18d9"
+        },
+        {
+          "rel": "shared/error-codes.md",
+          "bytes": 24800,
+          "sha256": "4ab285f05a3e9b72a83483db288e2f2d5435b79d946013e1250062f14d8937f5"
+        },
+        {
+          "rel": "shared/evals/build-eval.md",
+          "bytes": 55180,
+          "sha256": "830baceaa4c47261032e2bab79b591a2ef0a5a753c3e86a6e0d0983dfbe8ae86"
+        },
+        {
+          "rel": "shared/evals/cost-hillclimb.md",
+          "bytes": 31933,
+          "sha256": "ed930c960c16c3ff5719eda917cfc789eb00108d9c6024a90793e4340cfa2783"
+        },
+        {
+          "rel": "shared/evals/eval-audit.md",
+          "bytes": 28158,
+          "sha256": "b117c610ff56fea078382ca441c01d1cc4804ce2437b5cd21597c059162db3c0"
+        },
+        {
+          "rel": "shared/evals/eval-hillclimb.md",
+          "bytes": 70926,
+          "sha256": "c8035142f95c0ea575b82e7451a532038a83619fc8e8a3c6e351338a7b071090"
+        },
+        {
+          "rel": "shared/evals/report/build-report-lite.mjs",
+          "bytes": 27329,
+          "sha256": "af79ca5fa5f06747dbcaa1d40017c8c8e81e0aa11cb8e32b848043893cdb03c7"
+        },
+        {
+          "rel": "shared/evals/report/runner-scaffold.mjs",
+          "bytes": 33926,
+          "sha256": "cd0fd4e56438805c8a7cda23f7fa6ce798868a3b9cfe153087c81c066043314d"
+        },
+        {
+          "rel": "shared/evals/report/SCHEMA.md",
+          "bytes": 16121,
+          "sha256": "9a83404a9b3c413113df39d9bdf08e003ff4d6a75386f4010887da3298766687"
+        },
+        {
+          "rel": "shared/google-cloud-anthropic-managed.md",
+          "bytes": 9802,
+          "sha256": "081b2f704361c11ba79aab86b950bf5946733a5b55604e0c399a082caff80f04"
+        },
+        {
+          "rel": "shared/harness-audit.md",
+          "bytes": 81644,
+          "sha256": "36691782f91073afbc2d76a6b8fa651588a1b23b934fbffdc11278630b14b692"
+        },
+        {
+          "rel": "shared/latency-optimization/latency_probe.py",
+          "bytes": 61961,
+          "sha256": "4820cd8b889f5013b1a3678302fcd1a90977eb0a97fa4a61f2885b97b47c2766"
+        },
+        {
+          "rel": "shared/latency-optimization/levers.md",
+          "bytes": 25723,
+          "sha256": "c24bc31c683022bb9290bcfbe4d99ab775d9af5ad2f61615b162ac9659e078c6"
+        },
+        {
+          "rel": "shared/latency-optimization/measuring.md",
+          "bytes": 20732,
+          "sha256": "1e15d5be910f8a0f900777e5ef1c019c580ce95f8997b054b18e405b05027345"
+        },
+        {
+          "rel": "shared/latency-optimization/search.md",
+          "bytes": 16898,
+          "sha256": "3fb01e8cc93dc71bc70226506b7ad21734ea528190e7290d8a0e041239ffe903"
+        },
+        {
+          "rel": "shared/latency-optimization.md",
+          "bytes": 35738,
+          "sha256": "cbe207ec30c28b9e0e9ffae052b42a7b261f5c7e6115abb70ca9c12bf6e6b5f6"
+        },
+        {
+          "rel": "shared/live-sources.md",
+          "bytes": 26271,
+          "sha256": "b3c207dcb77e4087f55d494f9c3e118f4fa083c4a9d84713b5bf5ceb5e5be077"
+        },
+        {
+          "rel": "shared/managed-agents-api-reference.md",
+          "bytes": 35503,
+          "sha256": "99d65b96547945c29fe39ad72deb0588f828f204c5e5ba8c83c3d67de5046fc3"
+        },
+        {
+          "rel": "shared/managed-agents-async-tools.md",
+          "bytes": 15967,
+          "sha256": "d342f54eff999eb638aa50d5b48f53e24972deee08ae35b08bc8d0337fbb02b6"
+        },
+        {
+          "rel": "shared/managed-agents-client-patterns.md",
+          "bytes": 13317,
+          "sha256": "990aa33c327f86f65cfdda7ff1101c6df5e91c8581e929374f57096a83242238"
+        },
+        {
+          "rel": "shared/managed-agents-core.md",
+          "bytes": 34620,
+          "sha256": "ae6ed0d80b07bcf5a803c4546b72ba613a9e134a5a30eea41d0c30375fb79d13"
+        },
+        {
+          "rel": "shared/managed-agents-environments.md",
+          "bytes": 14689,
+          "sha256": "eda563e795a07cd156de341f2a9585a000fae2bbf2e63394f367a8103c114b66"
+        },
+        {
+          "rel": "shared/managed-agents-events.md",
+          "bytes": 26824,
+          "sha256": "e06faf980a0eb7098f3cd078418ddb58cafa71ba1ab21be21dc2082cc393a4cf"
+        },
+        {
+          "rel": "shared/managed-agents-memory.md",
+          "bytes": 11610,
+          "sha256": "02b4f44cbef5130924bf361b2572164f82aba1490ff8b77aa957fe367b69589c"
+        },
+        {
+          "rel": "shared/managed-agents-multiagent.md",
+          "bytes": 76137,
+          "sha256": "62497f966bb5bb6fa4c1fbd6d91a1cdd4cdcfa695032585f91f2200a4366fb1f"
+        },
+        {
+          "rel": "shared/managed-agents-onboarding-from-quickstart.md",
+          "bytes": 19586,
+          "sha256": "f955af17697cdb39fc833281e65166e23131895933c7e977bf28f3b3df7e89a2"
+        },
+        {
+          "rel": "shared/managed-agents-onboarding-from-url.md",
+          "bytes": 38434,
+          "sha256": "79f516f0a8eadf39a279b97deabebab03ffebe3fcbeb53df75e8d662dddf7bc2"
+        },
+        {
+          "rel": "shared/managed-agents-onboarding.md",
+          "bytes": 17723,
+          "sha256": "482759e85349f1cdacaf7adc8123e79901e3d74b0dfbb444f6e3924139c2b062"
+        },
+        {
+          "rel": "shared/managed-agents-outcomes.md",
+          "bytes": 9184,
+          "sha256": "f58ae81fcb5daceda29c4e3959e8b1b6a325b946a7e8841a2bcd8a6426837412"
+        },
+        {
+          "rel": "shared/managed-agents-overview.md",
+          "bytes": 15244,
+          "sha256": "80acb4145fe4093b03e96bb4d652f321eb2e6e422910e657edf1a79593c4ed47"
+        },
+        {
+          "rel": "shared/managed-agents-quickstarts/bug-hunter.md",
+          "bytes": 8132,
+          "sha256": "1c78253d390999a47d6f231f46d5311a20a7eaf6399a3c7ffcf4a425e87e059e"
+        },
+        {
+          "rel": "shared/managed-agents-quickstarts/contract-tracker.md",
+          "bytes": 1917,
+          "sha256": "395960363b8faec17579326db525019ed3d4adfa5238af9a7bf05c2abafa88f8"
+        },
+        {
+          "rel": "shared/managed-agents-quickstarts/data-analyst.md",
+          "bytes": 1561,
+          "sha256": "958885370e517de61fdc26285d389b64c982be5f7ca4b5dfd90fe221e63f8d51"
+        },
+        {
+          "rel": "shared/managed-agents-quickstarts/deep-researcher.md",
+          "bytes": 2430,
+          "sha256": "963f14a86298ea5012947e527fe0b16b555353fb39c083aade1d6a3957c2d74b"
+        },
+        {
+          "rel": "shared/managed-agents-quickstarts/field-monitor.md",
+          "bytes": 2105,
+          "sha256": "7333ddca13f76a9cf097263fd5d6d29b6d3e53afaabbee38f2c9e51c9ddc25bb"
+        },
+        {
+          "rel": "shared/managed-agents-quickstarts/incident-commander.md",
+          "bytes": 1831,
+          "sha256": "f6359fb39e7786e4814e0e5b78b9dbf2b8be90750e0ad0db789b6f7330ee74f6"
+        },
+        {
+          "rel": "shared/managed-agents-quickstarts/sprint-retro-facilitator.md",
+          "bytes": 2199,
+          "sha256": "b012d08a862cbeb396ef24d35d3081a65b7d7db24e26668e12b53ff6d9938f81"
+        },
+        {
+          "rel": "shared/managed-agents-quickstarts/stock-watchlist-scanner.md",
+          "bytes": 5447,
+          "sha256": "2679d333f7306bfc778b906c18f030ec13bc5da1182a4c6ca876feb5348d2230"
+        },
+        {
+          "rel": "shared/managed-agents-quickstarts/structured-extractor.md",
+          "bytes": 1649,
+          "sha256": "be8db563ebc21ec8e2d9d89c2f63b46257851fbaf0f7d74853a2fdf16c927d12"
+        },
+        {
+          "rel": "shared/managed-agents-quickstarts/support-agent.md",
+          "bytes": 1589,
+          "sha256": "cbb3484ef46438847448b0d2542473de7f25cd550c8a1e826bfc7195ec8092dd"
+        },
+        {
+          "rel": "shared/managed-agents-quickstarts/support-to-eng-escalator.md",
+          "bytes": 1842,
+          "sha256": "c707a040c9b766e267146876a9a192c734399a9ac34df6c161cf90ec8325f62d"
+        },
+        {
+          "rel": "shared/managed-agents-quickstarts/video-explainer-maker.md",
+          "bytes": 4736,
+          "sha256": "fcddf627569a9161b8049e3d97aa5b491f831e412de83b9c618f359a5c052fd1"
+        },
+        {
+          "rel": "shared/managed-agents-scheduled-deployments.md",
+          "bytes": 10756,
+          "sha256": "de44199a9e84e461cc9624194d8fac031b2e6f0f723edc552dc32230d006e8d0"
+        },
+        {
+          "rel": "shared/managed-agents-self-hosted-sandboxes.md",
+          "bytes": 29792,
+          "sha256": "bf68584209249a4455a7392400af4d72bb47eb144a6ee90870e03adc0cde8fc8"
+        },
+        {
+          "rel": "shared/managed-agents-tools.md",
+          "bytes": 44165,
+          "sha256": "a72297b589126611f037825e749894855ed5c0bbc96cea9754d3e9e1307d28ad"
+        },
+        {
+          "rel": "shared/managed-agents-webhooks.md",
+          "bytes": 11668,
+          "sha256": "88b78e8e7bf695f1e11695b788633e4a829fb6a806bb30b9e8ac4d7a87d82ea2"
+        },
+        {
+          "rel": "shared/message-threads.md",
+          "bytes": 21418,
+          "sha256": "ef81a19a1da3a16a1c8dc9e1f399a634f87f920f6caab96b28666a5ed4daa53e"
+        },
+        {
+          "rel": "shared/model-migration.md",
+          "bytes": 434615,
+          "sha256": "2e1bcead8619fac06143fd595e73f9f1c0a59585d8b80c8d8d42250499cb0649"
+        },
+        {
+          "rel": "shared/models.md",
+          "bytes": 21943,
+          "sha256": "7c68237e06d67409db86b98f3a130d7f10377cc1679c012ef50a3537cd58512d"
+        },
+        {
+          "rel": "shared/opentelemetry.md",
+          "bytes": 62470,
+          "sha256": "c8415664370cab93c99a4b0a1c2c48fa50cc74d489d2be4dae90325a60b3da0d"
+        },
+        {
+          "rel": "shared/platform-availability.md",
+          "bytes": 14457,
+          "sha256": "f4e2c74af2f76787676d646e482f7c55cba2691a771c2971b9a08fcf613d94aa"
+        },
+        {
+          "rel": "shared/preserved-thinking-migration/causes.md",
+          "bytes": 58800,
+          "sha256": "a906cc9d51e5240e9f28ad170037407d95263001ca6f624b7c67377b5ff5184e"
+        },
+        {
+          "rel": "shared/preserved-thinking-migration/drop_block_probe.py",
+          "bytes": 74276,
+          "sha256": "f037d29cd567ea7cf29df7182a5d1207fb2919fd576247e25b637c0d9c51bbba"
+        },
+        {
+          "rel": "shared/preserved-thinking-migration/prefix_diff.py",
+          "bytes": 109969,
+          "sha256": "fd73b58d09a6186b348eaab1612ef99fbe46794123dbe1c772da52b5be0fe628"
+        },
+        {
+          "rel": "shared/preserved-thinking-migration.md",
+          "bytes": 64872,
+          "sha256": "c691a99285ee77fb5db2b722992dca8fb35e6a464267cd781a26b86c06cd9324"
+        },
+        {
+          "rel": "shared/prompt-audit.md",
+          "bytes": 105273,
+          "sha256": "4a3f1e4fdbfad9476de3af74fac3f6951cfb677f8abd8a8f6b26ea01cfb1a663"
+        },
+        {
+          "rel": "shared/prompt-caching.md",
+          "bytes": 34902,
+          "sha256": "1ca0abd727d76dd14db0b838dedd0356818fc0e1d3dd61db2ec1c672e07431d2"
+        },
+        {
+          "rel": "shared/terraform.md",
+          "bytes": 9852,
+          "sha256": "ee6816d79022330bbe84680f7cca6665cfce5601b887552904fe28a8f311b1f7"
+        },
+        {
+          "rel": "shared/token-counting.md",
+          "bytes": 1603,
+          "sha256": "fcc95faf44215966339d5bc210b8a3e5c12c45634fe85fcbbca493e5947cb455"
+        },
+        {
+          "rel": "shared/tool-use-concepts.md",
+          "bytes": 60183,
+          "sha256": "08323330619b5a5cd1f5a1373480e6f33e9f2abcafda0ee4082d9cf19f0bf531"
+        },
+        {
+          "rel": "shared/user-profiles/profile_check.py",
+          "bytes": 129099,
+          "sha256": "9d35200f976ca015dbb1bd4ced3f34414a7f595ee7ccb69d669a6441642adbb6"
+        },
+        {
+          "rel": "shared/user-profiles.md",
+          "bytes": 34056,
+          "sha256": "b03a9391ee7e02868462892acf25a6ca616643d86cc26ab4bedd659aea6325df"
+        },
+        {
+          "rel": "shared/vision-coordinates.md",
+          "bytes": 3541,
+          "sha256": "0cec3e2a56576d1cef9d2986347ff30244893c205efb5729c74513e319b6e8b2"
+        },
+        {
+          "rel": "SKILL.md",
+          "bytes": 114905,
+          "sha256": "9130363b940f9e092127f796b8c5220eedac8b2ec0da4fa416162cbadb14ca20"
+        },
+        {
+          "rel": "typescript/claude-api/batches.md",
+          "bytes": 2954,
+          "sha256": "03e3ea41b33576425ade28e707b8e351a43af19aea135217b9a693fb01c40581"
+        },
+        {
+          "rel": "typescript/claude-api/files-api.md",
+          "bytes": 3183,
+          "sha256": "52da7960e82a37d25d8bd32356d8642d776b00cea245d0eb23483ab5ab9448fb"
+        },
+        {
+          "rel": "typescript/claude-api/opentelemetry.md",
+          "bytes": 3060,
+          "sha256": "e095a8eed253b1a0e2eaa5cd1d46c4856a059b39b067ae5a5740d6de695742df"
+        },
+        {
+          "rel": "typescript/claude-api/README.md",
+          "bytes": 15914,
+          "sha256": "32a296ec627e05bcd365a1de8fdb07a6137a3debe0aff9a23c793e4f758a39be"
+        },
+        {
+          "rel": "typescript/claude-api/streaming.md",
+          "bytes": 10602,
+          "sha256": "681bd73b18b05f37d99271c0011b1384c31a1a22cd5ff187f8df812d41b1f548"
+        },
+        {
+          "rel": "typescript/claude-api/tool-use.md",
+          "bytes": 27450,
+          "sha256": "591683e86bb83c53f6721e4ffc05c115fb4212864c47b8702adafc21b63e3cc4"
+        },
+        {
+          "rel": "typescript/managed-agents/README.md",
+          "bytes": 23985,
+          "sha256": "e763abda3b5a6d2b9c8ce93e820e06c1d0e12e9af94058641bdbc3603768b18a"
+        }
+      ]
+    },
+    {
+      "id": "anthropic:discernment-nudge",
+      "slug": "discernment-nudge",
+      "installName": "discernment-nudge",
+      "name": "Discernment nudge",
+      "title": "Discernment nudge",
+      "titleZh": "答案思辨回看",
+      "description": "Optional post-answer review. After a substantive answer, offer two or three short, specific follow-up questions that help the user check key facts, probe assumptions and spot missing context. Use at most once per conversation; skip trivial lookups, pure education, provided-content formatting, code the user says they will run, casual chat, or when review or citations were already requested.",
+      "descriptionZh": "在重要回答后最多一次地提供 2–3 个有针对性的追问，帮助用户核对事实、假设和遗漏的背景。",
+      "category": "guidance",
+      "categorySlug": "guidance",
+      "categoryName": "Learning & Reasoning",
+      "categoryNameZh": "学习与思辨",
+      "tags": [
+        "review",
+        "reasoning",
+        "questions"
+      ],
+      "installable": true,
+      "installMode": "direct",
+      "blockedReason": "",
+      "blockedDetail": "",
+      "license": "Apache-2.0",
+      "licenseSource": "LICENSE.txt",
+      "licenseAttribution": "Anthropic · LICENSE.txt (Apache-2.0)",
+      "risk": "low",
+      "compatibility": "ready",
+      "compatibilityNote": "纯指令型技能；已适配，无需额外依赖。",
+      "requirements": [],
+      "updatedAt": "2026-12-22T19:49:57Z",
+      "sourceSkillPath": "skills/discernment-nudge/SKILL.md",
+      "snapshotDir": "discernment-nudge",
+      "fileCount": 2,
+      "totalBytes": 22093,
+      "files": [
+        {
+          "rel": "LICENSE.txt",
+          "bytes": 11345,
+          "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+        },
+        {
+          "rel": "SKILL.md",
+          "bytes": 10748,
+          "sha256": "87f4116be69ae3666f1245b10f59493ee00c9947f36dd7e6e2617e44baf716f4"
+        }
+      ]
+    },
+    {
+      "id": "anthropic:doc-coauthoring",
+      "slug": "doc-coauthoring",
+      "installName": "doc-coauthoring",
+      "name": "Document co-authoring",
+      "title": "Document co-authoring",
+      "titleZh": "文档协同写作",
+      "description": "Guide users through a structured workflow for co-authoring documentation. Use when the user wants to write documentation, proposals, technical specs, decision docs or similar structured content. The workflow helps transfer context efficiently, refine content through iteration, and verify the document works for readers. Trigger on requests to write docs, proposals, drafts or specs.",
+      "descriptionZh": "用分阶段协作流程把想法打磨成文档：先对齐背景，再逐节协作、审阅和验证。",
+      "category": "writing",
+      "categorySlug": "writing",
+      "categoryName": "Writing & Communication",
+      "categoryNameZh": "写作与沟通",
+      "tags": [
+        "writing",
+        "documentation",
+        "collaboration"
+      ],
+      "installable": false,
+      "installMode": "unavailable",
+      "blockedReason": "license-unclear",
+      "blockedDetail": "上游没有为该技能提供独立的许可证文件；这里只提供原文链接，不附带文件、不开放安装或打包。",
+      "license": "Unspecified",
+      "licenseSource": "none",
+      "licenseAttribution": "Anthropic · upstream has no LICENSE file",
+      "risk": "low",
+      "compatibility": "license-restricted",
+      "compatibilityNote": "上游未提供独立许可证文件，因此不开放安装或打包。",
+      "requirements": [],
+      "updatedAt": "2026-12-22T19:49:57Z",
+      "sourceSkillPath": "skills/doc-coauthoring/SKILL.md",
+      "snapshotDir": "doc-coauthoring",
+      "fileCount": 0,
+      "totalBytes": 0,
+      "files": []
+    },
+    {
+      "id": "anthropic:docx",
+      "slug": "docx",
+      "installName": "docx",
+      "name": "Word documents (.docx)",
+      "title": "Word documents (.docx)",
+      "titleZh": "Word 文档（DOCX）",
+      "description": "Use for creating, reading or editing Word documents (.docx/.dotx), including formatting, tracked changes, comments, headings, tables, TOC, letters and templates. Trigger when a .docx is an input or output, or when the user asks for a Word document. Not for PDFs, spreadsheets, Google Docs or unrelated coding.",
+      "descriptionZh": "创建、读取和编辑 Word（.docx/.dotx）文档：排版、目录、批注、修订、模板与报告。",
+      "category": "documents",
+      "categorySlug": "documents",
+      "categoryName": "Documents & Office",
+      "categoryNameZh": "文档与办公",
+      "tags": [
+        "word",
+        "docx",
+        "office"
+      ],
+      "installable": true,
+      "installMode": "direct",
+      "blockedReason": "",
+      "blockedDetail": "",
+      "license": "Apache-2.0",
+      "licenseSource": "LICENSE.txt",
+      "licenseAttribution": "Anthropic · LICENSE.txt (Apache-2.0)",
+      "risk": "medium",
+      "compatibility": "needs-dependencies",
+      "compatibilityNote": "需要 Python 文档库与可选 LibreOffice；Node 路径需要 npm 包 docx。先用现有运行时，缺失时再安装。",
+      "requirements": [
+        "Python: python-docx、lxml、defusedxml",
+        "可选: LibreOffice / pandoc / pdftoppm",
+        "Node 路径: docx npm 包"
+      ],
+      "updatedAt": "2026-12-22T19:49:57Z",
+      "sourceSkillPath": "skills/docx/SKILL.md",
+      "snapshotDir": "docx",
+      "fileCount": 61,
+      "totalBytes": 1166404,
+      "files": [
+        {
+          "rel": "LICENSE.txt",
+          "bytes": 11357,
+          "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+        },
+        {
+          "rel": "scripts/__init__.py",
+          "bytes": 1,
+          "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+        },
+        {
+          "rel": "scripts/accept_changes.py",
+          "bytes": 4051,
+          "sha256": "0c991d2bc7304a1248e9f3bf9b1498f0b6e76641fc457e7cbd73c99b4eef3a74"
+        },
+        {
+          "rel": "scripts/comment.py",
+          "bytes": 14054,
+          "sha256": "37d116e5f56bb142b208c6c6a4bbcf960495abf470ddb7c6675ccfac864ba3d7"
+        },
+        {
+          "rel": "scripts/merge_runs.py",
+          "bytes": 9398,
+          "sha256": "3ab367fd7fba4647943d0aa5e65203b15458551410f5ffc821d902616a4b9f40"
+        },
+        {
+          "rel": "scripts/office/helpers/__init__.py",
+          "bytes": 4042,
+          "sha256": "5c456ffc522900399b5f9402f92d66aaf2d9f87655d236c69f60bf07f4fd7c9b"
+        },
+        {
+          "rel": "scripts/office/helpers/pptx_chart.py",
+          "bytes": 9938,
+          "sha256": "aed734e9a6c743ae712fc228c868bf0f6abcfb6a53549eefb19081b15d240fda"
+        },
+        {
+          "rel": "scripts/office/helpers/pptx_slide.py",
+          "bytes": 3352,
+          "sha256": "06fe06953bf038826b85ecc142f4dc9299a37fa0c4e4dd9b00b10486df33524d"
+        },
+        {
+          "rel": "scripts/office/helpers/pptx_theme.py",
+          "bytes": 3510,
+          "sha256": "ebb54c56e9c13807f5f98f0cae22d47cdd0162da8525eaa664e3f2c8c8d6bb03"
+        },
+        {
+          "rel": "scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+          "bytes": 1963,
+          "sha256": "9e0b7209fc69ab11987900404540969976000c5ebe4d4f58c43dc3842886bf3a"
+        },
+        {
+          "rel": "scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+          "bytes": 2515,
+          "sha256": "451958454e8588dfc7cd945981ada142ca06ff3307937f5700df059c2b307fa8"
+        },
+        {
+          "rel": "scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+          "bytes": 2856,
+          "sha256": "6de111e11403f7cd49027400755bae0ea1cabef2815f09bd40a24f0017613b24"
+        },
+        {
+          "rel": "scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+          "bytes": 1344,
+          "sha256": "f565adfef5a502044abc3a9153e157edc25af78304d335994afb958874b15e26"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+          "bytes": 74984,
+          "sha256": "41b93bd8857cc68b1e43be2806a872d736a9bdd6566900062d8fdb57d7bbb354"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+          "bytes": 6956,
+          "sha256": "3fd0586f2637b98bb9886f0e0b67d89e1cc987c2d158cc7deb5f5b9890ced412"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+          "bytes": 51302,
+          "sha256": "29b254ee0d10414a8504b5a08149c7baec35a60d5ff607d6b3f492aa36815f40"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+          "bytes": 624,
+          "sha256": "5cb76dabd8b97d1e9308a1700b90c20139be4d50792d21a7f09789f5cccd6026"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+          "bytes": 152039,
+          "sha256": "5375417f0f5394b8dd1a7035b9679151f19a6b65df309dec10cfb4a420cb00e9"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+          "bytes": 1231,
+          "sha256": "5d389d42befbebd91945d620242347caecd3367f9a3a7cf8d97949507ae1f53c"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+          "bytes": 8862,
+          "sha256": "b4532b6d258832953fbb3ee4c711f4fe25d3faf46a10644b2505f17010d01e88"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+          "bytes": 14795,
+          "sha256": "bdad416b096b61d37b71603b2c949484f9070c830bdaeba93bf35e15c8900614"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+          "bytes": 83612,
+          "sha256": "d173c3e5d61e42e2e3a97226c632fd2ab7cc481fc4e492365b87024ab546daff"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+          "bytes": 1269,
+          "sha256": "3c6709101c6aaa82888df5d8795c33f9e857196790eb320d9194e64be2b6bdd8"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+          "bytes": 7328,
+          "sha256": "0b364451dc36a48dd6dae0f3b6ada05fd9b71e5208211f8ee5537d7e51a587e2"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+          "bytes": 6382,
+          "sha256": "e2abacbb9a55ce1365f8961bc1b1395bbc811e512b111000d8c333f98458dece"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+          "bytes": 1248,
+          "sha256": "0ef4bb354ff44b923564c4ddbdda5987919d220225129ec94614a618ceafc281"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+          "bytes": 880,
+          "sha256": "0d103b99a4a8652f8871552a69d42d2a3760ac6a5e3ef02d979c4273257ff6a4"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+          "bytes": 2608,
+          "sha256": "9c085407751b9061c1f996f6c39ce58451be22a8d334f09175f0e89e42736285"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+          "bytes": 3507,
+          "sha256": "bc92e36ccd233722d4c5869bec71ddc7b12e2df56059942cce5a39065cc9c368"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+          "bytes": 7507,
+          "sha256": "7b5b7413e2c895b1e148e82e292a117d53c7ec65b0696c992edca57b61b4a74b"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+          "bytes": 23313,
+          "sha256": "3213ef1631606250f5010b42cad7ef716f7c59426367798e33c374c0ec391d3a"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+          "bytes": 1367,
+          "sha256": "12264f3c03d738311cd9237d212f1c07479e70f0cbe1ae725d29b36539aef637"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+          "bytes": 242277,
+          "sha256": "beffeed56945c22a77440122c8bdc426f3fcbe7f3b12ea0976c770d1f8d54578"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+          "bytes": 26148,
+          "sha256": "f5ee623b08b6a66935e5aced2f5d8ad0fc71bf9e8e833cd490150c0fa94b8763"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+          "bytes": 25279,
+          "sha256": "585bedc1313b40888dcc544cb74cd939a105ee674f3b1d3aa1cc6d34f70ff155"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+          "bytes": 535,
+          "sha256": "133c9f64a5c5d573b78d0a474122b22506d8eadb5e063f67cdbbb8fa2f161d0e"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+          "bytes": 5712,
+          "sha256": "6bdeb169c3717eb01108853bd9fc5a3750fb1fa5b82abbdd854d49855a40f519"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+          "bytes": 4010,
+          "sha256": "475dcae1e7d1ea46232db6f8481040c15e53a52a3c256831d3df204212b0e831"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+          "bytes": 171367,
+          "sha256": "c2dd9f61f892deae6acd8d20771ea79b12018af25f3bf8d06639c8542d218cfd"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+          "bytes": 4646,
+          "sha256": "a539aa2fb154fa50e0f5cc97e6ad7cbc66f8ec3e3746f61ec6a8b0d5d15ecdf2"
+        },
+        {
+          "rel": "scripts/office/schemas/mce/mc.xsd",
+          "bytes": 3127,
+          "sha256": "3a37e461ecf5a8670fdec34029703401f8728ab9c96ec1739a6ae58d55212413"
+        },
+        {
+          "rel": "scripts/office/schemas/microsoft/wml-2010.xsd",
+          "bytes": 26549,
+          "sha256": "568b26ee156cb9549aa439ca2158965f77b7c1602b7e0316f40ac6cf586e35f2"
+        },
+        {
+          "rel": "scripts/office/schemas/microsoft/wml-2012.xsd",
+          "bytes": 3745,
+          "sha256": "0fa75578a000439a7988ba0c59fdc69f774bbd416cbacc14d07125b3f686cb74"
+        },
+        {
+          "rel": "scripts/office/schemas/microsoft/wml-2018.xsd",
+          "bytes": 901,
+          "sha256": "be0ff793a22dd31384650c3a4da14c2fa8062751c2e97b0e5ee852bda13c60ad"
+        },
+        {
+          "rel": "scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+          "bytes": 1778,
+          "sha256": "fddc2b880cabb9005aebbc7e783e53c19fec1c03df7d0e2f2076a33a0fdfd081"
+        },
+        {
+          "rel": "scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+          "bytes": 1002,
+          "sha256": "127ca209fa73d7cb708449cb355c871867948a96e4a74f7bf5811ef62d17991d"
+        },
+        {
+          "rel": "scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+          "bytes": 600,
+          "sha256": "842e7163409c8d74f4d7088a8bc99500d80bc75332681a0980055b08f374a604"
+        },
+        {
+          "rel": "scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+          "bytes": 745,
+          "sha256": "16f6f8072249f431370723c2cd8974672e0d9c897e00e97dd918079df934871b"
+        },
+        {
+          "rel": "scripts/office/soffice.py",
+          "bytes": 9100,
+          "sha256": "bcfa227707681ffbecc0f0af5c4e7155407b3baaf5cec5cdd41387c97cdd40c7"
+        },
+        {
+          "rel": "scripts/office/validate.py",
+          "bytes": 7808,
+          "sha256": "8c10ec61d8e880877515019e1fe8fab9a1f590c9e50ed0631418e960aca1e313"
+        },
+        {
+          "rel": "scripts/office/validators/__init__.py",
+          "bytes": 336,
+          "sha256": "83e0f035c5abea238d3f2c3968afbd511ed022b527b7c9cb60a9434cc34ff987"
+        },
+        {
+          "rel": "scripts/office/validators/base.py",
+          "bytes": 34369,
+          "sha256": "6129ec6a4fc0a4aa78af1434f9baa73994cc24d3261afda4e680e00f215cbf3b"
+        },
+        {
+          "rel": "scripts/office/validators/docx.py",
+          "bytes": 19745,
+          "sha256": "7b0f1a23c9cd9ff07187d9d7d359f62317f94a5e389d63fd19766e1688a195a2"
+        },
+        {
+          "rel": "scripts/office/validators/pptx.py",
+          "bytes": 21058,
+          "sha256": "3a100ec5f00ae183bca67f4aaa8e3e902caee60254e141b8120f32c53d85cee7"
+        },
+        {
+          "rel": "scripts/office/validators/redlining.py",
+          "bytes": 18983,
+          "sha256": "f9c4455adc32b3890d5203d6c25d868d98d7e970bbad76b686f502950737599a"
+        },
+        {
+          "rel": "scripts/templates/comments.xml",
+          "bytes": 2603,
+          "sha256": "a08ba83ee8790ac9e3dc61921f4988f19edd7e06ac09d6f1897a877c1581818d"
+        },
+        {
+          "rel": "scripts/templates/commentsExtended.xml",
+          "bytes": 2611,
+          "sha256": "544eeecfeceed4b468fff163cd9c366d33641c8b8ab691ce002576197846afe8"
+        },
+        {
+          "rel": "scripts/templates/commentsExtensible.xml",
+          "bytes": 2707,
+          "sha256": "bad10b3283e6ad6e7ef6d1ca5169683721ed690ee331282c65df04017e080631"
+        },
+        {
+          "rel": "scripts/templates/commentsIds.xml",
+          "bytes": 2619,
+          "sha256": "db20f9616e004ec42ef736e80c2384e45db0f8d1194d31dc8b37c7d6ecdd6420"
+        },
+        {
+          "rel": "scripts/templates/people.xml",
+          "bytes": 115,
+          "sha256": "056f63aa1197fd8c9dda980c9f1b9ff016fd5fa4a462df8aec5f384f39d23e37"
+        },
+        {
+          "rel": "SKILL.md",
+          "bytes": 7734,
+          "sha256": "b6c7ffb0bc5b5c9d6131ada1c54729816a401bd3241d42900484801a07a5d390"
+        }
+      ]
+    },
+    {
+      "id": "anthropic:frontend-design",
+      "slug": "frontend-design",
+      "installName": "frontend-design",
+      "name": "Frontend design",
+      "title": "Frontend design",
+      "titleZh": "前端界面设计",
+      "description": "Create distinctive, production-grade frontend interfaces with high design quality. Use when the user asks to build web components, pages, or applications. Generates creative, polished code that avoids generic AI aesthetics.",
+      "descriptionZh": "面向网页、组件和界面的前端设计指导，帮助产出有辨识度、可交付的界面实现。",
+      "category": "design",
+      "categorySlug": "design",
+      "categoryName": "Design & Frontend",
+      "categoryNameZh": "设计与前端",
+      "tags": [
+        "frontend",
+        "design",
+        "ui"
+      ],
+      "installable": true,
+      "installMode": "direct",
+      "blockedReason": "",
+      "blockedDetail": "",
+      "license": "Apache-2.0",
+      "licenseSource": "LICENSE.txt",
+      "licenseAttribution": "Anthropic · LICENSE.txt (Apache-2.0)",
+      "risk": "low",
+      "compatibility": "ready",
+      "compatibilityNote": "纯设计指导；已适配，无需额外依赖。",
+      "requirements": [],
+      "updatedAt": "2026-12-22T19:49:57Z",
+      "sourceSkillPath": "skills/frontend-design/SKILL.md",
+      "snapshotDir": "frontend-design",
+      "fileCount": 2,
+      "totalBytes": 20368,
+      "files": [
+        {
+          "rel": "LICENSE.txt",
+          "bytes": 10174,
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+        },
+        {
+          "rel": "SKILL.md",
+          "bytes": 10194,
+          "sha256": "23c307d4fe3dce412a3edf3e70c0e4cc8397620ba79c3921494d30254e488c22"
+        }
+      ]
+    },
+    {
+      "id": "anthropic:internal-comms",
+      "slug": "internal-comms",
+      "installName": "internal-comms",
+      "name": "Internal communications",
+      "title": "Internal communications",
+      "titleZh": "内部沟通写作",
+      "description": "Use whenever asked to write internal communications — status reports, leadership updates, 3P updates, company newsletters, FAQs, incident reports, project updates, or anything else written for an internal audience. Apply Anthropic's internal-comms formats and examples.",
+      "descriptionZh": "撰写内部沟通内容：状态汇报、管理层更新、3P 更新、公司通讯、FAQ、事件复盘与项目进展。",
+      "category": "writing",
+      "categorySlug": "writing",
+      "categoryName": "Writing & Communication",
+      "categoryNameZh": "写作与沟通",
+      "tags": [
+        "writing",
+        "communications",
+        "internal"
+      ],
+      "installable": true,
+      "installMode": "direct",
+      "blockedReason": "",
+      "blockedDetail": "",
+      "license": "Apache-2.0",
+      "licenseSource": "LICENSE.txt",
+      "licenseAttribution": "Anthropic · LICENSE.txt (Apache-2.0)",
+      "risk": "low",
+      "compatibility": "ready",
+      "compatibilityNote": "纯写作指导与示例；已适配，无需额外依赖。",
+      "requirements": [],
+      "updatedAt": "2026-12-22T19:49:57Z",
+      "sourceSkillPath": "skills/internal-comms/SKILL.md",
+      "snapshotDir": "internal-comms",
+      "fileCount": 6,
+      "totalBytes": 23120,
+      "files": [
+        {
+          "rel": "examples/3p-updates.md",
+          "bytes": 3274,
+          "sha256": "087e4363c0f3513728a7e695eeb9ead5c3ecd12a4681b59340691180e65b68fc"
+        },
+        {
+          "rel": "examples/company-newsletter.md",
+          "bytes": 3295,
+          "sha256": "30f81cfbdb03858a006169c72169024089c7c5d3d32611d337782da4f38c86b5"
+        },
+        {
+          "rel": "examples/faq-answers.md",
+          "bytes": 2366,
+          "sha256": "5ecd3356cd6666937f2ebefa753253edfdbdca15e368d07baf398bfcced72484"
+        },
+        {
+          "rel": "examples/general-comms.md",
+          "bytes": 602,
+          "sha256": "4d3a4bb198a77626bcf018e96b2b45a2dbabed172d4ade0fcd70d23ae8a47a47"
+        },
+        {
+          "rel": "LICENSE.txt",
+          "bytes": 11345,
+          "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+        },
+        {
+          "rel": "SKILL.md",
+          "bytes": 2238,
+          "sha256": "23af9ea31b4373e8b6916693cc5fa4d268a4dd72f654f05c8928fbdb4fe27851"
+        }
+      ]
+    },
+    {
+      "id": "anthropic:mcp-builder",
+      "slug": "mcp-builder",
+      "installName": "mcp-builder",
+      "name": "MCP server builder",
+      "title": "MCP server builder",
+      "titleZh": "MCP 服务器构建",
+      "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
+      "descriptionZh": "从零设计和构建高质量的 MCP 服务器，覆盖 Python FastMCP 与 TypeScript SDK、工具设计和评测。",
+      "category": "engineering",
+      "categorySlug": "engineering",
+      "categoryName": "Engineering & Automation",
+      "categoryNameZh": "开发与自动化",
+      "tags": [
+        "mcp",
+        "api",
+        "server"
+      ],
+      "installable": true,
+      "installMode": "direct",
+      "blockedReason": "",
+      "blockedDetail": "",
+      "license": "Apache-2.0",
+      "licenseSource": "LICENSE.txt",
+      "licenseAttribution": "Anthropic · LICENSE.txt (Apache-2.0)",
+      "risk": "medium",
+      "compatibility": "needs-dependencies",
+      "compatibilityNote": "构建与测试 MCP 服务器需要相应的 Python 或 Node.js 工具链以及 MCP SDK；文档读取已改为 DSH 的 web_fetch / web_search。",
+      "requirements": [
+        "Python 3.10+（fastmcp / mcp）或 Node.js 18+（@modelcontextprotocol/sdk）",
+        "网络用于读取 SDK 文档与测试"
+      ],
+      "updatedAt": "2026-12-22T19:49:57Z",
+      "sourceSkillPath": "skills/mcp-builder/SKILL.md",
+      "snapshotDir": "mcp-builder",
+      "fileCount": 11,
+      "totalBytes": 159961,
+      "files": [
+        {
+          "rel": "LICENSE.txt",
+          "bytes": 11345,
+          "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+        },
+        {
+          "rel": "reference/evaluation.md",
+          "bytes": 21663,
+          "sha256": "8c99479f8a2d22a636c38e274537aac3610879e26f34e0709825077c4576f427"
+        },
+        {
+          "rel": "reference/mcp_best_practices.md",
+          "bytes": 7330,
+          "sha256": "80fb4369a349447cf18ecdd7494fe7938b6065377e9f08c077cec411093a3007"
+        },
+        {
+          "rel": "reference/node_mcp_server_v2.md",
+          "bytes": 35171,
+          "sha256": "49b2fe48f33910b743ae3a56353fffa5d5f252f531053f24f2da4e5914c0d3aa"
+        },
+        {
+          "rel": "reference/node_mcp_server.md",
+          "bytes": 28745,
+          "sha256": "ee3c95d812e450f6168b734390d0c9ef6f8ebeef041d73a122c972dfbd4d476a"
+        },
+        {
+          "rel": "reference/python_mcp_server.md",
+          "bytes": 25099,
+          "sha256": "2da52f77e675191014ca2e146a4b95aa04d0ca7dd7e2b100322df15ade685e80"
+        },
+        {
+          "rel": "scripts/connections.py",
+          "bytes": 4875,
+          "sha256": "9403668a2041568772082a8b334122c1f88daf0541fb393af4522d0094a47a6e"
+        },
+        {
+          "rel": "scripts/evaluation.py",
+          "bytes": 12579,
+          "sha256": "49ed1d17cdce5da101b210197740713f49b935c29d4f339542a14b132658e6f7"
+        },
+        {
+          "rel": "scripts/example_evaluation.xml",
+          "bytes": 1194,
+          "sha256": "9272b348ddcc4b06ba562367ccd0770e018158c0068ac5116d5e34aaeff8777a"
+        },
+        {
+          "rel": "scripts/requirements.txt",
+          "bytes": 29,
+          "sha256": "d5d7558b2368ecea9dfeed7d1fbc71ee9e0750bebd1282faa527d528a344c3c7"
+        },
+        {
+          "rel": "SKILL.md",
+          "bytes": 11931,
+          "sha256": "29ff1f748b5ab7e5238498a2de09520885a8a6f6b35ce4e002c822fd2a4b2aed"
+        }
+      ]
+    },
+    {
+      "id": "anthropic:pdf",
+      "slug": "pdf",
+      "installName": "pdf",
+      "name": "PDF processing",
+      "title": "PDF processing",
+      "titleZh": "PDF 文档处理",
+      "description": "Comprehensive PDF processing skill. Use for extracting text and tables from PDFs, creating or merging and splitting PDFs, rotating pages, adding watermarks, filling forms, encrypting/decrypting, and converting PDFs to images. Trigger when a PDF file is involved as input or output.",
+      "descriptionZh": "读取、创建、编辑和处理 PDF 文档，包括表单、表格抽取、合并拆分、批注与转换。",
+      "category": "documents",
+      "categorySlug": "documents",
+      "categoryName": "Documents & Office",
+      "categoryNameZh": "文档与办公",
+      "tags": [
+        "pdf",
+        "forms",
+        "documents"
+      ],
+      "installable": true,
+      "installMode": "direct",
+      "blockedReason": "",
+      "blockedDetail": "",
+      "license": "Apache-2.0",
+      "licenseSource": "LICENSE.txt",
+      "licenseAttribution": "Anthropic · LICENSE.txt (Apache-2.0)",
+      "risk": "medium",
+      "compatibility": "needs-dependencies",
+      "compatibilityNote": "部分脚本需要额外 Python 包；图像转换与 Office 互转依赖 Poppler 或 LibreOffice。先检查当前运行时再执行。",
+      "requirements": [
+        "Python: pypdf、pdfplumber、pdf2image、Pillow",
+        "可选: LibreOffice / Poppler（pdf2image、转换）"
+      ],
+      "updatedAt": "2026-12-22T19:49:57Z",
+      "sourceSkillPath": "skills/pdf/SKILL.md",
+      "snapshotDir": "pdf",
+      "fileCount": 12,
+      "totalBytes": 69232,
+      "files": [
+        {
+          "rel": "FORMS.md",
+          "bytes": 11857,
+          "sha256": "d5df5757e23634cd8a1a37e092af6c3b3b63afb3fd3ce86337fce9017cc3ee9f"
+        },
+        {
+          "rel": "LICENSE.txt",
+          "bytes": 11357,
+          "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+        },
+        {
+          "rel": "REFERENCE.md",
+          "bytes": 16724,
+          "sha256": "07af9a8f59e77e88fe9b238a403348244f38a4771c54911c412716d8f88f0ea9"
+        },
+        {
+          "rel": "scripts/check_bounding_boxes.py",
+          "bytes": 2774,
+          "sha256": "0ced522402dd7b3c82a0be9518cf4e485fa9cc0467d7beab6ddb04cb36fcc3e1"
+        },
+        {
+          "rel": "scripts/check_fillable_fields.py",
+          "bytes": 268,
+          "sha256": "1fe10b9980a5493c9bbec8c20630c603eaa475b45403751c08f26738736647b8"
+        },
+        {
+          "rel": "scripts/convert_pdf_to_images.py",
+          "bytes": 1008,
+          "sha256": "7f58e292a67e18a8ff000d30bad2469389546731f7e8a698cc1d0aed001ea15d"
+        },
+        {
+          "rel": "scripts/create_validation_image.py",
+          "bytes": 1258,
+          "sha256": "8fa9fd7962c9f940045b81cf6b991e7c1057c1838e3f9cc6d305007a222ffebf"
+        },
+        {
+          "rel": "scripts/extract_form_field_info.py",
+          "bytes": 4300,
+          "sha256": "bb235b36f497bbb1c7c6821cecf527bbba7213520de11219da99f7b13a38c109"
+        },
+        {
+          "rel": "scripts/extract_form_structure.py",
+          "bytes": 3945,
+          "sha256": "6814e3fe8f78c2b16d766c132b5a727ff7a31b71d76a7d46bd6e40fe50bc97c5"
+        },
+        {
+          "rel": "scripts/fill_fillable_fields.py",
+          "bytes": 3819,
+          "sha256": "d140872c2e92e41b1e05370ae8d270c5b7f5ebdf55d9905f03bc974a9c708ff5"
+        },
+        {
+          "rel": "scripts/fill_pdf_form_with_annotations.py",
+          "bytes": 3235,
+          "sha256": "8a56e063a49ed53c0b0e1d312ecf8023af76816ed139486ec3b539873de202fd"
+        },
+        {
+          "rel": "SKILL.md",
+          "bytes": 8687,
+          "sha256": "820a64d96db9f02228d7985c9c18b1f4cc881c31be23250a732f41563021c23e"
+        }
+      ]
+    },
+    {
+      "id": "anthropic:pptx",
+      "slug": "pptx",
+      "installName": "pptx",
+      "name": "PowerPoint presentations (.pptx)",
+      "title": "PowerPoint presentations (.pptx)",
+      "titleZh": "PowerPoint 演示文稿（PPTX）",
+      "description": "Use whenever a .pptx or .potx file is involved as input or output: create decks, extract or reorganize slides, edit templates and layouts, add speaker notes or comments, or combine and split presentations. Triggers include deck, slides, presentation and slide-content work.",
+      "descriptionZh": "创建、读取和编辑 PowerPoint 演示文稿，支持版式、模板、备注、批注与内容提取。",
+      "category": "documents",
+      "categorySlug": "documents",
+      "categoryName": "Documents & Office",
+      "categoryNameZh": "文档与办公",
+      "tags": [
+        "powerpoint",
+        "pptx",
+        "slides",
+        "office"
+      ],
+      "installable": true,
+      "installMode": "direct",
+      "blockedReason": "",
+      "blockedDetail": "",
+      "license": "Apache-2.0",
+      "licenseSource": "LICENSE.txt",
+      "licenseAttribution": "Anthropic · LICENSE.txt (Apache-2.0)",
+      "risk": "medium",
+      "compatibility": "needs-dependencies",
+      "compatibilityNote": "需要 JavaScript 或 Python 的演示文稿依赖；渲染、缩略图与校验需要可选工具 LibreOffice、pdftoppm。",
+      "requirements": [
+        "Node.js: pptxgenjs、react-icons、sharp",
+        "Python: python-pptx、Pillow、lxml、defusedxml",
+        "可选: LibreOffice / pdftoppm（渲染与缩略图）"
+      ],
+      "updatedAt": "2026-12-22T19:49:57Z",
+      "sourceSkillPath": "skills/pptx/SKILL.md",
+      "snapshotDir": "pptx",
+      "fileCount": 58,
+      "totalBytes": 1199965,
+      "files": [
+        {
+          "rel": "LICENSE.txt",
+          "bytes": 11357,
+          "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+        },
+        {
+          "rel": "scripts/__init__.py",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "rel": "scripts/add_slide.py",
+          "bytes": 18831,
+          "sha256": "23a4c66a9f43e651189cbc9f82ba0a8271d19dc8d44cf0c426dda66f7eb6a93a"
+        },
+        {
+          "rel": "scripts/apply_theme.js",
+          "bytes": 7291,
+          "sha256": "e440b33c43f2e707076cb64b57ca926ce886564b115c19ee23ac487bdb1a6259"
+        },
+        {
+          "rel": "scripts/clean.py",
+          "bytes": 10415,
+          "sha256": "5c808cd4dff7e02661ef3c68b5917f4e25097cc6610c92a3a7df4a6366a5c3c1"
+        },
+        {
+          "rel": "scripts/office/helpers/__init__.py",
+          "bytes": 4042,
+          "sha256": "5c456ffc522900399b5f9402f92d66aaf2d9f87655d236c69f60bf07f4fd7c9b"
+        },
+        {
+          "rel": "scripts/office/helpers/pptx_chart.py",
+          "bytes": 9938,
+          "sha256": "aed734e9a6c743ae712fc228c868bf0f6abcfb6a53549eefb19081b15d240fda"
+        },
+        {
+          "rel": "scripts/office/helpers/pptx_slide.py",
+          "bytes": 3352,
+          "sha256": "06fe06953bf038826b85ecc142f4dc9299a37fa0c4e4dd9b00b10486df33524d"
+        },
+        {
+          "rel": "scripts/office/helpers/pptx_theme.py",
+          "bytes": 3510,
+          "sha256": "ebb54c56e9c13807f5f98f0cae22d47cdd0162da8525eaa664e3f2c8c8d6bb03"
+        },
+        {
+          "rel": "scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+          "bytes": 1963,
+          "sha256": "9e0b7209fc69ab11987900404540969976000c5ebe4d4f58c43dc3842886bf3a"
+        },
+        {
+          "rel": "scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+          "bytes": 2515,
+          "sha256": "451958454e8588dfc7cd945981ada142ca06ff3307937f5700df059c2b307fa8"
+        },
+        {
+          "rel": "scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+          "bytes": 2856,
+          "sha256": "6de111e11403f7cd49027400755bae0ea1cabef2815f09bd40a24f0017613b24"
+        },
+        {
+          "rel": "scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+          "bytes": 1344,
+          "sha256": "f565adfef5a502044abc3a9153e157edc25af78304d335994afb958874b15e26"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+          "bytes": 74984,
+          "sha256": "41b93bd8857cc68b1e43be2806a872d736a9bdd6566900062d8fdb57d7bbb354"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+          "bytes": 6956,
+          "sha256": "3fd0586f2637b98bb9886f0e0b67d89e1cc987c2d158cc7deb5f5b9890ced412"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+          "bytes": 51302,
+          "sha256": "29b254ee0d10414a8504b5a08149c7baec35a60d5ff607d6b3f492aa36815f40"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+          "bytes": 624,
+          "sha256": "5cb76dabd8b97d1e9308a1700b90c20139be4d50792d21a7f09789f5cccd6026"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+          "bytes": 152039,
+          "sha256": "5375417f0f5394b8dd1a7035b9679151f19a6b65df309dec10cfb4a420cb00e9"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+          "bytes": 1231,
+          "sha256": "5d389d42befbebd91945d620242347caecd3367f9a3a7cf8d97949507ae1f53c"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+          "bytes": 8862,
+          "sha256": "b4532b6d258832953fbb3ee4c711f4fe25d3faf46a10644b2505f17010d01e88"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+          "bytes": 14795,
+          "sha256": "bdad416b096b61d37b71603b2c949484f9070c830bdaeba93bf35e15c8900614"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+          "bytes": 83612,
+          "sha256": "d173c3e5d61e42e2e3a97226c632fd2ab7cc481fc4e492365b87024ab546daff"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+          "bytes": 1269,
+          "sha256": "3c6709101c6aaa82888df5d8795c33f9e857196790eb320d9194e64be2b6bdd8"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+          "bytes": 7328,
+          "sha256": "0b364451dc36a48dd6dae0f3b6ada05fd9b71e5208211f8ee5537d7e51a587e2"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+          "bytes": 6382,
+          "sha256": "e2abacbb9a55ce1365f8961bc1b1395bbc811e512b111000d8c333f98458dece"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+          "bytes": 1248,
+          "sha256": "0ef4bb354ff44b923564c4ddbdda5987919d220225129ec94614a618ceafc281"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+          "bytes": 880,
+          "sha256": "0d103b99a4a8652f8871552a69d42d2a3760ac6a5e3ef02d979c4273257ff6a4"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+          "bytes": 2608,
+          "sha256": "9c085407751b9061c1f996f6c39ce58451be22a8d334f09175f0e89e42736285"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+          "bytes": 3507,
+          "sha256": "bc92e36ccd233722d4c5869bec71ddc7b12e2df56059942cce5a39065cc9c368"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+          "bytes": 7507,
+          "sha256": "7b5b7413e2c895b1e148e82e292a117d53c7ec65b0696c992edca57b61b4a74b"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+          "bytes": 23313,
+          "sha256": "3213ef1631606250f5010b42cad7ef716f7c59426367798e33c374c0ec391d3a"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+          "bytes": 1367,
+          "sha256": "12264f3c03d738311cd9237d212f1c07479e70f0cbe1ae725d29b36539aef637"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+          "bytes": 242277,
+          "sha256": "beffeed56945c22a77440122c8bdc426f3fcbe7f3b12ea0976c770d1f8d54578"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+          "bytes": 26148,
+          "sha256": "f5ee623b08b6a66935e5aced2f5d8ad0fc71bf9e8e833cd490150c0fa94b8763"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+          "bytes": 25279,
+          "sha256": "585bedc1313b40888dcc544cb74cd939a105ee674f3b1d3aa1cc6d34f70ff155"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+          "bytes": 535,
+          "sha256": "133c9f64a5c5d573b78d0a474122b22506d8eadb5e063f67cdbbb8fa2f161d0e"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+          "bytes": 5712,
+          "sha256": "6bdeb169c3717eb01108853bd9fc5a3750fb1fa5b82abbdd854d49855a40f519"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+          "bytes": 4010,
+          "sha256": "475dcae1e7d1ea46232db6f8481040c15e53a52a3c256831d3df204212b0e831"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+          "bytes": 171367,
+          "sha256": "c2dd9f61f892deae6acd8d20771ea79b12018af25f3bf8d06639c8542d218cfd"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+          "bytes": 4646,
+          "sha256": "a539aa2fb154fa50e0f5cc97e6ad7cbc66f8ec3e3746f61ec6a8b0d5d15ecdf2"
+        },
+        {
+          "rel": "scripts/office/schemas/mce/mc.xsd",
+          "bytes": 3127,
+          "sha256": "3a37e461ecf5a8670fdec34029703401f8728ab9c96ec1739a6ae58d55212413"
+        },
+        {
+          "rel": "scripts/office/schemas/microsoft/wml-2010.xsd",
+          "bytes": 26549,
+          "sha256": "568b26ee156cb9549aa439ca2158965f77b7c1602b7e0316f40ac6cf586e35f2"
+        },
+        {
+          "rel": "scripts/office/schemas/microsoft/wml-2012.xsd",
+          "bytes": 3745,
+          "sha256": "0fa75578a000439a7988ba0c59fdc69f774bbd416cbacc14d07125b3f686cb74"
+        },
+        {
+          "rel": "scripts/office/schemas/microsoft/wml-2018.xsd",
+          "bytes": 901,
+          "sha256": "be0ff793a22dd31384650c3a4da14c2fa8062751c2e97b0e5ee852bda13c60ad"
+        },
+        {
+          "rel": "scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+          "bytes": 1778,
+          "sha256": "fddc2b880cabb9005aebbc7e783e53c19fec1c03df7d0e2f2076a33a0fdfd081"
+        },
+        {
+          "rel": "scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+          "bytes": 1002,
+          "sha256": "127ca209fa73d7cb708449cb355c871867948a96e4a74f7bf5811ef62d17991d"
+        },
+        {
+          "rel": "scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+          "bytes": 600,
+          "sha256": "842e7163409c8d74f4d7088a8bc99500d80bc75332681a0980055b08f374a604"
+        },
+        {
+          "rel": "scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+          "bytes": 745,
+          "sha256": "16f6f8072249f431370723c2cd8974672e0d9c897e00e97dd918079df934871b"
+        },
+        {
+          "rel": "scripts/office/soffice.py",
+          "bytes": 9100,
+          "sha256": "bcfa227707681ffbecc0f0af5c4e7155407b3baaf5cec5cdd41387c97cdd40c7"
+        },
+        {
+          "rel": "scripts/office/validate.py",
+          "bytes": 7808,
+          "sha256": "8c10ec61d8e880877515019e1fe8fab9a1f590c9e50ed0631418e960aca1e313"
+        },
+        {
+          "rel": "scripts/office/validators/__init__.py",
+          "bytes": 336,
+          "sha256": "83e0f035c5abea238d3f2c3968afbd511ed022b527b7c9cb60a9434cc34ff987"
+        },
+        {
+          "rel": "scripts/office/validators/base.py",
+          "bytes": 34369,
+          "sha256": "6129ec6a4fc0a4aa78af1434f9baa73994cc24d3261afda4e680e00f215cbf3b"
+        },
+        {
+          "rel": "scripts/office/validators/docx.py",
+          "bytes": 19745,
+          "sha256": "7b0f1a23c9cd9ff07187d9d7d359f62317f94a5e389d63fd19766e1688a195a2"
+        },
+        {
+          "rel": "scripts/office/validators/pptx.py",
+          "bytes": 21058,
+          "sha256": "3a100ec5f00ae183bca67f4aaa8e3e902caee60254e141b8120f32c53d85cee7"
+        },
+        {
+          "rel": "scripts/office/validators/redlining.py",
+          "bytes": 18983,
+          "sha256": "f9c4455adc32b3890d5203d6c25d868d98d7e970bbad76b686f502950737599a"
+        },
+        {
+          "rel": "scripts/slide_text.py",
+          "bytes": 4446,
+          "sha256": "0deab09d4ae494411ee893f9c69fffc19fe264a6053990a2f066334c0d88d422"
+        },
+        {
+          "rel": "scripts/thumbnail.py",
+          "bytes": 9802,
+          "sha256": "94ef83a84346aa2d63913de0d42bb2fe902ccdc17bfac6130096ca758381793c"
+        },
+        {
+          "rel": "SKILL.md",
+          "bytes": 28669,
+          "sha256": "c29e59bc6930c7ea64549c60ae858cc4e9f3d0259c60b6df36b9ed3fc92ce246"
+        }
+      ]
+    },
+    {
+      "id": "anthropic:skill-creator",
+      "slug": "skill-creator",
+      "installName": "skill-creator",
+      "name": "Skill creator",
+      "title": "Skill creator",
+      "titleZh": "Skill 创建与评测",
+      "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit or optimize an existing skill, run evals to test a skill, benchmark performance with variance analysis, or optimize a skill's description for better triggering accuracy.",
+      "descriptionZh": "创建新技能、改进已有技能，并设计评测、基准测试和触发描述优化流程。",
+      "category": "engineering",
+      "categorySlug": "engineering",
+      "categoryName": "Engineering & Automation",
+      "categoryNameZh": "开发与自动化",
+      "tags": [
+        "skills",
+        "evaluation",
+        "meta"
+      ],
+      "installable": true,
+      "installMode": "direct",
+      "blockedReason": "",
+      "blockedDetail": "",
+      "license": "Apache-2.0",
+      "licenseSource": "LICENSE.txt",
+      "licenseAttribution": "Anthropic · LICENSE.txt (Apache-2.0)",
+      "risk": "medium",
+      "compatibility": "needs-dependencies",
+      "compatibilityNote": "核心工作流（写 Skill、做评测、用 subagent 跑测试、打包）可用；自动描述优化依赖外部 claude CLI，DSH 默认不提供。",
+      "requirements": [
+        "Python 3.10+ 与 PyYAML（DSH 运行时常见）",
+        "可选: 浏览器查看 eval-viewer",
+        "描述优化需要外部 claude CLI（默认不可用）"
+      ],
+      "updatedAt": "2026-12-22T19:49:57Z",
+      "sourceSkillPath": "skills/skill-creator/SKILL.md",
+      "snapshotDir": "skill-creator",
+      "fileCount": 18,
+      "totalBytes": 226643,
+      "files": [
+        {
+          "rel": "agents/analyzer.md",
+          "bytes": 10376,
+          "sha256": "bf68f4cac5a56c673a928c2e6d619586c5b93ea364026ab37547772cb45a663a"
+        },
+        {
+          "rel": "agents/comparator.md",
+          "bytes": 7287,
+          "sha256": "fe1fc9787c495d864c5d6eada47396478572325fde1b33a96d78bf4b849b7a3e"
+        },
+        {
+          "rel": "agents/grader.md",
+          "bytes": 9049,
+          "sha256": "57134da0c1a4eea33fbd74a1c9c44aa814f07d6bc64de303edb586f941e5d21a"
+        },
+        {
+          "rel": "assets/eval_review.html",
+          "bytes": 7058,
+          "sha256": "ce477dcc74dc1c0d1d3352646a79167b5a63634e936b1019160025065974e452"
+        },
+        {
+          "rel": "eval-viewer/generate_review.py",
+          "bytes": 16365,
+          "sha256": "fc9d1b9243fe5ab6012ebd579bd76d0035de1b79fd3b969de114defab26478fb"
+        },
+        {
+          "rel": "eval-viewer/viewer.html",
+          "bytes": 44998,
+          "sha256": "a53213426ee1100441d701a3a0d49cda7a842f992d2c36463f4d3cc0258575fa"
+        },
+        {
+          "rel": "LICENSE.txt",
+          "bytes": 11345,
+          "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+        },
+        {
+          "rel": "references/schemas.md",
+          "bytes": 12061,
+          "sha256": "8e8876180a8989b406a4d3edddf875b04cdfd5805cc8616686d552b11ce4455f"
+        },
+        {
+          "rel": "scripts/__init__.py",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "rel": "scripts/aggregate_benchmark.py",
+          "bytes": 14386,
+          "sha256": "123ef128ea5ccc01a4b1ac212ef5567f21e9c13d3d240609780beeb3200c49aa"
+        },
+        {
+          "rel": "scripts/generate_report.py",
+          "bytes": 12847,
+          "sha256": "13df7118a3c50c83c4c3250a606d5f2b20b25a3d44cbc392b3d669ec75281453"
+        },
+        {
+          "rel": "scripts/improve_description.py",
+          "bytes": 11116,
+          "sha256": "87d864570220b699fac52da309d2d6efdb060647bfebc74f768128e646accf80"
+        },
+        {
+          "rel": "scripts/package_skill.py",
+          "bytes": 4234,
+          "sha256": "1a33059b0db1ef73375d46d513e5ea81369d2e8838c970597b0d52ddef8d1c0f"
+        },
+        {
+          "rel": "scripts/quick_validate.py",
+          "bytes": 3972,
+          "sha256": "67cf5703402013936c8fb75ad6a1afecd8841d45cc5e606b634eb05825fde365"
+        },
+        {
+          "rel": "scripts/run_eval.py",
+          "bytes": 11464,
+          "sha256": "43e3b8f80dbf69c343967ba77e268fae991d9fa3ed68b32a0ff02532cd48657f"
+        },
+        {
+          "rel": "scripts/run_loop.py",
+          "bytes": 13605,
+          "sha256": "7bd6f674203168520517eec94c55f493c0d154339b061b4d7c0f0dad187d0f21"
+        },
+        {
+          "rel": "scripts/utils.py",
+          "bytes": 1661,
+          "sha256": "3af8ae62c40c73ab712207436a0d9a981e845f25c5a7040229eb189cc8e45bb1"
+        },
+        {
+          "rel": "SKILL.md",
+          "bytes": 34819,
+          "sha256": "370ac5c1e38007c2b67c5c3ff46dba7994fb633823f6758d1547b2b567c13d9b"
+        }
+      ]
+    },
+    {
+      "id": "anthropic:slack-gif-creator",
+      "slug": "slack-gif-creator",
+      "installName": "slack-gif-creator",
+      "name": "Slack GIF creator",
+      "title": "Slack GIF creator",
+      "titleZh": "Slack GIF 制作",
+      "description": "Toolkit for creating animated GIFs optimized for Slack, with validators for size constraints and modular animation components. Use when users request Slack-specific GIFs, custom emoji, animated messages, or GIF creation with constraints on file size and dimensions.",
+      "descriptionZh": "用 Python 生成定制 Slack GIF，包含动画构建器、校验工具和使用示例。",
+      "category": "design",
+      "categorySlug": "design",
+      "categoryName": "Design & Frontend",
+      "categoryNameZh": "设计与前端",
+      "tags": [
+        "gif",
+        "slack",
+        "animation"
+      ],
+      "installable": true,
+      "installMode": "direct",
+      "blockedReason": "",
+      "blockedDetail": "",
+      "license": "Apache-2.0",
+      "licenseSource": "LICENSE.txt",
+      "licenseAttribution": "Anthropic · LICENSE.txt (Apache-2.0)",
+      "risk": "medium",
+      "compatibility": "needs-dependencies",
+      "compatibilityNote": "需要额外安装 Python 的 Pillow、numpy、imageio 等包（DSH 运行时已包含 Pillow 与 numpy，imageio 通常需另装）。",
+      "requirements": [
+        "Python: Pillow、numpy、imageio"
+      ],
+      "updatedAt": "2026-12-22T19:49:57Z",
+      "sourceSkillPath": "skills/slack-gif-creator/SKILL.md",
+      "snapshotDir": "slack-gif-creator",
+      "fileCount": 7,
+      "totalBytes": 44520,
+      "files": [
+        {
+          "rel": "core/easing.py",
+          "bytes": 6265,
+          "sha256": "60bc943449802541f0f0881a874faa7ef408aaaf0b758fde756664ada7740452"
+        },
+        {
+          "rel": "core/frame_composer.py",
+          "bytes": 4548,
+          "sha256": "a127ea8f2a58893ea10a5c7b5cab4e2010af6515adc538676eb0cc14f5a03985"
+        },
+        {
+          "rel": "core/gif_builder.py",
+          "bytes": 9847,
+          "sha256": "b6f50d738c491ee0438a2e86e897f71cdab9792494ba4605f140befb0bddbf89"
+        },
+        {
+          "rel": "core/validators.py",
+          "bytes": 3785,
+          "sha256": "56bd19e3aae05f8387d78ec8185d6098b3dc909d1fa041211753da37212528a3"
+        },
+        {
+          "rel": "LICENSE.txt",
+          "bytes": 11345,
+          "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+        },
+        {
+          "rel": "requirements.txt",
+          "bytes": 66,
+          "sha256": "edc7108a0c6b56183566c71ee96830f6dc791e3b41952112d9cb56b33a6bd757"
+        },
+        {
+          "rel": "SKILL.md",
+          "bytes": 8664,
+          "sha256": "ab00362685d06849f434be6b2018914f91078d9dff247b36c4a4812c3ab18ba7"
+        }
+      ]
+    },
+    {
+      "id": "anthropic:theme-factory",
+      "slug": "theme-factory",
+      "installName": "theme-factory",
+      "name": "Theme factory",
+      "title": "Theme factory",
+      "titleZh": "主题与配色工坊",
+      "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, documents, reports, and HTML landing pages. Helps apply a chosen color and font theme consistently, with ten preset themes and custom theme support.",
+      "descriptionZh": "从十套预设主题中为幻灯片、文档或网页选择配色与字体体系。",
+      "category": "design",
+      "categorySlug": "design",
+      "categoryName": "Design & Frontend",
+      "categoryNameZh": "设计与前端",
+      "tags": [
+        "theme",
+        "colors",
+        "design"
+      ],
+      "installable": true,
+      "installMode": "direct",
+      "blockedReason": "",
+      "blockedDetail": "",
+      "license": "Apache-2.0",
+      "licenseSource": "LICENSE.txt",
+      "licenseAttribution": "Anthropic · LICENSE.txt (Apache-2.0)",
+      "risk": "low",
+      "compatibility": "ready",
+      "compatibilityNote": "主题说明与展示 PDF 已完整本地化；无必须安装的依赖。",
+      "requirements": [],
+      "updatedAt": "2026-12-22T19:49:57Z",
+      "sourceSkillPath": "skills/theme-factory/SKILL.md",
+      "snapshotDir": "theme-factory",
+      "fileCount": 13,
+      "totalBytes": 144840,
+      "files": [
+        {
+          "rel": "LICENSE.txt",
+          "bytes": 11345,
+          "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+        },
+        {
+          "rel": "SKILL.md",
+          "bytes": 3870,
+          "sha256": "c37ce9b3e59b97dbfebb9966987e83a9e5b4bf84c3e5072a164489075530e141"
+        },
+        {
+          "rel": "theme-showcase.pdf",
+          "bytes": 124310,
+          "sha256": "3e126eca9fe99088051f7cb984c97cedb31c7d9e09ce0ba5d61bd01e70a0d253"
+        },
+        {
+          "rel": "themes/arctic-frost.md",
+          "bytes": 544,
+          "sha256": "868a75a8fb5b2a61d0f0ab87c437fe632d3cbab6371c418f06aa2816ac109ae0"
+        },
+        {
+          "rel": "themes/botanical-garden.md",
+          "bytes": 519,
+          "sha256": "222cb8e7496abc9b75b29453c809fb9839e7e4b01fa45deecdd896b38d087765"
+        },
+        {
+          "rel": "themes/desert-rose.md",
+          "bytes": 496,
+          "sha256": "bd065b8629be3b64655183927e248e3d892a27b8d184b009cfba89c96102744f"
+        },
+        {
+          "rel": "themes/forest-canopy.md",
+          "bytes": 506,
+          "sha256": "ecb722efa24688e808b5bf323c334ca2349e989cfddd72ce8400ce5d4c4bd3e7"
+        },
+        {
+          "rel": "themes/golden-hour.md",
+          "bytes": 528,
+          "sha256": "3444a00df971d3c2f06b665e21a2e9eb5d7d7d6f6281f2758773b8345776a139"
+        },
+        {
+          "rel": "themes/midnight-galaxy.md",
+          "bytes": 513,
+          "sha256": "0e134c4c0324df41e34ac314269aa6829cd378cf3c304b31858d0cd158d2f944"
+        },
+        {
+          "rel": "themes/modern-minimalist.md",
+          "bytes": 549,
+          "sha256": "b8bc572b75948d4df69c401af703b9262ed6820a3ceb270da30a529e92763614"
+        },
+        {
+          "rel": "themes/ocean-depths.md",
+          "bytes": 555,
+          "sha256": "a7ad8eec85341dbfcb2665da827a4b6a4baee08ab3335ac02421f18e6b46b2e2"
+        },
+        {
+          "rel": "themes/sunset-boulevard.md",
+          "bytes": 558,
+          "sha256": "658af11ab04be4923692571081ffb42a428141ae537703117b9236d9f8ee22a3"
+        },
+        {
+          "rel": "themes/tech-innovation.md",
+          "bytes": 547,
+          "sha256": "183648163026dd5eeba3df5effa335b55ba333c3ee1fe215278605e55f40a52a"
+        }
+      ]
+    },
+    {
+      "id": "anthropic:web-artifacts-builder",
+      "slug": "web-artifacts-builder",
+      "installName": "web-artifacts-builder",
+      "name": "Web artifacts builder",
+      "title": "Web artifacts builder",
+      "titleZh": "Web Artifacts 构建",
+      "description": "Build elaborate, multi-component local HTML web apps with React, TypeScript, Vite, Tailwind CSS and shadcn/ui. Use for interactive apps needing state, routing or rich components — not simple single-file HTML/JSX snippets. Includes cross-platform Node scripts to scaffold a project and bundle it into one self-contained HTML file for delivery in DSH.",
+      "descriptionZh": "用 React、TypeScript、Tailwind 和 shadcn/ui 构建复杂交互式 Web 应用，并打包为单文件 HTML。",
+      "category": "design",
+      "categorySlug": "design",
+      "categoryName": "Design & Frontend",
+      "categoryNameZh": "设计与前端",
+      "tags": [
+        "frontend",
+        "react",
+        "shadcn",
+        "html"
+      ],
+      "installable": true,
+      "installMode": "direct",
+      "blockedReason": "",
+      "blockedDetail": "",
+      "license": "Apache-2.0",
+      "licenseSource": "LICENSE.txt",
+      "licenseAttribution": "Anthropic · LICENSE.txt (Apache-2.0)",
+      "risk": "medium",
+      "compatibility": "needs-dependencies",
+      "compatibilityNote": "需要 Node.js 18+、pnpm 与网络连接；已用跨平台 Node 脚本替代上游 bash 脚本，并改用 Vite + html-inline 打包单文件 HTML。",
+      "requirements": [
+        "Node.js 18+",
+        "pnpm 10/11（脚本会配置 esbuild 构建许可）",
+        "网络用于下载 npm 依赖"
+      ],
+      "updatedAt": "2026-12-22T19:49:57Z",
+      "sourceSkillPath": "skills/web-artifacts-builder/SKILL.md",
+      "snapshotDir": "web-artifacts-builder",
+      "fileCount": 7,
+      "totalBytes": 61053,
+      "files": [
+        {
+          "rel": "LICENSE.txt",
+          "bytes": 11345,
+          "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+        },
+        {
+          "rel": "scripts/bundle-artifact.mjs",
+          "bytes": 2693,
+          "sha256": "f7f69ea1cc18ded9e11bc8e73526027bafbf02f5df7798014cdadea533a7b0ef"
+        },
+        {
+          "rel": "scripts/bundle-artifact.sh",
+          "bytes": 1517,
+          "sha256": "abf0e480bf6585b56fab8526a407dfb7dc740812bddd70c636e1e8f3df5f9618"
+        },
+        {
+          "rel": "scripts/init-artifact.mjs",
+          "bytes": 11015,
+          "sha256": "3e28ada18fe20987d334ecd181dae8775961f3d61529376cf2645ed24fbba094"
+        },
+        {
+          "rel": "scripts/init-artifact.sh",
+          "bytes": 9924,
+          "sha256": "355e5dd4382aaaee91f01f1627eaeab30b2676ffa8d9b3ec328a1ae450ebccaa"
+        },
+        {
+          "rel": "scripts/shadcn-components.tar.gz",
+          "bytes": 19967,
+          "sha256": "1296f069e825de7933de7e8ac63672495cacce3f88f2dc45554dbcddbcbca60f"
+        },
+        {
+          "rel": "SKILL.md",
+          "bytes": 4592,
+          "sha256": "1f8efc33d2a7cfc0fdd3faf23a441aa8059b5eb9c0349bac7cdf478a5606a044"
+        }
+      ]
+    },
+    {
+      "id": "anthropic:webapp-testing",
+      "slug": "webapp-testing",
+      "installName": "webapp-testing",
+      "name": "Web app testing",
+      "title": "Web app testing",
+      "titleZh": "Web 应用测试",
+      "description": "Toolkit for interacting with and testing local web applications using Playwright. Use when asked to verify frontend functionality, debug UI behavior, capture browser screenshots, inspect browser console logs, or test a local web application before delivery.",
+      "descriptionZh": "用 Playwright 对本地 Web 应用做端到端测试、截图、调试并检查浏览器日志。",
+      "category": "engineering",
+      "categorySlug": "engineering",
+      "categoryName": "Engineering & Automation",
+      "categoryNameZh": "开发与自动化",
+      "tags": [
+        "testing",
+        "playwright",
+        "browser"
+      ],
+      "installable": true,
+      "installMode": "direct",
+      "blockedReason": "",
+      "blockedDetail": "",
+      "license": "Apache-2.0",
+      "licenseSource": "LICENSE.txt",
+      "licenseAttribution": "Anthropic · LICENSE.txt (Apache-2.0)",
+      "risk": "medium",
+      "compatibility": "needs-dependencies",
+      "compatibilityNote": "需要安装 Python Playwright 及浏览器驱动；先在当前运行时检查是否可用。",
+      "requirements": [
+        "Python Playwright",
+        "Chromium 等浏览器（playwright install）"
+      ],
+      "updatedAt": "2026-12-22T19:49:57Z",
+      "sourceSkillPath": "skills/webapp-testing/SKILL.md",
+      "snapshotDir": "webapp-testing",
+      "fileCount": 6,
+      "totalBytes": 23232,
+      "files": [
+        {
+          "rel": "examples/console_logging.py",
+          "bytes": 1027,
+          "sha256": "ea46877289acb82da7e7ce59d0bc37c8977cd57e2a006d0c88d7a1c625bf95da"
+        },
+        {
+          "rel": "examples/element_discovery.py",
+          "bytes": 1463,
+          "sha256": "d63c89604a22f8845d724e95dda45db49b1bf57c25ce0a83afbb7b8da3d402f0"
+        },
+        {
+          "rel": "examples/static_html_automation.py",
+          "bytes": 953,
+          "sha256": "9d533aafb875ee3ab8b8ebf8f5b9003ac8d999da3d09b285cce252e623140064"
+        },
+        {
+          "rel": "LICENSE.txt",
+          "bytes": 11345,
+          "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+        },
+        {
+          "rel": "scripts/with_server.py",
+          "bytes": 3693,
+          "sha256": "b0dcf4918935b795f4eda9821579b9902119235ff4447f687a30286e7d0925fd"
+        },
+        {
+          "rel": "SKILL.md",
+          "bytes": 4751,
+          "sha256": "5a7c15b56da8a69115196e52a8a91e7ce077c1baeb40e2ffae805bd92c8867bb"
+        }
+      ]
+    },
+    {
+      "id": "anthropic:xlsx",
+      "slug": "xlsx",
+      "installName": "xlsx",
+      "name": "Excel workbooks (.xlsx)",
+      "title": "Excel workbooks (.xlsx)",
+      "titleZh": "Excel 表格（XLSX）",
+      "description": "Use when a spreadsheet is the primary input or output: read, edit or fix .xlsx/.xlsm/.xltx/.csv/.tsv files, add formulas, charts or formatting, create new workbooks, clean tabular data or convert tabular data. Not for Word documents, standalone scripts, databases, or Google Sheets work without a spreadsheet deliverable.",
+      "descriptionZh": "读取、创建与编辑 Excel 工作簿和 CSV/TSV 表格，支持公式、格式、图表与数据清洗。",
+      "category": "documents",
+      "categorySlug": "documents",
+      "categoryName": "Documents & Office",
+      "categoryNameZh": "文档与办公",
+      "tags": [
+        "excel",
+        "xlsx",
+        "spreadsheet",
+        "office"
+      ],
+      "installable": true,
+      "installMode": "direct",
+      "blockedReason": "",
+      "blockedDetail": "",
+      "license": "Apache-2.0",
+      "licenseSource": "LICENSE.txt",
+      "licenseAttribution": "Anthropic · LICENSE.txt (Apache-2.0)",
+      "risk": "medium",
+      "compatibility": "needs-dependencies",
+      "compatibilityNote": "需要 openpyxl、pandas 等 Python 包；markitdown、LibreOffice 等可选工具按任务安装。",
+      "requirements": [
+        "Python: openpyxl、pandas、lxml",
+        "可选: markitdown、LibreOffice（重算与验证）"
+      ],
+      "updatedAt": "2026-12-22T19:49:57Z",
+      "sourceSkillPath": "skills/xlsx/SKILL.md",
+      "snapshotDir": "xlsx",
+      "fileCount": 53,
+      "totalBytes": 1164732,
+      "files": [
+        {
+          "rel": "LICENSE.txt",
+          "bytes": 11357,
+          "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+        },
+        {
+          "rel": "scripts/office/helpers/__init__.py",
+          "bytes": 4042,
+          "sha256": "5c456ffc522900399b5f9402f92d66aaf2d9f87655d236c69f60bf07f4fd7c9b"
+        },
+        {
+          "rel": "scripts/office/helpers/pptx_chart.py",
+          "bytes": 9938,
+          "sha256": "aed734e9a6c743ae712fc228c868bf0f6abcfb6a53549eefb19081b15d240fda"
+        },
+        {
+          "rel": "scripts/office/helpers/pptx_slide.py",
+          "bytes": 3352,
+          "sha256": "06fe06953bf038826b85ecc142f4dc9299a37fa0c4e4dd9b00b10486df33524d"
+        },
+        {
+          "rel": "scripts/office/helpers/pptx_theme.py",
+          "bytes": 3510,
+          "sha256": "ebb54c56e9c13807f5f98f0cae22d47cdd0162da8525eaa664e3f2c8c8d6bb03"
+        },
+        {
+          "rel": "scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+          "bytes": 1963,
+          "sha256": "9e0b7209fc69ab11987900404540969976000c5ebe4d4f58c43dc3842886bf3a"
+        },
+        {
+          "rel": "scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+          "bytes": 2515,
+          "sha256": "451958454e8588dfc7cd945981ada142ca06ff3307937f5700df059c2b307fa8"
+        },
+        {
+          "rel": "scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+          "bytes": 2856,
+          "sha256": "6de111e11403f7cd49027400755bae0ea1cabef2815f09bd40a24f0017613b24"
+        },
+        {
+          "rel": "scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+          "bytes": 1344,
+          "sha256": "f565adfef5a502044abc3a9153e157edc25af78304d335994afb958874b15e26"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+          "bytes": 74984,
+          "sha256": "41b93bd8857cc68b1e43be2806a872d736a9bdd6566900062d8fdb57d7bbb354"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+          "bytes": 6956,
+          "sha256": "3fd0586f2637b98bb9886f0e0b67d89e1cc987c2d158cc7deb5f5b9890ced412"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+          "bytes": 51302,
+          "sha256": "29b254ee0d10414a8504b5a08149c7baec35a60d5ff607d6b3f492aa36815f40"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+          "bytes": 624,
+          "sha256": "5cb76dabd8b97d1e9308a1700b90c20139be4d50792d21a7f09789f5cccd6026"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+          "bytes": 152039,
+          "sha256": "5375417f0f5394b8dd1a7035b9679151f19a6b65df309dec10cfb4a420cb00e9"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+          "bytes": 1231,
+          "sha256": "5d389d42befbebd91945d620242347caecd3367f9a3a7cf8d97949507ae1f53c"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+          "bytes": 8862,
+          "sha256": "b4532b6d258832953fbb3ee4c711f4fe25d3faf46a10644b2505f17010d01e88"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+          "bytes": 14795,
+          "sha256": "bdad416b096b61d37b71603b2c949484f9070c830bdaeba93bf35e15c8900614"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+          "bytes": 83612,
+          "sha256": "d173c3e5d61e42e2e3a97226c632fd2ab7cc481fc4e492365b87024ab546daff"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+          "bytes": 1269,
+          "sha256": "3c6709101c6aaa82888df5d8795c33f9e857196790eb320d9194e64be2b6bdd8"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+          "bytes": 7328,
+          "sha256": "0b364451dc36a48dd6dae0f3b6ada05fd9b71e5208211f8ee5537d7e51a587e2"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+          "bytes": 6382,
+          "sha256": "e2abacbb9a55ce1365f8961bc1b1395bbc811e512b111000d8c333f98458dece"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+          "bytes": 1248,
+          "sha256": "0ef4bb354ff44b923564c4ddbdda5987919d220225129ec94614a618ceafc281"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+          "bytes": 880,
+          "sha256": "0d103b99a4a8652f8871552a69d42d2a3760ac6a5e3ef02d979c4273257ff6a4"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+          "bytes": 2608,
+          "sha256": "9c085407751b9061c1f996f6c39ce58451be22a8d334f09175f0e89e42736285"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+          "bytes": 3507,
+          "sha256": "bc92e36ccd233722d4c5869bec71ddc7b12e2df56059942cce5a39065cc9c368"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+          "bytes": 7507,
+          "sha256": "7b5b7413e2c895b1e148e82e292a117d53c7ec65b0696c992edca57b61b4a74b"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+          "bytes": 23313,
+          "sha256": "3213ef1631606250f5010b42cad7ef716f7c59426367798e33c374c0ec391d3a"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+          "bytes": 1367,
+          "sha256": "12264f3c03d738311cd9237d212f1c07479e70f0cbe1ae725d29b36539aef637"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+          "bytes": 242277,
+          "sha256": "beffeed56945c22a77440122c8bdc426f3fcbe7f3b12ea0976c770d1f8d54578"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+          "bytes": 26148,
+          "sha256": "f5ee623b08b6a66935e5aced2f5d8ad0fc71bf9e8e833cd490150c0fa94b8763"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+          "bytes": 25279,
+          "sha256": "585bedc1313b40888dcc544cb74cd939a105ee674f3b1d3aa1cc6d34f70ff155"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+          "bytes": 535,
+          "sha256": "133c9f64a5c5d573b78d0a474122b22506d8eadb5e063f67cdbbb8fa2f161d0e"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+          "bytes": 5712,
+          "sha256": "6bdeb169c3717eb01108853bd9fc5a3750fb1fa5b82abbdd854d49855a40f519"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+          "bytes": 4010,
+          "sha256": "475dcae1e7d1ea46232db6f8481040c15e53a52a3c256831d3df204212b0e831"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+          "bytes": 171367,
+          "sha256": "c2dd9f61f892deae6acd8d20771ea79b12018af25f3bf8d06639c8542d218cfd"
+        },
+        {
+          "rel": "scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+          "bytes": 4646,
+          "sha256": "a539aa2fb154fa50e0f5cc97e6ad7cbc66f8ec3e3746f61ec6a8b0d5d15ecdf2"
+        },
+        {
+          "rel": "scripts/office/schemas/mce/mc.xsd",
+          "bytes": 3127,
+          "sha256": "3a37e461ecf5a8670fdec34029703401f8728ab9c96ec1739a6ae58d55212413"
+        },
+        {
+          "rel": "scripts/office/schemas/microsoft/wml-2010.xsd",
+          "bytes": 26549,
+          "sha256": "568b26ee156cb9549aa439ca2158965f77b7c1602b7e0316f40ac6cf586e35f2"
+        },
+        {
+          "rel": "scripts/office/schemas/microsoft/wml-2012.xsd",
+          "bytes": 3745,
+          "sha256": "0fa75578a000439a7988ba0c59fdc69f774bbd416cbacc14d07125b3f686cb74"
+        },
+        {
+          "rel": "scripts/office/schemas/microsoft/wml-2018.xsd",
+          "bytes": 901,
+          "sha256": "be0ff793a22dd31384650c3a4da14c2fa8062751c2e97b0e5ee852bda13c60ad"
+        },
+        {
+          "rel": "scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+          "bytes": 1778,
+          "sha256": "fddc2b880cabb9005aebbc7e783e53c19fec1c03df7d0e2f2076a33a0fdfd081"
+        },
+        {
+          "rel": "scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+          "bytes": 1002,
+          "sha256": "127ca209fa73d7cb708449cb355c871867948a96e4a74f7bf5811ef62d17991d"
+        },
+        {
+          "rel": "scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+          "bytes": 600,
+          "sha256": "842e7163409c8d74f4d7088a8bc99500d80bc75332681a0980055b08f374a604"
+        },
+        {
+          "rel": "scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+          "bytes": 745,
+          "sha256": "16f6f8072249f431370723c2cd8974672e0d9c897e00e97dd918079df934871b"
+        },
+        {
+          "rel": "scripts/office/soffice.py",
+          "bytes": 9100,
+          "sha256": "bcfa227707681ffbecc0f0af5c4e7155407b3baaf5cec5cdd41387c97cdd40c7"
+        },
+        {
+          "rel": "scripts/office/validate.py",
+          "bytes": 7808,
+          "sha256": "8c10ec61d8e880877515019e1fe8fab9a1f590c9e50ed0631418e960aca1e313"
+        },
+        {
+          "rel": "scripts/office/validators/__init__.py",
+          "bytes": 336,
+          "sha256": "83e0f035c5abea238d3f2c3968afbd511ed022b527b7c9cb60a9434cc34ff987"
+        },
+        {
+          "rel": "scripts/office/validators/base.py",
+          "bytes": 34369,
+          "sha256": "6129ec6a4fc0a4aa78af1434f9baa73994cc24d3261afda4e680e00f215cbf3b"
+        },
+        {
+          "rel": "scripts/office/validators/docx.py",
+          "bytes": 19745,
+          "sha256": "7b0f1a23c9cd9ff07187d9d7d359f62317f94a5e389d63fd19766e1688a195a2"
+        },
+        {
+          "rel": "scripts/office/validators/pptx.py",
+          "bytes": 21058,
+          "sha256": "3a100ec5f00ae183bca67f4aaa8e3e902caee60254e141b8120f32c53d85cee7"
+        },
+        {
+          "rel": "scripts/office/validators/redlining.py",
+          "bytes": 18983,
+          "sha256": "f9c4455adc32b3890d5203d6c25d868d98d7e970bbad76b686f502950737599a"
+        },
+        {
+          "rel": "scripts/recalc.py",
+          "bytes": 34340,
+          "sha256": "7265aa4a41f5273596ee5694ce8a4d881c18adafb6203fece769107d08403263"
+        },
+        {
+          "rel": "SKILL.md",
+          "bytes": 9881,
+          "sha256": "c72ed8a346adf2dac690fd1237d4cf872371a9e01af6bf865d2ef580eb219047"
+        }
+      ]
+    }
+  ],
+  "collections": [
+    {
+      "slug": "document-skills",
+      "name": "Document Skills",
+      "nameZh": "文档处理套件",
+      "description": "Collection of document processing suite including Excel, Word, PowerPoint, and PDF capabilities.",
+      "descriptionZh": "处理 Excel、Word、PowerPoint 与 PDF 的文档技能合集。",
+      "skillIds": [
+        "anthropic:xlsx",
+        "anthropic:docx",
+        "anthropic:pptx",
+        "anthropic:pdf"
+      ]
+    },
+    {
+      "slug": "example-skills",
+      "name": "Example Skills",
+      "nameZh": "示例技能合集",
+      "description": "Anthropic example skills demonstrating skill creation, MCP building, visual design, algorithmic art, internal communications, web testing and more.",
+      "descriptionZh": "Anthropic 的示例技能：Skill 制作、MCP 构建、视觉设计、生成艺术、内部沟通、Web 测试等。",
+      "skillIds": [
+        "anthropic:algorithmic-art",
+        "anthropic:brand-guidelines",
+        "anthropic:canvas-design",
+        "anthropic:doc-coauthoring",
+        "anthropic:frontend-design",
+        "anthropic:internal-comms",
+        "anthropic:mcp-builder",
+        "anthropic:skill-creator",
+        "anthropic:slack-gif-creator",
+        "anthropic:theme-factory",
+        "anthropic:web-artifacts-builder",
+        "anthropic:webapp-testing"
+      ]
+    },
+    {
+      "slug": "claude-api",
+      "name": "Claude API",
+      "nameZh": "Claude API 开发",
+      "description": "Claude API and SDK documentation skill for building LLM-powered applications.",
+      "descriptionZh": "面向 LLM 应用开发的 Claude API 与 SDK 文档技能。",
+      "skillIds": [
+        "anthropic:claude-api"
+      ]
+    },
+    {
+      "slug": "academy-guide",
+      "name": "Claude Academy Guide",
+      "nameZh": "Claude Academy 指南",
+      "description": "Recommends relevant Claude Academy courses, tutorials, and use cases when users ask how to use Claude.",
+      "descriptionZh": "为想学习 Claude 的用户推荐 Claude Academy 课程、教程与使用场景。",
+      "skillIds": [
+        "anthropic:academy-guide"
+      ]
+    },
+    {
+      "slug": "discernment-nudge",
+      "name": "Discernment Nudge",
+      "nameZh": "思辨回看",
+      "description": "Appends two or three short follow-up questions after a substantive answer to help users check key facts, probe the reasoning, and notice missing context.",
+      "descriptionZh": "在重要回答后追加 2–3 个简短追问，帮助用户核对事实、检验推理并发现缺失背景。",
+      "skillIds": [
+        "anthropic:discernment-nudge"
+      ]
+    }
+  ]
+}

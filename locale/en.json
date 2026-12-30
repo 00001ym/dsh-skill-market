@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "skill市场",
+    "description": "Browse, search, install, and pack multi-source skills in DSH with Chinese display. Packable skills show 0–5 permission-impact levels and scopes—a static reference, not a security verdict or runtime sandbox.",
+    "detail": "docs/DETAIL.md"
+  }
+}
